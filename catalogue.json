@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-01T12:05:04+00:00",
- "pricedAt": "2026-12-01T12:05:04+00:00",
- "priceValidUntil": "2026-12-01T14:05:04+00:00",
+ "generatedAt": "2026-12-01T12:35:04+00:00",
+ "pricedAt": "2026-12-01T12:35:04+00:00",
+ "priceValidUntil": "2026-12-01T14:35:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 73,
+ "count": 72,
  "items": [
   {
    "sku": "210-ASMT-16675907",
@@ -7074,144 +7074,6 @@
    ]
   },
   {
-   "sku": "460-BFFY",
-   "name": "Dell Pro 14 16 Plus EcoLoop Briefcase CC5626",
-   "brand": "Dell",
-   "category": "Bags & cases",
-   "price": 844,
-   "stock": "low",
-   "available": 1,
-   "freeDelivery": false,
-   "digital": false,
-   "shipKg": 0.635,
-   "badges": [
-    "Bargain"
-   ],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991060/460-BFFY_3.jpg"
-   ],
-   "description": "Professional briefcase that carries all your work essentials with style. Sustainably crafted and durably built, it reduces impact to the environment and your tech.",
-   "strap": "Briefcase, 40.6 cm (16\"), Shoulder strap, 635 g",
-   "warranty": "3 Years",
-   "highlights": [
-    [
-     "Case type",
-     "Briefcase"
-    ],
-    [
-     "Material",
-     "Fabric, Foam, Plastic, Polyurethane"
-    ],
-    [
-     "Weight",
-     "635 g"
-    ],
-    [
-     "Surface coloration",
-     "Monochromatic"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Features",
-     [
-      [
-       "Surface coloration",
-       "Monochromatic"
-      ],
-      [
-       "Maximum screen size",
-       "40.6 cm (16\")"
-      ],
-      [
-       "Case type",
-       "Briefcase"
-      ],
-      [
-       "Material",
-       "Fabric, Foam, Plastic, Polyurethane"
-      ],
-      [
-       "Product main colour",
-       "Black"
-      ],
-      [
-       "Tablet compartment",
-       "Yes"
-      ],
-      [
-       "Brand compatibility",
-       "Dell"
-      ],
-      [
-       "Interior pockets",
-       "Accessory pocket"
-      ],
-      [
-       "Front pocket",
-       "Yes"
-      ],
-      [
-       "Carrying handle(s)",
-       "Yes"
-      ],
-      [
-       "Shoulder strap",
-       "Yes"
-      ],
-      [
-       "Protection features",
-       "Dirt resistant, Scratch resistant, Waterproof, Weather resistant"
-      ],
-      [
-       "Product made with recycled materials",
-       "Yes"
-      ],
-      [
-       "Overall recycled content",
-       "53%"
-      ],
-      [
-       "Closure type",
-       "Zipper"
-      ],
-      [
-       "Quantity",
-       "1"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "383 mm"
-      ],
-      [
-       "Depth",
-       "120 mm"
-      ],
-      [
-       "Height",
-       "310 mm"
-      ],
-      [
-       "Weight",
-       "635 g"
-      ],
-      [
-       "Volume",
-       "17 L"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
    "sku": "470-ACFH",
    "name": "Kit - Type C dongle (7.4mm)",
    "brand": "Dell",
@@ -7438,7 +7300,7 @@
    "category": "Cables, power & docks",
    "price": 804,
    "stock": "in",
-   "available": 71,
+   "available": 70,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.091,
@@ -15642,7 +15504,7 @@
    "category": "Laptops & desktops",
    "price": 46594,
    "stock": "in",
-   "available": 89,
+   "available": 87,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.75,
@@ -17462,7 +17324,7 @@
    "category": "Laptops & desktops",
    "price": 28794,
    "stock": "in",
-   "available": 174,
+   "available": 154,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.24,
@@ -18116,7 +17978,7 @@
    "category": "Accessories",
    "price": 7934,
    "stock": "in",
-   "available": 45,
+   "available": 44,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.006,
