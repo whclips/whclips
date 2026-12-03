@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-03T22:05:04+00:00",
- "pricedAt": "2026-12-03T22:05:04+00:00",
- "priceValidUntil": "2026-12-04T00:05:04+00:00",
+ "generatedAt": "2026-12-03T22:35:04+00:00",
+ "pricedAt": "2026-12-03T22:35:04+00:00",
+ "priceValidUntil": "2026-12-04T00:35:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 67,
+ "count": 62,
  "items": [
   {
    "sku": "210-ASMT-16675907",
    "name": "Dell Wyse 5470 CTO/Wyse 5470 Intel Celeron N4100/8GB 2x4GB 2400MHz DDR416GB eMMC/PCoIP enabled Wyse ThinOS 9.X/1Y Partner Led Carry In Service",
    "brand": "Dell",
    "category": "Laptops & desktops",
-   "price": 9839,
+   "price": 9841,
    "stock": "low",
    "available": 4,
    "freeDelivery": false,
@@ -40,15 +40,13 @@
    "name": "Dell UltraSharp 43 4K USB-C Hub Monitor-U4323QE - 107.9cm (42.5)",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 22674,
+   "price": 24470,
    "stock": "in",
    "available": 9,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 18.6,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -572,7 +570,7 @@
    "name": "Dell Pro 22 Plus Monitor - P2225H",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 2979,
+   "price": 3160,
    "stock": "in",
    "available": 73,
    "freeDelivery": true,
@@ -580,8 +578,7 @@
    "shipKg": 4.04,
    "badges": [
     "On promotion",
-    "Deal ending soon",
-    "Bargain"
+    "Deal ending soon"
    ],
    "attributes": [],
    "promo": true,
@@ -1106,7 +1103,7 @@
    "name": "Alienware 27 4K Dual-Resolution Gaming Monitor",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 12194,
+   "price": 11994,
    "stock": "in",
    "available": 8,
    "freeDelivery": true,
@@ -1641,15 +1638,13 @@
    "name": "Dell Pro 27 Plus QHD USB-C Hub Monitor - P2725DE",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 7681,
+   "price": 8260,
    "stock": "in",
    "available": 19,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 6.2,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -2193,17 +2188,15 @@
    "name": "Dell Pro 27 Monitor E2725HM",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 2794,
+   "price": 3110,
    "stock": "in",
    "available": 282,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 4.6,
    "badges": [
     "Deal ending soon",
-    "On promotion",
-    "Bargain",
-    "Store opening special"
+    "On promotion"
    ],
    "attributes": [],
    "promo": true,
@@ -2636,15 +2629,13 @@
    "name": "Dell Pro Thunderbolt 4 Dock - WD25TB4",
    "brand": "Dell",
    "category": "Cables, power & docks",
-   "price": 5987,
+   "price": 6770,
    "stock": "in",
    "available": 33,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.567,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -2857,16 +2848,13 @@
    "name": "Dell Pro P 27 USB-C Hub Conferencing Monitor - P2726DEB",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 8674,
+   "price": 9740,
    "stock": "low",
    "available": 3,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 6.74,
-   "badges": [
-    "Bargain",
-    "Store opening special"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -3294,16 +3282,13 @@
    "name": "Dell Pro P 24 USB-C Hub Conferencing Monitor - P2426HEB",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 6994,
+   "price": 7710,
    "stock": "in",
    "available": 8,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 5.57,
-   "badges": [
-    "Bargain",
-    "Store opening special"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -3731,15 +3716,13 @@
    "name": "Dell Pro P 24 16:10 Monitor- P2426",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 4594,
+   "price": 4750,
    "stock": "in",
    "available": 133,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 4.57,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -4214,15 +4197,13 @@
    "name": "Dell Pro P 24 16:10 USB-C Hub Monitor - P2426E",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 6194,
+   "price": 6420,
    "stock": "in",
    "available": 29,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 4.95,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -4726,96 +4707,11 @@
    ]
   },
   {
-   "sku": "345-BDSG",
-   "name": "1.92TB SSD SATA Read Intensive 6Gbps 512e 2.5in with 3.5in HYB CARR, Hot-Plug, CUS Kit",
-   "brand": "Dell",
-   "category": "Storage & memory",
-   "price": 51994,
-   "stock": "in",
-   "available": 9,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 0.907,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990694/345-BDSG_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990695/345-BDSG_1.jpg"
-   ],
-   "description": "Increase the storage capacity of your Dell™ System with 1.92TB Solid State Drive from Dell. It boasts a storage capacity of up to 1.92TB, enabling users to store large amounts of data. This drive delivers enhanced data transfer speed of up to 6Gbit/s.",
-   "strap": "1.92 TB, 2.5\", 6 Gbit/s",
-   "warranty": "Inherit the warranty of the Dell system OR one year hardware warranty",
-   "highlights": [
-    [
-     "SSD capacity",
-     "1.92 TB"
-    ],
-    [
-     "SSD form factor",
-     "2.5\""
-    ],
-    [
-     "Interface",
-     "Serial ATA III"
-    ],
-    [
-     "Component for",
-     "Server/workstation"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Features",
-     [
-      [
-       "SSD capacity",
-       "1.92 TB"
-      ],
-      [
-       "SSD form factor",
-       "2.5\""
-      ],
-      [
-       "Interface",
-       "Serial ATA III"
-      ],
-      [
-       "Component for",
-       "Server/workstation"
-      ],
-      [
-       "Target workload",
-       "Read Intensive (RI)"
-      ],
-      [
-       "Data transfer rate",
-       "6 Gbit/s"
-      ],
-      [
-       "Bytes per sector",
-       "512e"
-      ]
-     ]
-    ],
-    [
-     "Other features",
-     [
-      [
-       "Compatible products",
-       "PowerEdge C6420 PowerEdge C6525 PowerEdge R240 PowerEdge R250 PowerEdge R340 PowerEdge R350 PowerEdge R440 PowerEdge R540 PowerEdge R6515 PowerEdge R6525 PowerEdge R740 PowerEdge R740xd2 PowerEdge R7425 PowerEdge R7515 PowerEdge R7525 PowerEdge T350"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
    "sku": "400-BDVG",
    "name": "Dell 1.92TB SSD SATA Mixed Use 6Gbps 512e 2.5in Hot plug 3.5in HYB CARR DriveS4610",
    "brand": "Dell",
    "category": "Storage & memory",
-   "price": 46994,
+   "price": 45000,
    "stock": "low",
    "available": 1,
    "freeDelivery": true,
@@ -4897,7 +4793,7 @@
    "name": "4TB 5.4K RPM SATA 6Gbps 512n 3.5in Cabled Hard Drive CK",
    "brand": "Dell",
    "category": "Storage & memory",
-   "price": 4994,
+   "price": 4790,
    "stock": "in",
    "available": 9,
    "freeDelivery": true,
@@ -4969,7 +4865,7 @@
    "name": "Dell 240GB SSD M.2 SATA 6Gbps 512e Hard Drive Single Stick",
    "brand": "Dell",
    "category": "Storage & memory",
-   "price": 8394,
+   "price": 8120,
    "stock": "low",
    "available": 2,
    "freeDelivery": true,
@@ -5058,15 +4954,13 @@
    "name": "Dell 8X DVD ROM/Internal/slim",
    "brand": "Dell",
    "category": "Accessories",
-   "price": 754,
+   "price": 1000,
    "stock": "low",
    "available": 3,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 1,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -5084,15 +4978,13 @@
    "name": "Dell Laptop Car and Airplane 65W DC Power Adapter - USB-C",
    "brand": "Dell",
    "category": "Cables, power & docks",
-   "price": 1294,
+   "price": 1510,
    "stock": "in",
    "available": 74,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.118,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -5168,15 +5060,13 @@
    "name": "Dell Premier Briefcase (M) Fits Most Screen Sizes Up to 15.6 PE1520C",
    "brand": "Dell",
    "category": "Bags & cases",
-   "price": 1394,
+   "price": 1850,
    "stock": "in",
    "available": 10,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 1.13,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -5306,15 +5196,13 @@
    "name": "Dell Pro 13-14 Plus EcoLoop Briefcase - CC5425C",
    "brand": "Dell",
    "category": "Bags & cases",
-   "price": 745,
+   "price": 950,
    "stock": "in",
    "available": 20,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.8,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -5452,15 +5340,13 @@
    "name": "Dell Pro 11-14 EcoLoop Urban Sleeve - CV4425",
    "brand": "Dell",
    "category": "Bags & cases",
-   "price": 425,
+   "price": 540,
    "stock": "in",
    "available": 29,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.2,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -5580,15 +5466,13 @@
    "name": "Dell EcoLoop Premier Slim Backpack 14 16 (CP7625S)",
    "brand": "Dell",
    "category": "Bags & cases",
-   "price": 1194,
+   "price": 1600,
    "stock": "in",
    "available": 40,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.92,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -5721,15 +5605,13 @@
    "name": "Dell Pro 13-14 Plus EcoLoop Backpack CP5426G",
    "brand": "Dell",
    "category": "Bags & cases",
-   "price": 665,
+   "price": 880,
    "stock": "in",
    "available": 42,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.5,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -5874,15 +5756,13 @@
    "name": "Alienware 16 Backpack AW5625P",
    "brand": "Dell",
    "category": "Bags & cases",
-   "price": 1069,
+   "price": 1440,
    "stock": "in",
    "available": 15,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.762,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -5900,15 +5780,13 @@
    "name": "Dell Pro 14-16 Plus EcoLoop Urban Backpack - CP5625G",
    "brand": "Dell",
    "category": "Bags & cases",
-   "price": 515,
+   "price": 660,
    "stock": "in",
    "available": 213,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.6,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -6033,15 +5911,13 @@
    "name": "Kit - Type C dongle (7.4mm)",
    "brand": "Dell",
    "category": "Cables, power & docks",
-   "price": 614,
+   "price": 730,
    "stock": "in",
    "available": 23,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.023,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -6134,15 +6010,13 @@
    "name": "Dell Adapter - USB-C to HDMI 2.1",
    "brand": "Dell",
    "category": "Cables, power & docks",
-   "price": 585,
+   "price": 720,
    "stock": "in",
    "available": 63,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.03,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -6253,10 +6127,10 @@
    "name": "Dell DisplayPort 1.4 Cable - CB325D",
    "brand": "Dell",
    "category": "Cables, power & docks",
-   "price": 804,
+   "price": 350,
    "stock": "in",
    "available": 70,
-   "freeDelivery": true,
+   "freeDelivery": false,
    "digital": false,
    "shipKg": 0.091,
    "badges": [],
@@ -6368,15 +6242,13 @@
    "name": "Dell Pro 4-in-1 USB-C Travel Hub-DA225",
    "brand": "Dell",
    "category": "Cables, power & docks",
-   "price": 735,
+   "price": 860,
    "stock": "in",
    "available": 62,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.047,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -6394,15 +6266,13 @@
    "name": "Dell Pro 7-in-1 USB-C Travel Hub - DA326",
    "brand": "Dell",
    "category": "Cables, power & docks",
-   "price": 1614,
+   "price": 1980,
    "stock": "in",
    "available": 68,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.094,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -6600,15 +6470,13 @@
    "name": "Dell Pro Slim All In One - OSS25",
    "brand": "Dell",
    "category": "Monitors & stands",
-   "price": 2994,
+   "price": 3160,
    "stock": "low",
    "available": 3,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 5.8,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -6758,15 +6626,13 @@
    "name": "Dell 100W USB-C GaN Ultra Slim AC Adapter with Power Cord - South Africa",
    "brand": "Dell",
    "category": "Cables, power & docks",
-   "price": 1694,
+   "price": 2020,
    "stock": "in",
    "available": 17,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 1,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -6784,15 +6650,13 @@
    "name": "Dell Wireless Audio Receiver - HR024",
    "brand": "Dell",
    "category": "Accessories",
-   "price": 1294,
+   "price": 1740,
    "stock": "low",
    "available": 1,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.002,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -6888,16 +6752,13 @@
    "name": "Alienware 510K Low-profile RGB Mechanical Gaming Keyboard - AW510K (Dark Side of the Moon)",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 2344,
+   "price": 2970,
    "stock": "low",
    "available": 4,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.91,
-   "badges": [
-    "Bargain",
-    "Store opening special"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -7100,16 +6961,13 @@
    "name": "Alienware Tenkeyless Gaming Keyboard - AW420K - US (QWERTY)",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 1912,
+   "price": 2430,
    "stock": "low",
    "available": 3,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.787,
-   "badges": [
-    "Bargain",
-    "Store opening special"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -7250,16 +7108,13 @@
    "name": "Alienware Wired Gaming Headset - AW520H (Dark Side of the Moon)",
    "brand": "Dell",
    "category": "Headsets, audio & webcams",
-   "price": 1584,
+   "price": 2030,
    "stock": "low",
    "available": 4,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.337,
-   "badges": [
-    "Bargain",
-    "Store opening special"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -7459,15 +7314,13 @@
    "name": "Alienware Pro Wireless Gaming Headset - Dark Side of the Moon",
    "brand": "Dell",
    "category": "Headsets, audio & webcams",
-   "price": 4545,
+   "price": 5530,
    "stock": "low",
    "available": 1,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.315,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -7485,15 +7338,13 @@
    "name": "Alienware Tri-Mode Wireless Gaming Headset AW725H - Dark Side of the Moon",
    "brand": "Dell",
    "category": "Headsets, audio & webcams",
-   "price": 3304,
+   "price": 4040,
    "stock": "low",
    "available": 1,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.348,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -7511,15 +7362,14 @@
    "name": "Dell Pro Plus Mouse - MS5320W",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 835,
+   "price": 980,
    "stock": "in",
    "available": 30,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.084,
    "badges": [
-    "Best seller",
-    "Bargain"
+    "Best seller"
    ],
    "attributes": [],
    "promo": false,
@@ -7728,15 +7578,13 @@
    "name": "Dell Pro Premium Compact Mouse - MS7421W - Platinum Silver",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 775,
+   "price": 1007,
    "stock": "in",
    "available": 51,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.08,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -7939,7 +7787,7 @@
    "name": "Dell Bluetooth Travel Mouse - MS700 - Black",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 1045,
+   "price": 1094,
    "stock": "in",
    "available": 17,
    "freeDelivery": false,
@@ -8145,15 +7993,13 @@
    "name": "Dell Pro Premium Mouse - MS900",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 1794,
+   "price": 2110,
    "stock": "in",
    "available": 9,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.128,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -8393,15 +8239,14 @@
    "name": "Dell Pro Premium Compact Mouse - MS7421W - Graphite Black",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 865,
+   "price": 1007,
    "stock": "in",
    "available": 19,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.08,
    "badges": [
-    "Bargain",
-    "Store opening special"
+    "Bargain"
    ],
    "attributes": [],
    "promo": false,
@@ -8810,15 +8655,13 @@
    "name": "Dell Pro 7 Silent Mouse - MS726",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 731,
+   "price": 840,
    "stock": "in",
    "available": 83,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.073,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -9013,7 +8856,7 @@
    "name": "Dell Mouse - WM118",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 340,
+   "price": 290,
    "stock": "in",
    "available": 35,
    "freeDelivery": false,
@@ -9185,15 +9028,14 @@
    "name": "Dell Business Multimedia Keyboard - KB522 - US International (QWERTY)",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 565,
+   "price": 670,
    "stock": "in",
    "available": 278,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.6,
    "badges": [
-    "Best seller",
-    "Bargain"
+    "Best seller"
    ],
    "attributes": [],
    "promo": false,
@@ -9281,15 +9123,13 @@
    "name": "Dell Pro Smartcard Keyboard - KB813 - US International (QWERTY)",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 784,
+   "price": 980,
    "stock": "in",
    "available": 17,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.55,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -9452,15 +9292,14 @@
    "name": "Dell Pro Keyboard - KB500 - US International (QWERTY)",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 494,
+   "price": 590,
    "stock": "in",
    "available": 210,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.5,
    "badges": [
-    "Best seller",
-    "Bargain"
+    "Best seller"
    ],
    "attributes": [],
    "promo": false,
@@ -9679,15 +9518,13 @@
    "name": "Dell Pro Compact Silent Keyboard and Mouse - KM555 - US International (QWERTY)",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 905,
+   "price": 1070,
    "stock": "low",
    "available": 2,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.406,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -9946,15 +9783,13 @@
    "name": "Dell Pro 5 Keyboard and Mouse - KM526 - US International (QWERTY) - Black",
    "brand": "Dell",
    "category": "Keyboards & mice",
-   "price": 755,
+   "price": 890,
    "stock": "in",
    "available": 159,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.406,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -10228,7 +10063,7 @@
    "name": "Windows Server 2022 Standard Edition Add License16CORE NO MEDIA/KEY Cus Kit",
    "brand": "Dell",
    "category": "Software & warranties",
-   "price": 24394,
+   "price": 23430,
    "stock": "in",
    "available": 7,
    "freeDelivery": true,
@@ -10283,7 +10118,7 @@
    "name": "Windows Server 2025 Standard Edition, Add License,2CORE, NO MEDIA/KEY, Cus Kit",
    "brand": "Dell",
    "category": "Software & warranties",
-   "price": 3184,
+   "price": 3160,
    "stock": "in",
    "available": 6,
    "freeDelivery": true,
@@ -10357,15 +10192,13 @@
    "name": "10-pack of Windows Server 2025/2022 User CALs (STD or DC), Cus Kit",
    "brand": "Dell",
    "category": "Software & warranties",
-   "price": 10994,
+   "price": 11000,
    "stock": "in",
    "available": 8,
    "freeDelivery": true,
    "digital": true,
    "shipKg": 0,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -10420,15 +10253,13 @@
    "name": "Dell Pro 7 Webcam 4K - WB726",
    "brand": "Dell",
    "category": "Headsets, audio & webcams",
-   "price": 3894,
+   "price": 4590,
    "stock": "low",
    "available": 1,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.24,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -10586,15 +10417,13 @@
    "name": "Dell Pro Premium Active Pen - PN7522W",
    "brand": "Dell",
    "category": "Accessories",
-   "price": 1794,
+   "price": 2260,
    "stock": "low",
    "available": 3,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.016,
-   "badges": [
-    "Bargain"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -10702,16 +10531,13 @@
    "name": "Dell Memory Upgrade 8GB 1RX8 DDR4 UDIMM 3200MHz ECC Compatibility R240/R250/R340/R350/T40/T140/T150/T340/T350",
    "brand": "Dell",
    "category": "Storage & memory",
-   "price": 3354,
+   "price": 3590,
    "stock": "low",
    "available": 1,
-   "freeDelivery": false,
+   "freeDelivery": true,
    "digital": false,
    "shipKg": 0.05,
-   "badges": [
-    "Bargain",
-    "Store opening special"
-   ],
+   "badges": [],
    "attributes": [],
    "promo": false,
    "images": [
@@ -10794,717 +10620,11 @@
    ]
   },
   {
-   "sku": "BTO105_PB16250_EMEA",
-   "name": "Dell Pro 16 Plus|U7 255U|16GB|512GB SSD|FgrPr, RJ-45|W11 Pro|IR Cam & Mic|WLAN + BT|16.0” FHD+|Backlit Kb|3 Cell ProSupport and Next Business Day Onsite Service 36 Months",
-   "brand": "Dell",
-   "category": "Laptops & desktops",
-   "price": 45494,
-   "stock": "in",
-   "available": 22,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 1.84,
-   "badges": [],
-   "attributes": [
-    "AI-Ready"
-   ],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990725/BTO105_PB16250_EMEA_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990726/BTO105_PB16250_EMEA_1.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990732/BTO105_PB16250_EMEA_2.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990725/BTO105_PB16250_EMEA_3.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990723/BTO105_PB16250_EMEA_4.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990723/BTO105_PB16250_EMEA_5.jpg"
-   ],
-   "description": "DELL Pro 16 Plus PB16250. Product type: Laptop, Form factor: Clamshell. Processor family: Intel Core Ultra 7, Processor model: 255U. Display diagonal: 40.6 cm (16\"), HD type: Full HD+, Display resolution: 1920 x 1200 pixels. Internal memory: 16 GB, Internal memory type: DDR5-SDRAM. Total storage capacity: 512 GB, Storage media: SSD. On-board graphics card model: Intel® Graphics. Operating system installed: Windows 11 Pro. Product colour: Aluminium. Weight: 1.84 kg",
-   "strap": "Intel Core Ultra 7, 40.6 cm (16\"), 1920 x 1200 pixels, 16 GB, 512 GB, Windows 11 Pro",
-   "warranty": "",
-   "highlights": [
-    [
-     "Display diagonal",
-     "40.6 cm (16\")"
-    ],
-    [
-     "Display resolution",
-     "1920 x 1200 pixels"
-    ],
-    [
-     "Maximum refresh rate",
-     "60 Hz"
-    ],
-    [
-     "Panel type",
-     "IPS"
-    ],
-    [
-     "SSD capacity",
-     "512 GB"
-    ],
-    [
-     "Form factor",
-     "Clamshell"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Design",
-     [
-      [
-       "Product type",
-       "Laptop"
-      ],
-      [
-       "Product colour",
-       "Aluminium"
-      ],
-      [
-       "Form factor",
-       "Clamshell"
-      ],
-      [
-       "Housing material",
-       "Aluminium"
-      ]
-     ]
-    ],
-    [
-     "Display",
-     [
-      [
-       "Display diagonal",
-       "40.6 cm (16\")"
-      ],
-      [
-       "Display resolution",
-       "1920 x 1200 pixels"
-      ],
-      [
-       "Touchscreen",
-       "No"
-      ],
-      [
-       "HD type",
-       "Full HD+"
-      ],
-      [
-       "Panel type",
-       "IPS"
-      ],
-      [
-       "Native aspect ratio",
-       "16:10"
-      ],
-      [
-       "Anti-glare screen",
-       "Yes"
-      ],
-      [
-       "Display brightness",
-       "300 cd/m²"
-      ],
-      [
-       "Pixel density",
-       "142 ppi"
-      ],
-      [
-       "RGB colour space",
-       "NTSC"
-      ],
-      [
-       "Colour gamut",
-       "45%"
-      ],
-      [
-       "Maximum refresh rate",
-       "60 Hz"
-      ],
-      [
-       "Contrast ratio (typical)",
-       "1000:1"
-      ]
-     ]
-    ],
-    [
-     "Processor",
-     [
-      [
-       "Processor manufacturer",
-       "Intel"
-      ],
-      [
-       "Processor family",
-       "Intel Core Ultra 7"
-      ],
-      [
-       "Processor generation",
-       "Intel Core Ultra (Series 2)"
-      ],
-      [
-       "Processor model",
-       "255U"
-      ],
-      [
-       "Processor cores",
-       "12"
-      ],
-      [
-       "Processor threads",
-       "14"
-      ],
-      [
-       "Processor boost frequency",
-       "5.2 GHz"
-      ],
-      [
-       "Performance cores",
-       "2"
-      ],
-      [
-       "Efficient cores",
-       "8"
-      ],
-      [
-       "Low Power Efficient-cores",
-       "2"
-      ],
-      [
-       "Performance-core Max Turbo Frequency",
-       "5.2 GHz"
-      ],
-      [
-       "Efficient-core Max Turbo Frequency",
-       "4.2 GHz"
-      ],
-      [
-       "Low Power Efficient-core Max Turbo Frequency",
-       "2.4 GHz"
-      ],
-      [
-       "Performance-core base frequency",
-       "2 GHz"
-      ],
-      [
-       "Efficient-core base frequency",
-       "1.7 GHz"
-      ],
-      [
-       "Low Power Efficient-core Base Frequency",
-       "700 MHz"
-      ],
-      [
-       "Processor cache",
-       "12 MB"
-      ],
-      [
-       "Processor base power",
-       "15 W"
-      ],
-      [
-       "Maximum turbo power",
-       "57 W"
-      ]
-     ]
-    ],
-    [
-     "Neural processor unit (NPU)",
-     [
-      [
-       "Neural processor unit (NPU)",
-       "Intel AI Boost"
-      ],
-      [
-       "Sparsity support",
-       "Yes"
-      ],
-      [
-       "Windows Studio effects support",
-       "Yes"
-      ],
-      [
-       "AI software frameworks supported by NPU",
-       "DirectML, ONNX RT, OpenVINO, Windows ML"
-      ],
-      [
-       "NPU performance up to",
-       "12 TOPs"
-      ]
-     ]
-    ],
-    [
-     "Memory",
-     [
-      [
-       "Internal memory",
-       "16 GB"
-      ],
-      [
-       "Internal memory type",
-       "DDR5-SDRAM"
-      ],
-      [
-       "Memory form factor",
-       "SO-DIMM"
-      ],
-      [
-       "Memory layout (slots x size)",
-       "1 x 16 GB"
-      ],
-      [
-       "Memory slots",
-       "2x SO-DIMM"
-      ],
-      [
-       "Maximum internal memory",
-       "64 GB"
-      ],
-      [
-       "Memory data transfer rate",
-       "5600 MT/s"
-      ]
-     ]
-    ],
-    [
-     "Storage",
-     [
-      [
-       "Total storage capacity",
-       "512 GB"
-      ],
-      [
-       "Storage media",
-       "SSD"
-      ],
-      [
-       "Total SSDs capacity",
-       "512 GB"
-      ],
-      [
-       "Number of SSDs installed",
-       "1"
-      ],
-      [
-       "SSD capacity",
-       "512 GB"
-      ],
-      [
-       "SSD interface",
-       "PCI Express 4.0"
-      ],
-      [
-       "NVMe",
-       "Yes"
-      ],
-      [
-       "SSD form factor",
-       "M.2"
-      ],
-      [
-       "Optical drive type",
-       "No"
-      ],
-      [
-       "Card reader integrated",
-       "Yes"
-      ],
-      [
-       "Compatible memory cards",
-       "MicroSD (TransFlash)"
-      ]
-     ]
-    ],
-    [
-     "Graphics",
-     [
-      [
-       "Discrete graphics card model",
-       "Not available"
-      ],
-      [
-       "On-board graphics card",
-       "Yes"
-      ],
-      [
-       "On-board GPU manufacturer",
-       "Intel"
-      ],
-      [
-       "Discrete graphics card",
-       "No"
-      ],
-      [
-       "On-board graphics card family",
-       "Intel® Graphics"
-      ],
-      [
-       "On-board graphics card model",
-       "Intel® Graphics"
-      ]
-     ]
-    ],
-    [
-     "Audio",
-     [
-      [
-       "Audio chip",
-       "Cirrus Logic CS42L43"
-      ],
-      [
-       "Number of built-in speakers",
-       "2"
-      ],
-      [
-       "Speaker power",
-       "2.5 W"
-      ],
-      [
-       "Built-in microphone",
-       "Yes"
-      ],
-      [
-       "Number of microphones",
-       "2"
-      ]
-     ]
-    ],
-    [
-     "Camera",
-     [
-      [
-       "Front camera",
-       "Yes"
-      ],
-      [
-       "Front camera resolution (numeric)",
-       "2.07 MP"
-      ],
-      [
-       "Front camera resolution",
-       "1920 x 1080 pixels"
-      ],
-      [
-       "Front camera HD type",
-       "Full HD"
-      ],
-      [
-       "Video capturing speed",
-       "30 fps"
-      ],
-      [
-       "Infrared (IR) camera",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Network",
-     [
-      [
-       "Top Wi-Fi standard",
-       "Wi-Fi 6E (802.11ax)"
-      ],
-      [
-       "Wi-Fi standards",
-       "Wi-Fi 5 (802.11ac), 802.11b, 802.11g, Wi-Fi 4 (802.11n), Wi-Fi 6E (802.11ax)"
-      ],
-      [
-       "Mobile network connection",
-       "No"
-      ],
-      [
-       "Wi-Fi band",
-       "Tri-band (2.4 GHz / 5 GHz / 6 GHz)"
-      ],
-      [
-       "Antenna type",
-       "2x2"
-      ],
-      [
-       "WLAN controller model",
-       "Intel Wi-Fi 6E AX211"
-      ],
-      [
-       "WLAN controller manufacturer",
-       "Intel"
-      ],
-      [
-       "Ethernet LAN",
-       "Yes"
-      ],
-      [
-       "Ethernet LAN data rates",
-       "10,100,1000 Mbit/s"
-      ],
-      [
-       "Bluetooth",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Ports & interfaces",
-     [
-      [
-       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
-       "2"
-      ],
-      [
-       "Ethernet LAN (RJ-45) ports",
-       "1"
-      ],
-      [
-       "HDMI ports quantity",
-       "1"
-      ],
-      [
-       "HDMI version",
-       "2.1"
-      ],
-      [
-       "Thunderbolt 4 ports quantity",
-       "2"
-      ],
-      [
-       "Intel® Thunderbolt 4",
-       "Yes"
-      ],
-      [
-       "Combo headphone/mic port",
-       "Yes"
-      ],
-      [
-       "USB Type-C DisplayPort Alternate Mode",
-       "Yes"
-      ],
-      [
-       "PowerShare",
-       "Yes"
-      ],
-      [
-       "Number of USB ports with PowerShare support",
-       "1"
-      ]
-     ]
-    ],
-    [
-     "Keyboard",
-     [
-      [
-       "Pointing device",
-       "Touchpad"
-      ],
-      [
-       "Numeric keypad",
-       "Yes"
-      ],
-      [
-       "Keyboard backlit",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Software",
-     [
-      [
-       "Operating system architecture",
-       "64-bit"
-      ],
-      [
-       "Trial software",
-       "McAfee Business Protection 1-year,No Microsoft Office License included (Fed and Premier, Exception Only)"
-      ],
-      [
-       "Operating system installed",
-       "Windows 11 Pro"
-      ]
-     ]
-    ],
-    [
-     "Battery",
-     [
-      [
-       "Number of battery cells",
-       "3"
-      ],
-      [
-       "Fast charging",
-       "Yes"
-      ],
-      [
-       "Battery charge indicator",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Power",
-     [
-      [
-       "AC adapter power",
-       "65 W"
-      ],
-      [
-       "AC adapter frequency",
-       "50 - 60 Hz"
-      ],
-      [
-       "AC adapter input voltage",
-       "100 - 240 V"
-      ],
-      [
-       "USB Type-C charging port",
-       "Yes"
-      ],
-      [
-       "USB Power Delivery (USB PD)",
-       "Yes"
-      ],
-      [
-       "USB charging voltage",
-       "5,9,15,20 V"
-      ]
-     ]
-    ],
-    [
-     "Security",
-     [
-      [
-       "Cable lock slot",
-       "Yes"
-      ],
-      [
-       "Cable lock slot type",
-       "Wedge"
-      ],
-      [
-       "Fingerprint reader",
-       "Yes"
-      ],
-      [
-       "Smart card reader",
-       "Yes"
-      ],
-      [
-       "Trusted Platform Module (TPM)",
-       "Yes"
-      ],
-      [
-       "Trusted Platform Module (TPM) version",
-       "2.0"
-      ]
-     ]
-    ],
-    [
-     "Operational conditions",
-     [
-      [
-       "Operating temperature (T-T)",
-       "0 - 35 °C"
-      ],
-      [
-       "Storage temperature (T-T)",
-       "-40 - 65 °C"
-      ],
-      [
-       "Operating relative humidity (H-H)",
-       "10 - 90%"
-      ],
-      [
-       "Storage relative humidity (H-H)",
-       "0 - 95%"
-      ],
-      [
-       "Operating altitude",
-       "-15.2 - 3048 m"
-      ],
-      [
-       "Non-operating altitude",
-       "-15.2 - 10668 m"
-      ],
-      [
-       "Operating shock",
-       "110 G"
-      ],
-      [
-       "Non-operating shock",
-       "160 G"
-      ],
-      [
-       "Operating vibration",
-       "0.66 G"
-      ],
-      [
-       "Non-operating vibration",
-       "1.3 G"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "358 mm"
-      ],
-      [
-       "Depth",
-       "251.4 mm"
-      ],
-      [
-       "Height",
-       "21.4 mm"
-      ],
-      [
-       "Height (front)",
-       "1.99 cm"
-      ],
-      [
-       "Height (rear)",
-       "2.06 cm"
-      ],
-      [
-       "Weight",
-       "1.84 kg"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
-   "sku": "BTO203_PA13250_EMEA-5G",
-   "name": "Dell Pro 13 Premium PA13250/Ultra 5 236V/Copilot+/16GB/Cant Upg/512GB SSD Gen4/13.3” FHD+/Arc/FgrPr/Cams & Mic/WLAN + BT/Backlit Kb/5G/3 Cell/W11Pro/vPro/3Y ProSpt",
-   "brand": "Dell",
-   "category": "Laptops & desktops",
-   "price": 40494,
-   "stock": "in",
-   "available": 9,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 1.07,
-   "badges": [
-    "Bargain",
-    "Store opening special"
-   ],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990726/BTO203_PA13250_EMEA-5G_0.jpg"
-   ],
-   "description": "Dell Pro 13 Premium PA13250/Ultra 5 236V/Copilot+/16GB/Cant Upg/512GB SSD Gen4/13.3\" FHD+/Arc/FgrPr/Cams & Mic/WLAN + BT/Backlit Kb/5G/3 Cell/W11Pro/vPro/3Y ProSpt",
-   "strap": "",
-   "warranty": "3-year manufacturer warranty",
-   "highlights": [],
-   "specs": [],
-   "specGroups": []
-  },
-  {
    "sku": "BTO212_PB13250_EMEA",
    "name": "Dell Pro 13 Plus|U7-266V|16GB|512GB SSD|FgrPr|W11 Pro|IR Cam & Mic|WLAN + BT|13.3” FHD+|Backlit Kb|3 Cell ProSupport and Next Business Day Onsite Service 36 Months",
    "brand": "Dell",
    "category": "Laptops & desktops",
-   "price": 41994,
+   "price": 43125,
    "stock": "in",
    "available": 18,
    "freeDelivery": true,
@@ -12219,7 +11339,7 @@
    "name": "Dell Pro 14 Plus|U7-268V|32GB|512GB SSD|FgrPr|W11 Pro|IR Cam & Mic|WLAN + BT|14.0” FHD+|Backlit Kb|3 Cell|vPro ProSupport and Next Business Day Onsite Service 36 Months",
    "brand": "Dell",
    "category": "Laptops & desktops",
-   "price": 58994,
+   "price": 60715,
    "stock": "in",
    "available": 28,
    "freeDelivery": true,
@@ -12937,7 +12057,7 @@
    "name": "HP EliteBook 6 G1i 16 inch LTE Notebook AI Ultra 7 255U 16GB (1x16GB) DDR5 5600 512GB PCIe NVMe SSD 16.0WUXGAAG300UWVAf5MPIR60HzbntLCD Windows 11 Pro Wi Fi 7 +BT 5.4 Fingerprint Sensor HP Tamper Lock HP 3y NBD Onsite Travel NB Bdl HW Supp",
    "brand": "HP",
    "category": "Laptops & desktops",
-   "price": 46594,
+   "price": 44070,
    "stock": "in",
    "available": 87,
    "freeDelivery": true,
@@ -13517,7 +12637,7 @@
    "name": "HP EliteBook 6 G1i 16 inch LTE Notebook AI Ultra 5 225U 16GB (1x16GB) DDR5 5600 512GB PCIe NVMe SSD 16.0WUXGAAG300UWVAf5MPIR60HzbntLCD Windows 11 Pro Wi Fi 7 +BT 5.4 Fingerprint Sensor HP Tamper Lock HP 3y NBD Onsite Travel NB Bdl HW Supp",
    "brand": "HP",
    "category": "Laptops & desktops",
-   "price": 40594,
+   "price": 40170,
    "stock": "in",
    "available": 30,
    "freeDelivery": true,
@@ -14093,1319 +13213,11 @@
    ]
   },
   {
-   "sku": "PV15250_RPLU_005_P8L",
-   "name": "Dell Pro 15 Essential PV15250|I5-1334U|16GB|512GB SSD|Intel Graphics|FgrPr|W11 Pro|WLAN + BT|15.6” FHD|Kb|3 Cell|65W ProSupport and Next Business Day Onsite Service 36 Months",
-   "brand": "Dell",
-   "category": "Laptops & desktops",
-   "price": 23894,
-   "stock": "in",
-   "available": 13,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 0.19,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990741/PV15250_RPLU_005_P8L_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990741/PV15250_RPLU_005_P8L_1.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990741/PV15250_RPLU_005_P8L_2.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990741/PV15250_RPLU_005_P8L_3.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990741/PV15250_RPLU_005_P8L_4.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990742/PV15250_RPLU_005_P8L_5.jpg"
-   ],
-   "description": "DELL Pro 15 Essential PV15250. Product type: Laptop, Form factor: Clamshell. Processor family: Intel® Core™ i5, Processor model: i5-1334U. Display diagonal: 39.6 cm (15.6\"), HD type: Full HD, Display resolution: 1920 x 1080 pixels. Internal memory: 16 GB, Internal memory type: DDR5-SDRAM. Total storage capacity: 512 GB, Storage media: SSD. On-board graphics card model: Intel® UHD Graphics. Operating system installed: Windows 11 Pro. Product colour: Black. Weight: 1.94 kg",
-   "strap": "Intel® Core™ i5, 39.6 cm (15.6\"), 1920 x 1080 pixels, 16 GB, 512 GB, Windows 11 Pro",
-   "warranty": "",
-   "highlights": [
-    [
-     "Display diagonal",
-     "39.6 cm (15.6\")"
-    ],
-    [
-     "Display resolution",
-     "1920 x 1080 pixels"
-    ],
-    [
-     "Maximum refresh rate",
-     "120 Hz"
-    ],
-    [
-     "Panel type",
-     "IPS WVA"
-    ],
-    [
-     "SSD capacity",
-     "512 GB"
-    ],
-    [
-     "Form factor",
-     "Clamshell"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Design",
-     [
-      [
-       "Colour name",
-       "Carbon Black"
-      ],
-      [
-       "Product type",
-       "Laptop"
-      ],
-      [
-       "Product colour",
-       "Black"
-      ],
-      [
-       "Form factor",
-       "Clamshell"
-      ],
-      [
-       "Housing material",
-       "Plastic"
-      ],
-      [
-       "Certified refurbished",
-       "No"
-      ]
-     ]
-    ],
-    [
-     "Display",
-     [
-      [
-       "Display diagonal",
-       "39.6 cm (15.6\")"
-      ],
-      [
-       "Display resolution",
-       "1920 x 1080 pixels"
-      ],
-      [
-       "Touchscreen",
-       "No"
-      ],
-      [
-       "HD type",
-       "Full HD"
-      ],
-      [
-       "Panel type",
-       "IPS WVA"
-      ],
-      [
-       "LED backlight",
-       "Yes"
-      ],
-      [
-       "Native aspect ratio",
-       "16:9"
-      ],
-      [
-       "Anti-glare screen",
-       "Yes"
-      ],
-      [
-       "Display brightness",
-       "250 cd/m²"
-      ],
-      [
-       "Pixel density",
-       "141 ppi"
-      ],
-      [
-       "RGB colour space",
-       "NTSC"
-      ],
-      [
-       "Colour gamut",
-       "45%"
-      ],
-      [
-       "Display response rise/fall",
-       "35 ms"
-      ],
-      [
-       "Maximum refresh rate",
-       "120 Hz"
-      ],
-      [
-       "Contrast ratio (typical)",
-       "600:1"
-      ]
-     ]
-    ],
-    [
-     "Processor",
-     [
-      [
-       "Processor manufacturer",
-       "Intel"
-      ],
-      [
-       "Processor family",
-       "Intel® Core™ i5"
-      ],
-      [
-       "Processor generation",
-       "13th gen Intel® Core™ i5"
-      ],
-      [
-       "Processor model",
-       "i5-1334U"
-      ],
-      [
-       "Processor cores",
-       "10"
-      ],
-      [
-       "Processor threads",
-       "12"
-      ],
-      [
-       "Processor boost frequency",
-       "4.6 GHz"
-      ],
-      [
-       "Performance cores",
-       "2"
-      ],
-      [
-       "Efficient cores",
-       "8"
-      ],
-      [
-       "Performance-core Max Turbo Frequency",
-       "4.6 GHz"
-      ],
-      [
-       "Efficient-core Max Turbo Frequency",
-       "3.4 GHz"
-      ],
-      [
-       "Processor cache",
-       "12 MB"
-      ],
-      [
-       "Processor cache type",
-       "Smart Cache"
-      ],
-      [
-       "Processor base power",
-       "15 W"
-      ],
-      [
-       "Maximum turbo power",
-       "55 W"
-      ]
-     ]
-    ],
-    [
-     "Neural processor unit (NPU)",
-     [
-      [
-       "Copilot+ PC",
-       "No"
-      ]
-     ]
-    ],
-    [
-     "Memory",
-     [
-      [
-       "Internal memory",
-       "16 GB"
-      ],
-      [
-       "Internal memory type",
-       "DDR5-SDRAM"
-      ],
-      [
-       "Memory form factor",
-       "SO-DIMM"
-      ],
-      [
-       "Memory layout (slots x size)",
-       "1 x 16 GB"
-      ],
-      [
-       "Maximum internal memory",
-       "16 GB"
-      ],
-      [
-       "Memory data transfer rate",
-       "4400 MT/s"
-      ]
-     ]
-    ],
-    [
-     "Storage",
-     [
-      [
-       "Total storage capacity",
-       "512 GB"
-      ],
-      [
-       "Storage media",
-       "SSD"
-      ],
-      [
-       "Total SSDs capacity",
-       "512 GB"
-      ],
-      [
-       "Number of SSDs installed",
-       "1"
-      ],
-      [
-       "SSD capacity",
-       "512 GB"
-      ],
-      [
-       "SSD interface",
-       "PCI Express 4.0"
-      ],
-      [
-       "NVMe",
-       "Yes"
-      ],
-      [
-       "SSD form factor",
-       "M.2"
-      ],
-      [
-       "M.2 SSD size",
-       "2230 (22 x 30 mm)"
-      ],
-      [
-       "Optical drive type",
-       "No"
-      ],
-      [
-       "Card reader integrated",
-       "Yes"
-      ],
-      [
-       "Compatible memory cards",
-       "SD, SDHC, SDXC"
-      ]
-     ]
-    ],
-    [
-     "Graphics",
-     [
-      [
-       "Discrete graphics card model",
-       "Not available"
-      ],
-      [
-       "On-board graphics card",
-       "Yes"
-      ],
-      [
-       "On-board GPU manufacturer",
-       "Intel"
-      ],
-      [
-       "Discrete graphics card",
-       "No"
-      ],
-      [
-       "On-board graphics card model",
-       "Intel® UHD Graphics"
-      ]
-     ]
-    ],
-    [
-     "Audio",
-     [
-      [
-       "Audio system",
-       "High Definition Audio"
-      ],
-      [
-       "Number of built-in speakers",
-       "2"
-      ],
-      [
-       "Speaker power",
-       "2.5 W"
-      ],
-      [
-       "Built-in microphone",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Camera",
-     [
-      [
-       "Front camera",
-       "Yes"
-      ],
-      [
-       "Front camera resolution (numeric)",
-       "2 MP"
-      ],
-      [
-       "Front camera resolution",
-       "1920 x 1080 pixels"
-      ],
-      [
-       "Front camera HD type",
-       "Full HD"
-      ],
-      [
-       "Video capturing speed",
-       "30 fps"
-      ]
-     ]
-    ],
-    [
-     "Network",
-     [
-      [
-       "Top Wi-Fi standard",
-       "Wi-Fi 6 (802.11ax)"
-      ],
-      [
-       "Wi-Fi standards",
-       "802.11a, Wi-Fi 5 (802.11ac), 802.11b, Wi-Fi 6 (802.11ax), 802.11g, Wi-Fi 4 (802.11n)"
-      ],
-      [
-       "Mobile network connection",
-       "No"
-      ],
-      [
-       "Wi-Fi band",
-       "Dual-band (2.4 GHz / 5 GHz)"
-      ],
-      [
-       "Antenna type",
-       "2x2"
-      ],
-      [
-       "WLAN controller model",
-       "Realtek RTL8852BE"
-      ],
-      [
-       "WLAN controller manufacturer",
-       "Realtek"
-      ],
-      [
-       "Bluetooth",
-       "Yes"
-      ],
-      [
-       "MIMO",
-       "Yes"
-      ],
-      [
-       "MIMO type",
-       "Multi User MIMO"
-      ]
-     ]
-    ],
-    [
-     "Ports & interfaces",
-     [
-      [
-       "USB 2.0 ports quantity",
-       "1"
-      ],
-      [
-       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
-       "1"
-      ],
-      [
-       "USB 3.2 Gen 1 (3.1 Gen 1) Type-C ports quantity",
-       "1"
-      ],
-      [
-       "HDMI ports quantity",
-       "1"
-      ],
-      [
-       "HDMI version",
-       "1.4"
-      ],
-      [
-       "Combo headphone/mic port",
-       "Yes"
-      ],
-      [
-       "Power adapter barrel connector",
-       "4.5 mm"
-      ],
-      [
-       "USB Type-C DisplayPort Alternate Mode",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Keyboard",
-     [
-      [
-       "Pointing device",
-       "Touchpad"
-      ],
-      [
-       "Numeric keypad",
-       "Yes"
-      ],
-      [
-       "Keyboard backlit",
-       "Yes"
-      ],
-      [
-       "Keyboard language",
-       "English"
-      ],
-      [
-       "Keyboard colour name",
-       "Apollo Black"
-      ]
-     ]
-    ],
-    [
-     "Software",
-     [
-      [
-       "Operating system architecture",
-       "64-bit"
-      ],
-      [
-       "Trial software",
-       "McAfee Business Protection 1-year,Activate Your Microsoft 365 For A 30 Day Trial"
-      ],
-      [
-       "Operating system installed",
-       "Windows 11 Pro"
-      ],
-      [
-       "Bundled software",
-       "Windows System Driver"
-      ]
-     ]
-    ],
-    [
-     "Brand-specific features",
-     [
-      [
-       "Brand specific technologies",
-       "Express Charge Boost capable"
-      ]
-     ]
-    ],
-    [
-     "Battery",
-     [
-      [
-       "Battery technology",
-       "Lithium Polymer (LiPo)"
-      ],
-      [
-       "Number of battery cells",
-       "3"
-      ],
-      [
-       "Battery capacity",
-       "41 Wh"
-      ],
-      [
-       "Battery voltage",
-       "11.25 V"
-      ],
-      [
-       "Battery recharge time",
-       "4 h"
-      ],
-      [
-       "Fast charging",
-       "Yes"
-      ],
-      [
-       "Battery charge indicator",
-       "Yes"
-      ],
-      [
-       "Battery weight",
-       "190 g"
-      ]
-     ]
-    ],
-    [
-     "Power",
-     [
-      [
-       "AC adapter power",
-       "65 W"
-      ],
-      [
-       "DC-in jack",
-       "Yes"
-      ],
-      [
-       "USB Type-C charging port",
-       "Yes"
-      ],
-      [
-       "USB Power Delivery (USB PD)",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Security",
-     [
-      [
-       "Trusted Platform Module (TPM)",
-       "Yes"
-      ],
-      [
-       "Trusted Platform Module (TPM) version",
-       "2.0"
-      ]
-     ]
-    ],
-    [
-     "Operational conditions",
-     [
-      [
-       "Operating temperature (T-T)",
-       "0 - 35 °C"
-      ],
-      [
-       "Storage temperature (T-T)",
-       "-40 - 65 °C"
-      ],
-      [
-       "Operating relative humidity (H-H)",
-       "10 - 90%"
-      ],
-      [
-       "Storage relative humidity (H-H)",
-       "0 - 95%"
-      ],
-      [
-       "Operating altitude",
-       "0 - 3048 m"
-      ],
-      [
-       "Non-operating altitude",
-       "0 - 10668 m"
-      ],
-      [
-       "Operating shock",
-       "110 G"
-      ],
-      [
-       "Non-operating shock",
-       "160 G"
-      ],
-      [
-       "Operating vibration",
-       "0.66 G"
-      ],
-      [
-       "Non-operating vibration",
-       "1.3 G"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "358.5 mm"
-      ],
-      [
-       "Depth",
-       "234.9 mm"
-      ],
-      [
-       "Height (front)",
-       "1.55 cm"
-      ],
-      [
-       "Height (rear)",
-       "1.75 cm"
-      ],
-      [
-       "Weight",
-       "1.94 kg"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
-   "sku": "PV15250_RPLU_008_P8L",
-   "name": "Dell Pro 15 Essential PV15250|i7-1355U|16GB|1TB SSD|Intel Graphics|FgrPr|W11 Pro|WLAN + BT|15.6” FHD|Kb|4 Cell|65W ProSupport and Next Business Day Onsite Service 36 Months",
-   "brand": "Dell",
-   "category": "Laptops & desktops",
-   "price": 28794,
-   "stock": "in",
-   "available": 132,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 0.24,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990743/PV15250_RPLU_008_P8L_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990742/PV15250_RPLU_008_P8L_1.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990743/PV15250_RPLU_008_P8L_2.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990743/PV15250_RPLU_008_P8L_3.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990743/PV15250_RPLU_008_P8L_4.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990743/PV15250_RPLU_008_P8L_5.jpg"
-   ],
-   "description": "DELL Pro 15 Essential PV15250. Product type: Laptop, Form factor: Clamshell. Processor family: Intel® Core™ i7, Processor model: i7-1355U. Display diagonal: 39.6 cm (15.6\"), HD type: Full HD, Display resolution: 1920 x 1080 pixels. Internal memory: 16 GB, Internal memory type: DDR5-SDRAM. Total storage capacity: 1 TB, Storage media: SSD. On-board graphics card model: Intel® UHD Graphics. Operating system installed: Windows 11 Pro. Product colour: Black. Weight: 1.94 kg",
-   "strap": "Intel® Core™ i7, 39.6 cm (15.6\"), 1920 x 1080 pixels, 16 GB, 1 TB, Windows 11 Pro",
-   "warranty": "",
-   "highlights": [
-    [
-     "Display diagonal",
-     "39.6 cm (15.6\")"
-    ],
-    [
-     "Display resolution",
-     "1920 x 1080 pixels"
-    ],
-    [
-     "Maximum refresh rate",
-     "120 Hz"
-    ],
-    [
-     "Panel type",
-     "IPS WVA"
-    ],
-    [
-     "SSD capacity",
-     "1 TB"
-    ],
-    [
-     "Form factor",
-     "Clamshell"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Design",
-     [
-      [
-       "Colour name",
-       "Carbon Black"
-      ],
-      [
-       "Product type",
-       "Laptop"
-      ],
-      [
-       "Product colour",
-       "Black"
-      ],
-      [
-       "Form factor",
-       "Clamshell"
-      ],
-      [
-       "Housing material",
-       "Plastic"
-      ],
-      [
-       "Certified refurbished",
-       "No"
-      ]
-     ]
-    ],
-    [
-     "Display",
-     [
-      [
-       "Display diagonal",
-       "39.6 cm (15.6\")"
-      ],
-      [
-       "Display resolution",
-       "1920 x 1080 pixels"
-      ],
-      [
-       "Touchscreen",
-       "No"
-      ],
-      [
-       "HD type",
-       "Full HD"
-      ],
-      [
-       "Panel type",
-       "IPS WVA"
-      ],
-      [
-       "LED backlight",
-       "Yes"
-      ],
-      [
-       "Native aspect ratio",
-       "16:9"
-      ],
-      [
-       "Anti-glare screen",
-       "Yes"
-      ],
-      [
-       "Display brightness",
-       "250 cd/m²"
-      ],
-      [
-       "Pixel density",
-       "141 ppi"
-      ],
-      [
-       "RGB colour space",
-       "NTSC"
-      ],
-      [
-       "Colour gamut",
-       "45%"
-      ],
-      [
-       "Display response rise/fall",
-       "35 ms"
-      ],
-      [
-       "Maximum refresh rate",
-       "120 Hz"
-      ],
-      [
-       "Contrast ratio (typical)",
-       "600:1"
-      ]
-     ]
-    ],
-    [
-     "Processor",
-     [
-      [
-       "Processor manufacturer",
-       "Intel"
-      ],
-      [
-       "Processor family",
-       "Intel® Core™ i7"
-      ],
-      [
-       "Processor generation",
-       "13th gen Intel® Core™ i7"
-      ],
-      [
-       "Processor model",
-       "i7-1355U"
-      ],
-      [
-       "Processor cores",
-       "10"
-      ],
-      [
-       "Processor threads",
-       "12"
-      ],
-      [
-       "Processor boost frequency",
-       "5 GHz"
-      ],
-      [
-       "Performance cores",
-       "2"
-      ],
-      [
-       "Efficient cores",
-       "8"
-      ],
-      [
-       "Performance-core Max Turbo Frequency",
-       "5 GHz"
-      ],
-      [
-       "Efficient-core Max Turbo Frequency",
-       "3.7 GHz"
-      ],
-      [
-       "Processor cache",
-       "12 MB"
-      ],
-      [
-       "Processor cache type",
-       "Smart Cache"
-      ],
-      [
-       "Processor base power",
-       "15 W"
-      ],
-      [
-       "Maximum turbo power",
-       "55 W"
-      ]
-     ]
-    ],
-    [
-     "Neural processor unit (NPU)",
-     [
-      [
-       "Copilot+ PC",
-       "No"
-      ]
-     ]
-    ],
-    [
-     "Memory",
-     [
-      [
-       "Internal memory",
-       "16 GB"
-      ],
-      [
-       "Internal memory type",
-       "DDR5-SDRAM"
-      ],
-      [
-       "Memory form factor",
-       "SO-DIMM"
-      ],
-      [
-       "Memory layout (slots x size)",
-       "1 x 16 GB"
-      ],
-      [
-       "Maximum internal memory",
-       "16 GB"
-      ],
-      [
-       "Memory data transfer rate",
-       "4400 MT/s"
-      ]
-     ]
-    ],
-    [
-     "Storage",
-     [
-      [
-       "Total storage capacity",
-       "1 TB"
-      ],
-      [
-       "Storage media",
-       "SSD"
-      ],
-      [
-       "Total SSDs capacity",
-       "1 TB"
-      ],
-      [
-       "Number of SSDs installed",
-       "1"
-      ],
-      [
-       "SSD capacity",
-       "1 TB"
-      ],
-      [
-       "SSD interface",
-       "PCI Express 4.0"
-      ],
-      [
-       "NVMe",
-       "Yes"
-      ],
-      [
-       "SSD form factor",
-       "M.2"
-      ],
-      [
-       "M.2 SSD size",
-       "2230 (22 x 30 mm)"
-      ],
-      [
-       "Optical drive type",
-       "No"
-      ],
-      [
-       "Card reader integrated",
-       "Yes"
-      ],
-      [
-       "Compatible memory cards",
-       "SD, SDHC, SDXC"
-      ]
-     ]
-    ],
-    [
-     "Graphics",
-     [
-      [
-       "Discrete graphics card model",
-       "Not available"
-      ],
-      [
-       "On-board graphics card",
-       "Yes"
-      ],
-      [
-       "On-board GPU manufacturer",
-       "Intel"
-      ],
-      [
-       "Discrete graphics card",
-       "No"
-      ],
-      [
-       "On-board graphics card model",
-       "Intel® UHD Graphics"
-      ]
-     ]
-    ],
-    [
-     "Audio",
-     [
-      [
-       "Audio system",
-       "High Definition Audio"
-      ],
-      [
-       "Number of built-in speakers",
-       "2"
-      ],
-      [
-       "Speaker power",
-       "2.5 W"
-      ],
-      [
-       "Built-in microphone",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Camera",
-     [
-      [
-       "Front camera",
-       "Yes"
-      ],
-      [
-       "Front camera resolution (numeric)",
-       "2 MP"
-      ],
-      [
-       "Front camera resolution",
-       "1920 x 1080 pixels"
-      ],
-      [
-       "Front camera HD type",
-       "Full HD"
-      ],
-      [
-       "Video capturing speed",
-       "30 fps"
-      ]
-     ]
-    ],
-    [
-     "Network",
-     [
-      [
-       "Top Wi-Fi standard",
-       "Wi-Fi 6 (802.11ax)"
-      ],
-      [
-       "Wi-Fi standards",
-       "802.11a, Wi-Fi 5 (802.11ac), 802.11b, Wi-Fi 6 (802.11ax), 802.11g, Wi-Fi 4 (802.11n)"
-      ],
-      [
-       "Mobile network connection",
-       "No"
-      ],
-      [
-       "Wi-Fi band",
-       "Dual-band (2.4 GHz / 5 GHz)"
-      ],
-      [
-       "Antenna type",
-       "2x2"
-      ],
-      [
-       "WLAN controller model",
-       "Realtek RTL8852BE"
-      ],
-      [
-       "WLAN controller manufacturer",
-       "Realtek"
-      ],
-      [
-       "Bluetooth",
-       "Yes"
-      ],
-      [
-       "MIMO",
-       "Yes"
-      ],
-      [
-       "MIMO type",
-       "Multi User MIMO"
-      ]
-     ]
-    ],
-    [
-     "Ports & interfaces",
-     [
-      [
-       "USB 2.0 ports quantity",
-       "1"
-      ],
-      [
-       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
-       "1"
-      ],
-      [
-       "USB 3.2 Gen 1 (3.1 Gen 1) Type-C ports quantity",
-       "1"
-      ],
-      [
-       "HDMI ports quantity",
-       "1"
-      ],
-      [
-       "HDMI version",
-       "1.4"
-      ],
-      [
-       "Combo headphone/mic port",
-       "Yes"
-      ],
-      [
-       "Power adapter barrel connector",
-       "4.5 mm"
-      ],
-      [
-       "USB Type-C DisplayPort Alternate Mode",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Keyboard",
-     [
-      [
-       "Pointing device",
-       "Touchpad"
-      ],
-      [
-       "Numeric keypad",
-       "Yes"
-      ],
-      [
-       "Keyboard backlit",
-       "Yes"
-      ],
-      [
-       "Keyboard language",
-       "English"
-      ],
-      [
-       "Keyboard colour name",
-       "Apollo Black"
-      ]
-     ]
-    ],
-    [
-     "Software",
-     [
-      [
-       "Operating system architecture",
-       "64-bit"
-      ],
-      [
-       "Trial software",
-       "McAfee® Business Protection 1-year,Activate Your Microsoft 365 For A 30 Day Trial"
-      ],
-      [
-       "Operating system installed",
-       "Windows 11 Pro"
-      ],
-      [
-       "Bundled software",
-       "Windows System Driver"
-      ]
-     ]
-    ],
-    [
-     "Brand-specific features",
-     [
-      [
-       "Brand specific technologies",
-       "Express Charge Boost capable"
-      ]
-     ]
-    ],
-    [
-     "Battery",
-     [
-      [
-       "Battery technology",
-       "Lithium Polymer (LiPo)"
-      ],
-      [
-       "Number of battery cells",
-       "4"
-      ],
-      [
-       "Battery capacity",
-       "54 Wh"
-      ],
-      [
-       "Battery voltage",
-       "15 V"
-      ],
-      [
-       "Battery recharge time",
-       "4 h"
-      ],
-      [
-       "Fast charging",
-       "Yes"
-      ],
-      [
-       "Battery charge indicator",
-       "Yes"
-      ],
-      [
-       "Battery weight",
-       "240 g"
-      ]
-     ]
-    ],
-    [
-     "Power",
-     [
-      [
-       "AC adapter power",
-       "65 W"
-      ],
-      [
-       "DC-in jack",
-       "Yes"
-      ],
-      [
-       "USB Type-C charging port",
-       "Yes"
-      ],
-      [
-       "USB Power Delivery (USB PD)",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Security",
-     [
-      [
-       "Trusted Platform Module (TPM)",
-       "Yes"
-      ],
-      [
-       "Trusted Platform Module (TPM) version",
-       "2.0"
-      ]
-     ]
-    ],
-    [
-     "Operational conditions",
-     [
-      [
-       "Operating temperature (T-T)",
-       "0 - 35 °C"
-      ],
-      [
-       "Storage temperature (T-T)",
-       "-40 - 65 °C"
-      ],
-      [
-       "Operating relative humidity (H-H)",
-       "10 - 90%"
-      ],
-      [
-       "Storage relative humidity (H-H)",
-       "0 - 95%"
-      ],
-      [
-       "Operating altitude",
-       "0 - 3048 m"
-      ],
-      [
-       "Non-operating altitude",
-       "0 - 10668 m"
-      ],
-      [
-       "Operating shock",
-       "110 G"
-      ],
-      [
-       "Non-operating shock",
-       "160 G"
-      ],
-      [
-       "Operating vibration",
-       "0.66 G"
-      ],
-      [
-       "Non-operating vibration",
-       "1.3 G"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "358.5 mm"
-      ],
-      [
-       "Depth",
-       "234.9 mm"
-      ],
-      [
-       "Height (front)",
-       "1.55 cm"
-      ],
-      [
-       "Height (rear)",
-       "1.75 cm"
-      ],
-      [
-       "Weight",
-       "1.94 kg"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
    "sku": "SNV3S/1000G",
    "name": "Kingston 1000G NV3 M.2 2280 PCIe 4.0 NVMe SSD",
    "brand": "Kingston",
-   "category": "Accessories",
-   "price": 7934,
+   "category": "Storage & memory",
+   "price": 3750,
    "stock": "in",
    "available": 17,
    "freeDelivery": true,
@@ -15542,27 +13354,145 @@
    ]
   },
   {
-   "sku": "WHC-TEST-R5",
-   "name": "WHC test item (R5)",
-   "brand": "WHC",
-   "category": "Accessories",
-   "price": 5,
+   "sku": "SNV3S/500G",
+   "name": "Kingston 500G NV3 M.2 2280 PCIe 4.0 NVMe SSD",
+   "brand": "Kingston",
+   "category": "Storage & memory",
+   "price": 2460,
    "stock": "in",
-   "available": 10,
-   "freeDelivery": false,
-   "digital": true,
-   "shipKg": 0,
+   "available": 48,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.006,
    "badges": [],
    "attributes": [],
    "promo": false,
-   "images": [],
-   "description": "Internal end-to-end test of the order workflow. Not for sale.",
-   "strap": "",
-   "warranty": "",
-   "highlights": [],
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566267/SNV3S-500G_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566267/SNV3S-500G_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566268/SNV3S-500G_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566269/SNV3S-500G_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566267/SNV3S-500G_4.jpg"
+   ],
+   "description": "For high-speed, low-power storage needs Kingston’s NV3 PCIe 4.0 NVMe SSDs are next-gen storage solutions powered by a Gen 4x4 NVMe controller, delivering read/write speeds of up to 6,000/5,000MB/s*. They come in both compact, single-sided M.2 2280 (22x80mm) and 2230 (22x30mm) sizes to expand storage in small-form-factor systems like laptops and handheld gaming consoles*****. They offer lower power consumption and reduced heat, optimising your system's performance without compromising value. Available in capacities from 500GB– 4TB** to give you all the space you need for applications, documents, photos, videos, games and more. Gen 4x4 NVMe PCIe performance Upgrade your system with read/write speeds up to 6,000/5,000MB/s*. Small size, big performance NV3 2280 and 2230 easily integrate into thin laptops and ultra-small PCs with M.2 connectors and limited space. Increased storage space Available in a variety of high capacities up to 4TB**, providing ample space to store files, videos, documents, and games with room to spare. Store more, play more With NV3 2230 upgrade compatible handheld gaming systems to get in the game faster*****.",
+   "strap": "500 GB, M.2, 5000 MB/s",
+   "warranty": "Limited 5-year warranty with free technical support",
+   "highlights": [
+    [
+     "SSD capacity",
+     "500 GB"
+    ],
+    [
+     "SSD form factor",
+     "M.2"
+    ],
+    [
+     "Read speed",
+     "5000 MB/s"
+    ],
+    [
+     "Write speed",
+     "3000 MB/s"
+    ],
+    [
+     "Interface",
+     "PCI Express 4.0"
+    ],
+    [
+     "Weight",
+     "5.7 g"
+    ]
+   ],
    "specs": [],
-   "specGroups": [],
-   "test": true
+   "specGroups": [
+    [
+     "Features",
+     [
+      [
+       "SSD capacity",
+       "500 GB"
+      ],
+      [
+       "SSD form factor",
+       "M.2"
+      ],
+      [
+       "Interface",
+       "PCI Express 4.0"
+      ],
+      [
+       "NVMe",
+       "Yes"
+      ],
+      [
+       "Memory type",
+       "3D NAND"
+      ],
+      [
+       "Component for",
+       "PC/Laptop"
+      ],
+      [
+       "M.2 SSD size",
+       "2280 (22 x 80 mm)"
+      ],
+      [
+       "Read speed",
+       "5000 MB/s"
+      ],
+      [
+       "Write speed",
+       "3000 MB/s"
+      ],
+      [
+       "Mean time between failures (MTBF)",
+       "2000000 h"
+      ],
+      [
+       "TBW rating",
+       "160"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "22 mm"
+      ],
+      [
+       "Depth",
+       "80 mm"
+      ],
+      [
+       "Height",
+       "2.3 mm"
+      ],
+      [
+       "Weight",
+       "5.7 g"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 70 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-40 - 85 °C"
+      ],
+      [
+       "Operating vibration",
+       "10 G"
+      ]
+     ]
+    ]
+   ]
   }
  ]
 }
