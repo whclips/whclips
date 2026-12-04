@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-04T08:05:04+00:00",
- "pricedAt": "2026-12-04T08:05:04+00:00",
- "priceValidUntil": "2026-12-04T10:05:04+00:00",
+ "generatedAt": "2026-12-04T08:35:04+00:00",
+ "pricedAt": "2026-12-04T08:35:04+00:00",
+ "priceValidUntil": "2026-12-04T10:35:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 168,
+ "count": 167,
  "items": [
   {
    "sku": "13L74AA",
@@ -5567,7 +5567,7 @@
    "category": "Monitors & stands",
    "price": 20570,
    "stock": "low",
-   "available": 3,
+   "available": 2,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 7.78,
@@ -10342,7 +10342,7 @@
    "category": "Monitors & stands",
    "price": 6510,
    "stock": "in",
-   "available": 28,
+   "available": 26,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 5.88,
@@ -28699,7 +28699,7 @@
    "category": "Keyboards & mice",
    "price": 880,
    "stock": "in",
-   "available": 178,
+   "available": 176,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.4,
@@ -29941,271 +29941,6 @@
       [
        "Keyboard weight",
        "460 g"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
-   "sku": "580-BBVV",
-   "name": "Dell Pro Compact Silent Keyboard and Mouse - KM555 - US International (QWERTY)",
-   "brand": "Dell",
-   "category": "Keyboards & mice",
-   "price": 1070,
-   "stock": "low",
-   "available": 2,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 0.406,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991081/580-BBVV_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991081/580-BBVV_1.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991082/580-BBVV_2.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991082/580-BBVV_3.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991082/580-BBVV_4.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991083/580-BBVV_5.jpg"
-   ],
-   "description": "Work quietly in any space with a compact, silent keyboard and mouse combo that connects seamlessly with dual-mode connectivity.",
-   "strap": "Wireless, RF Wireless + Bluetooth, Plunger key switch, QWERTY, Black, Mouse included",
-   "warranty": "3 Years NBD Advance Exchange",
-   "highlights": [
-    [
-     "Form factor",
-     "Ambidextrous"
-    ],
-    [
-     "Connectivity technology",
-     "Wireless"
-    ],
-    [
-     "Keyboard layout",
-     "QWERTY"
-    ],
-    [
-     "Movement resolution",
-     "4020 DPI"
-    ],
-    [
-     "Buttons quantity",
-     "3"
-    ],
-    [
-     "Product colour",
-     "Black"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Keyboard",
-     [
-      [
-       "Recommended usage",
-       "Universal"
-      ],
-      [
-       "Connectivity technology",
-       "Wireless"
-      ],
-      [
-       "Device interface",
-       "RF Wireless + Bluetooth"
-      ],
-      [
-       "Keyboard key switch",
-       "Plunger key switch"
-      ],
-      [
-       "Keyboard layout",
-       "QWERTY"
-      ],
-      [
-       "Keyboard language",
-       "US International"
-      ],
-      [
-       "Pointing device",
-       "No"
-      ],
-      [
-       "Keyboard form factor",
-       "Full-size (100%)"
-      ],
-      [
-       "Numeric keypad",
-       "Yes"
-      ],
-      [
-       "Windows keys",
-       "Yes"
-      ],
-      [
-       "Hot keys",
-       "Yes"
-      ],
-      [
-       "Number of hot keys",
-       "18"
-      ],
-      [
-       "Programmable hot keys",
-       "Yes"
-      ],
-      [
-       "Multimedia keys",
-       "Yes"
-      ],
-      [
-       "Frequency band",
-       "2.4 GHz"
-      ],
-      [
-       "Bluetooth version",
-       "5.1"
-      ],
-      [
-       "On/off switch",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Design",
-     [
-      [
-       "Backlight",
-       "No"
-      ],
-      [
-       "Wrist rest",
-       "No"
-      ],
-      [
-       "Adjustable keyboard height",
-       "Yes"
-      ],
-      [
-       "Product colour",
-       "Black"
-      ],
-      [
-       "Protection features",
-       "Spill resistant"
-      ],
-      [
-       "LED indicators",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Power",
-     [
-      [
-       "Power source type",
-       "Battery"
-      ],
-      [
-       "Keyboard battery type",
-       "AAA"
-      ],
-      [
-       "Number of batteries (keyboard)",
-       "2"
-      ],
-      [
-       "Service life of battery",
-       "36 month(s)"
-      ],
-      [
-       "USB Type-C charging port",
-       "No"
-      ]
-     ]
-    ],
-    [
-     "Mouse",
-     [
-      [
-       "Mouse included",
-       "Yes"
-      ],
-      [
-       "Form factor",
-       "Ambidextrous"
-      ],
-      [
-       "Movement detection technology",
-       "Optical"
-      ],
-      [
-       "Movement resolution",
-       "4020 DPI"
-      ],
-      [
-       "Buttons quantity",
-       "3"
-      ],
-      [
-       "Scroll",
-       "Yes"
-      ],
-      [
-       "Scroll type",
-       "Wheel"
-      ],
-      [
-       "Mouse battery type",
-       "AA"
-      ]
-     ]
-    ],
-    [
-     "System requirements",
-     [
-      [
-       "Windows operating systems supported",
-       "Windows 10, Windows 11, Windows 7, Windows 8.1"
-      ],
-      [
-       "Mac operating systems supported",
-       "Yes"
-      ],
-      [
-       "Linux operating systems supported",
-       "Red Hat Enterprise Linux 8.0, Ubuntu 18.04 LTS"
-      ],
-      [
-       "Mobile operating systems supported",
-       "Android"
-      ],
-      [
-       "Other operating systems supported",
-       "ChromeOS"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Keyboard dimensions (WxDxH)",
-       "126.86 x 398.6 x 26.27 mm"
-      ],
-      [
-       "Keyboard weight",
-       "406 g"
-      ],
-      [
-       "Mouse dimensions (WxDxH)",
-       "60.28 x 104.46 x 38 mm"
-      ],
-      [
-       "Mouse weight",
-       "67 g"
       ]
      ]
     ]
@@ -31530,7 +31265,7 @@
    "category": "Headsets, audio & webcams",
    "price": 1550,
    "stock": "in",
-   "available": 16,
+   "available": 15,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.151,
@@ -38671,7 +38406,7 @@
    "category": "Laptops & desktops",
    "price": 27390,
    "stock": "in",
-   "available": 195,
+   "available": 194,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.75,
