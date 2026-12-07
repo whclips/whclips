@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-07T10:05:04+00:00",
- "pricedAt": "2026-12-07T10:05:04+00:00",
- "priceValidUntil": "2026-12-07T12:05:04+00:00",
+ "generatedAt": "2026-12-07T10:35:05+00:00",
+ "pricedAt": "2026-12-07T10:35:05+00:00",
+ "priceValidUntil": "2026-12-07T12:35:05+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 167,
+ "count": 166,
  "items": [
   {
    "sku": "13L74AA",
@@ -11377,7 +11377,7 @@
    "category": "Monitors & stands",
    "price": 3110,
    "stock": "in",
-   "available": 281,
+   "available": 280,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 4.6,
@@ -13588,7 +13588,7 @@
    "category": "Monitors & stands",
    "price": 3440,
    "stock": "in",
-   "available": 149,
+   "available": 142,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 4.78,
@@ -22747,7 +22747,7 @@
    "category": "Cables, power & docks",
    "price": 720,
    "stock": "in",
-   "available": 63,
+   "available": 61,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.03,
@@ -25771,7 +25771,7 @@
    "category": "Keyboards & mice",
    "price": 330,
    "stock": "in",
-   "available": 125,
+   "available": 120,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.058,
@@ -26157,178 +26157,6 @@
       [
        "Battery technology",
        "Alkaline"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
-   "sku": "570-ABHK",
-   "name": "Dell Mobile Wireless Mouse - MS3320W - Black",
-   "brand": "Dell",
-   "category": "Keyboards & mice",
-   "price": 530,
-   "stock": "in",
-   "available": 12,
-   "freeDelivery": false,
-   "digital": false,
-   "shipKg": 0.065,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338128/570-ABHK_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338129/570-ABHK_1.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338129/570-ABHK_2.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338130/570-ABHK_3.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338130/570-ABHK_4.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338130/570-ABHK_5.jpg"
-   ],
-   "description": "Connect your mouse seamlessly with dual mode connectivity (2.4GHz wireless or Bluetooth) and enhance your productivity with its 36-month battery life.",
-   "strap": "Ambidextrous, Optical, RF Wireless + Bluetooth, 1600 DPI, Black",
-   "warranty": "3 Years NBD Advance Exchange",
-   "highlights": [
-    [
-     "Form factor",
-     "Ambidextrous"
-    ],
-    [
-     "Movement resolution",
-     "1600 DPI"
-    ],
-    [
-     "Buttons quantity",
-     "3"
-    ],
-    [
-     "Product colour",
-     "Black"
-    ],
-    [
-     "Weight",
-     "65 g"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Mouse",
-     [
-      [
-       "Number of scroll wheels",
-       "1"
-      ],
-      [
-       "Purpose",
-       "Office"
-      ],
-      [
-       "Device interface",
-       "RF Wireless + Bluetooth"
-      ],
-      [
-       "Movement detection technology",
-       "Optical"
-      ],
-      [
-       "Movement resolution",
-       "1600 DPI"
-      ],
-      [
-       "Buttons type",
-       "Pressed buttons"
-      ],
-      [
-       "Scroll type",
-       "Wheel"
-      ],
-      [
-       "Buttons quantity",
-       "3"
-      ],
-      [
-       "Frequency band",
-       "2.4 GHz"
-      ],
-      [
-       "Bluetooth version",
-       "5.0"
-      ]
-     ]
-    ],
-    [
-     "Design",
-     [
-      [
-       "Form factor",
-       "Ambidextrous"
-      ],
-      [
-       "Product colour",
-       "Black"
-      ],
-      [
-       "Surface coloration",
-       "Monochromatic"
-      ]
-     ]
-    ],
-    [
-     "Power",
-     [
-      [
-       "Power source",
-       "Batteries"
-      ],
-      [
-       "Number of batteries supported",
-       "1"
-      ],
-      [
-       "Battery type",
-       "AA"
-      ]
-     ]
-    ],
-    [
-     "System requirements",
-     [
-      [
-       "Windows operating systems supported",
-       "Windows 10, Windows 7, Windows 8, Windows 8.1"
-      ],
-      [
-       "Linux operating systems supported",
-       "Yes"
-      ],
-      [
-       "Mobile operating systems supported",
-       "Android"
-      ],
-      [
-       "Other operating systems supported",
-       "ChromeOS"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "60.5 mm"
-      ],
-      [
-       "Depth",
-       "104.4 mm"
-      ],
-      [
-       "Height",
-       "38.3 mm"
-      ],
-      [
-       "Weight",
-       "65 g"
       ]
      ]
     ]
@@ -28699,7 +28527,7 @@
    "category": "Keyboards & mice",
    "price": 880,
    "stock": "in",
-   "available": 168,
+   "available": 159,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.4,
@@ -29202,7 +29030,7 @@
    "category": "Keyboards & mice",
    "price": 900,
    "stock": "in",
-   "available": 34,
+   "available": 33,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.501,
@@ -34381,7 +34209,7 @@
    "category": "Keyboards & mice",
    "price": 32500,
    "stock": "in",
-   "available": 34,
+   "available": 33,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 6.86,
@@ -43554,7 +43382,7 @@
    "category": "Storage & memory",
    "price": 3750,
    "stock": "in",
-   "available": 10,
+   "available": 60,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.006,
@@ -43695,7 +43523,7 @@
    "category": "Storage & memory",
    "price": 2460,
    "stock": "in",
-   "available": 48,
+   "available": 45,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.006,
@@ -44165,7 +43993,7 @@
    "category": "Bags & cases",
    "price": 1120,
    "stock": "in",
-   "available": 82,
+   "available": 62,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.01,
