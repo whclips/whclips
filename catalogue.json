@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-08T14:05:04+00:00",
- "pricedAt": "2026-12-08T14:05:04+00:00",
- "priceValidUntil": "2026-12-08T16:05:04+00:00",
+ "generatedAt": "2026-12-08T14:35:04+00:00",
+ "pricedAt": "2026-12-08T14:35:04+00:00",
+ "priceValidUntil": "2026-12-08T16:35:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 163,
+ "count": 166,
  "items": [
   {
    "sku": "13L74AA",
@@ -6670,7 +6670,7 @@
    "category": "Monitors & stands",
    "price": 5020,
    "stock": "in",
-   "available": 42,
+   "available": 41,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 4.66,
@@ -11377,7 +11377,7 @@
    "category": "Monitors & stands",
    "price": 3110,
    "stock": "in",
-   "available": 278,
+   "available": 276,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 4.6,
@@ -15285,13 +15285,498 @@
    ]
   },
   {
+   "sku": "210-BTTF",
+   "name": "Dell 24 240Hz Monitor - SE2426HG",
+   "brand": "Dell",
+   "category": "Monitors & stands",
+   "price": 2810,
+   "stock": "in",
+   "available": 14,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 3.09,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338032/210-BTTF_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_5.jpg"
+   ],
+   "description": "DELL SE2426HG. Display diagonal: 60.5 cm (23.8\"), Display resolution: 1920 x 1080 pixels, HD type: Full HD, Display technology: LCD, Response time: 0.5 ms, Native aspect ratio: 16:9, Viewing angle, horizontal: 178°, Viewing angle, vertical: 178°. VESA mounting. Product colour: Black",
+   "strap": "60.5 cm (23.8\"), 1920 x 1080 pixels, Full HD, LCD, 0.5 ms, Black",
+   "warranty": "",
+   "highlights": [
+    [
+     "Display diagonal",
+     "60.5 cm (23.8\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1080 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "Response time",
+     "0.5 ms"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "60.5 cm (23.8\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1080 pixels"
+      ],
+      [
+       "HD type",
+       "Full HD"
+      ],
+      [
+       "Native aspect ratio",
+       "16:9"
+      ],
+      [
+       "Display technology",
+       "LCD"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "LED backlight",
+       "Yes"
+      ],
+      [
+       "Backlight type",
+       "Edge LED"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "Display brightness (typical)",
+       "300 cd/m²"
+      ],
+      [
+       "Response time",
+       "0.5 ms"
+      ],
+      [
+       "Response time measurement type",
+       "GTG (Gray to Gray)"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Screen shape",
+       "Flat"
+      ],
+      [
+       "Supported graphics resolutions",
+       "640 x 480 (VGA), 720 x 400, 800 x 600 (SVGA), 1024 x 768 (XGA), 1152 x 864 (XGA+), 1280 x 800 (WXGA), 1280 x 1024 (SXGA), 1680 x 1050 (WSXGA+), 1920 x 1080 (HD 1080)"
+      ],
+      [
+       "Supported video modes",
+       "480p, 576p, 720p, 1080i, 1080p"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "1000:1"
+      ],
+      [
+       "Maximum refresh rate",
+       "240 Hz"
+      ],
+      [
+       "Viewing angle, horizontal",
+       "178°"
+      ],
+      [
+       "Viewing angle, vertical",
+       "178°"
+      ],
+      [
+       "Display number of colours",
+       "16.7 million colours"
+      ],
+      [
+       "Response time (fast)",
+       "5 ms"
+      ],
+      [
+       "Pixel pitch",
+       "0.2745 x 0.2745 mm"
+      ],
+      [
+       "Pixel density",
+       "93 ppi"
+      ],
+      [
+       "Viewable size, horizontal",
+       "52.7 cm"
+      ],
+      [
+       "Viewable size, vertical",
+       "29.6 cm"
+      ],
+      [
+       "Digital horizontal frequency",
+       "30 - 280 kHz"
+      ],
+      [
+       "Digital vertical frequency",
+       "48 - 240 Hz"
+      ],
+      [
+       "Display diagonal (metric)",
+       "60.47 cm"
+      ],
+      [
+       "High Dynamic Range (HDR) supported",
+       "Yes"
+      ],
+      [
+       "High Dynamic Range (HDR) technology",
+       "High Dynamic Range 10 (HDR10)"
+      ],
+      [
+       "Surface hardness",
+       "3H"
+      ],
+      [
+       "sRGB coverage (typical)",
+       "99%"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "NVIDIA G-SYNC",
+       "No"
+      ],
+      [
+       "AMD FreeSync",
+       "Yes"
+      ],
+      [
+       "AMD FreeSync type",
+       "FreeSync Premium"
+      ],
+      [
+       "Game mode",
+       "Yes"
+      ],
+      [
+       "Smart modes",
+       "FPS, MOBA/RTS, Sports, RPG"
+      ]
+     ]
+    ],
+    [
+     "Multimedia",
+     [
+      [
+       "Built-in speaker(s)",
+       "No"
+      ],
+      [
+       "Built-in camera",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Market positioning",
+       "Gaming"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Front bezel colour",
+       "Black"
+      ],
+      [
+       "Detachable stand",
+       "Yes"
+      ],
+      [
+       "Feet colour",
+       "Black"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Built-in USB hub",
+       "No"
+      ],
+      [
+       "HDMI",
+       "Yes"
+      ],
+      [
+       "HDMI ports quantity",
+       "2"
+      ],
+      [
+       "DisplayPorts quantity",
+       "1"
+      ],
+      [
+       "DisplayPort out version",
+       "1.4"
+      ],
+      [
+       "Headphone out",
+       "Yes"
+      ],
+      [
+       "Headphone connectivity",
+       "3.5 mm"
+      ],
+      [
+       "HDCP",
+       "Yes"
+      ],
+      [
+       "HDCP version",
+       "2.3"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "VESA mounting",
+       "Yes"
+      ],
+      [
+       "Panel mounting interface",
+       "100 x 100 mm"
+      ],
+      [
+       "Cable management",
+       "Yes"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Kensington"
+      ],
+      [
+       "Height adjustment",
+       "No"
+      ],
+      [
+       "Tilt adjustment",
+       "Yes"
+      ],
+      [
+       "Tilt angle range",
+       "-5 - 21°"
+      ],
+      [
+       "On Screen Display (OSD)",
+       "Yes"
+      ],
+      [
+       "Plug and Play",
+       "Yes"
+      ],
+      [
+       "LED indicators",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Energy efficiency class (SDR)",
+       "D"
+      ],
+      [
+       "Energy efficiency class (HDR)",
+       "E"
+      ],
+      [
+       "Energy consumption (SDR) per 1000 hours",
+       "14 kWh"
+      ],
+      [
+       "Energy consumption (HDR) per 1000 hours",
+       "18 kWh"
+      ],
+      [
+       "Power consumption (typical)",
+       "14 W"
+      ],
+      [
+       "Power consumption (standby)",
+       "0.3 W"
+      ],
+      [
+       "Power consumption (max)",
+       "40 W"
+      ],
+      [
+       "Power consumption (off)",
+       "0.3 W"
+      ],
+      [
+       "AC input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC input frequency",
+       "50/60 Hz"
+      ],
+      [
+       "Power supply type",
+       "Internal"
+      ],
+      [
+       "Energy efficiency scale",
+       "A to G"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 80%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 90%"
+      ],
+      [
+       "Operating altitude",
+       "0 - 5000 m"
+      ],
+      [
+       "Non-operating altitude",
+       "5000 - 12192 m"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width (with stand)",
+       "538.8 mm"
+      ],
+      [
+       "Depth (with stand)",
+       "188 mm"
+      ],
+      [
+       "Height (with stand)",
+       "412.3 mm"
+      ],
+      [
+       "Weight (with stand)",
+       "3.09 kg"
+      ],
+      [
+       "Width (without stand)",
+       "538.8 mm"
+      ],
+      [
+       "Depth (without stand)",
+       "47.2 mm"
+      ],
+      [
+       "Height (without stand)",
+       "317.1 mm"
+      ],
+      [
+       "Weight (without stand)",
+       "2.72 kg"
+      ],
+      [
+       "Bezel width (side)",
+       "5.9 mm"
+      ],
+      [
+       "Bezel width (top)",
+       "5.9 mm"
+      ],
+      [
+       "Bezel width (bottom)",
+       "1.47 cm"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compliance certificates",
+       "RoHS"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "210-BVHR",
    "name": "Dell Pro P 27 USB-C Hub Conferencing Monitor - P2726DEB",
    "brand": "Dell",
    "category": "Monitors & stands",
    "price": 9740,
    "stock": "low",
-   "available": 3,
+   "available": 2,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 6.74,
@@ -25117,13 +25602,176 @@
    "specGroups": []
   },
   {
+   "sku": "570-AAIS",
+   "name": "Dell Wired Mouse - MS116 - Black",
+   "brand": "Dell",
+   "category": "Keyboards & mice",
+   "price": 260,
+   "stock": "in",
+   "available": 38,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.09,
+   "badges": [
+    "Best seller"
+   ],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566256/570-AAIS_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566255/570-AAIS_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566255/570-AAIS_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566251/570-AAIS_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566252/570-AAIS_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566252/570-AAIS_5.jpg"
+   ],
+   "description": "The Dell Multimedia Keyboard provides a convenient keyboard solution for everyday home or office computing uses.",
+   "strap": "Ambidextrous, Optical, USB Type-A, 1000 DPI, Black",
+   "warranty": "1 Year",
+   "highlights": [
+    [
+     "Form factor",
+     "Ambidextrous"
+    ],
+    [
+     "Movement resolution",
+     "1000 DPI"
+    ],
+    [
+     "Buttons quantity",
+     "2"
+    ],
+    [
+     "Cable length",
+     "1.8 m"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ],
+    [
+     "Weight",
+     "90 g"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Mouse",
+     [
+      [
+       "Number of scroll wheels",
+       "1"
+      ],
+      [
+       "Scrolling directions",
+       "Vertical"
+      ],
+      [
+       "Purpose",
+       "Office"
+      ],
+      [
+       "Device interface",
+       "USB Type-A"
+      ],
+      [
+       "Movement detection technology",
+       "Optical"
+      ],
+      [
+       "Movement resolution",
+       "1000 DPI"
+      ],
+      [
+       "Buttons type",
+       "Pressed buttons"
+      ],
+      [
+       "Scroll type",
+       "Wheel"
+      ],
+      [
+       "Scroll",
+       "Yes"
+      ],
+      [
+       "Buttons quantity",
+       "2"
+      ],
+      [
+       "Recommended usage",
+       "Universal"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Form factor",
+       "Ambidextrous"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Surface coloration",
+       "Monochromatic"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "Cable length",
+       "1.8 m"
+      ],
+      [
+       "Plug and Play",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power source",
+       "Cable"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Weight",
+       "90 g"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compatibility",
+       "- Alienware 13 R2, 13 R3, 15 R2, 15 R3, 17 R2, 17 R3, 17 R4, Alpha R2, Area-51 R3, Area-51 R4, Aurora R5, Aurora R6, M11xR2, M17, X51 R3 - Dell Chromebook 3120 - Dell Inspiron 11 3162, 11 3168, 11 3169, 11 3179, 13 5368 2-in-1, 13 5378 2-in-1, 13 7353, 13 7368 2-in-1, 13 7378 2-in-1, 14 3421, 14 7460, 15 3537, 15 3555, 15 3559, 15 3565, 15 3567, 15 5551, 15 5565, 15 5566, 15 5567, 15 5568 2-in-1, 15 5576 Gaming, 15 5577 Gaming, 15 5578 2-in-1, 15 7558, 15 7560, 15 7569 2-in-1, 15 7579 2-in-1, 15 Gaming 7566, 15 Gaming 7567, 15 Gaming 7577, 15 N5010, 15 N5030, 15 N5040, 15 N5050, 15R 5520, 15R N5110, 17 5765, 17 5767, 17 7778 2-in-1, 17 7779 2-in-1, 17R 5720, 17R 5721, 17R 7720, 20 3064, 24 3464, 24 5459 AIO, 27 7775, 3043, 3045, 3048, 3052, 3059, 3152, 3250, 3252, 3263, 3264 AIO, 3265, 3268, 3452, 3455, 3458, 3459, 3552, 3558, 3650, 3655, 3656, 3662, 3668, 3780, 5348, 5458, 5459, 5545, 5552, 5555, 5558, 5559, 5675, 5755, 5758, 5759, 7359, 7459, 7559, 7568, Mini 10 1010, Mini 10 1012, Mini 10v 1018 - Dell Latitude 12 Rugged Tablet 7202, 3180, 3189, 3350, 3460, 3470, 3480, 3560, 3570, 3580, 5175 2-in-1, 5179, 5280, 5285 2-in-1, 5289 2-In-1, 5414 Rugged, 5480, 5580, 7200 2-in-1, 7212 Rugged Extreme Tablet, 7214 Rugged Extreme, 7275, 7280, 7285 2-in-1, 7370, 7380, 7389 2-in-1, 7400 2-in-1, 7414 Rugged Extreme, 7480, D630 ATG, D630 XFR, E5270, E5470, E5570, E7270, E7470 - Dell OptiPlex 3040, 3046, 3050, 3240, 5040, 5050, 5055, 5250 All In One, 7040, 7050, 7440, 7450, 9010 All In One, 9020 All In One - Dell Precision 5720 AIO, T1650 - Dell Precision Mobile Workstation 3510, 3520, 5510, 5520, 5540, 7510, 7520, 7710, 7720 - Dell Precision Rack 7910 - Dell Precision Tower 3420, 3620 - Dell Venue 10 7040, 10 Pro (5056), 8 Pro (5855) - Dell Vostro 14 5468, 15 5568, 200s, 260s, 3459, 3559, 3905, 5459 - Dell XPS 12 9250, 13 9350, 13 9360, 13 9365 2-in-1, 15 (9530), 15 9550, 15 9560, 27 7760, 8900, 8910, 8920, One 2710, One 2720"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "570-AAMH",
    "name": "Dell Wireless Mouse-WM126",
    "brand": "Dell",
    "category": "Keyboards & mice",
    "price": 330,
    "stock": "in",
-   "available": 73,
+   "available": 69,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.058,
@@ -26144,7 +26792,7 @@
    "category": "Keyboards & mice",
    "price": 1094,
    "stock": "in",
-   "available": 17,
+   "available": 16,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.057,
@@ -27443,7 +28091,7 @@
    "category": "Keyboards & mice",
    "price": 290,
    "stock": "in",
-   "available": 35,
+   "available": 33,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.082,
@@ -27879,7 +28527,7 @@
    "category": "Keyboards & mice",
    "price": 880,
    "stock": "in",
-   "available": 156,
+   "available": 155,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.4,
@@ -33752,7 +34400,7 @@
    "category": "Laptops & desktops",
    "price": 43575,
    "stock": "in",
-   "available": 100,
+   "available": 101,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.92,
@@ -34450,6 +35098,712 @@
       [
        "Weight",
        "1.92 kg"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "BTO109_PC14250_EMEA",
+   "name": "Dell Pro 14|U7-265U|16GB|512GB SSD|FgrPr|W11 Pro|IR Cam & Mic|WLAN + BT|14.0” FHD+|Backlit Kb|3 Cell ProSupport and Next Business Day Onsite Service 36 Months",
+   "brand": "Dell",
+   "category": "Laptops & desktops",
+   "price": 45085,
+   "stock": "low",
+   "available": 3,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 1.36,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990728/BTO109_PC14250_EMEA_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990726/BTO109_PC14250_EMEA_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990728/BTO109_PC14250_EMEA_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990731/BTO109_PC14250_EMEA_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990727/BTO109_PC14250_EMEA_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990727/BTO109_PC14250_EMEA_5.jpg"
+   ],
+   "description": "DELL Pro 14 PC14250. Product type: Laptop, Form factor: Clamshell. Processor family: Intel Core Ultra 7, Processor model: 265U. Display diagonal: 35.6 cm (14\"), HD type: Full HD+, Display resolution: 1920 x 1200 pixels. Internal memory: 16 GB, Internal memory type: DDR5-SDRAM. Total storage capacity: 512 GB, Storage media: SSD. On-board graphics card model: Intel® Graphics. Operating system installed: Windows 11 Pro. Product colour: Platinum. Weight: 1.36 kg",
+   "strap": "Intel Core Ultra 7, 35.6 cm (14\"), 1920 x 1200 pixels, 16 GB, 512 GB, Windows 11 Pro",
+   "warranty": "",
+   "highlights": [
+    [
+     "Display diagonal",
+     "35.6 cm (14\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1200 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "60 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "SSD capacity",
+     "512 GB"
+    ],
+    [
+     "Form factor",
+     "Clamshell"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Design",
+     [
+      [
+       "Colour name",
+       "Platinum Silver Color (Metallic Finish)"
+      ],
+      [
+       "Product type",
+       "Laptop"
+      ],
+      [
+       "Product colour",
+       "Platinum"
+      ],
+      [
+       "Form factor",
+       "Clamshell"
+      ],
+      [
+       "Intel® vPro™ Platform Eligibility",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "35.6 cm (14\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1200 pixels"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "HD type",
+       "Full HD+"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "Native aspect ratio",
+       "16:10"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Display brightness",
+       "300 cd/m²"
+      ],
+      [
+       "Pixel density",
+       "162 ppi"
+      ],
+      [
+       "RGB colour space",
+       "NTSC"
+      ],
+      [
+       "Colour gamut",
+       "45%"
+      ],
+      [
+       "Maximum refresh rate",
+       "60 Hz"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "800:1"
+      ]
+     ]
+    ],
+    [
+     "Processor",
+     [
+      [
+       "Processor manufacturer",
+       "Intel"
+      ],
+      [
+       "Processor family",
+       "Intel Core Ultra 7"
+      ],
+      [
+       "Processor generation",
+       "Intel Core Ultra (Series 2)"
+      ],
+      [
+       "Processor model",
+       "265U"
+      ],
+      [
+       "Processor cores",
+       "12"
+      ],
+      [
+       "Processor threads",
+       "14"
+      ],
+      [
+       "Processor boost frequency",
+       "5.3 GHz"
+      ],
+      [
+       "Performance cores",
+       "2"
+      ],
+      [
+       "Efficient cores",
+       "8"
+      ],
+      [
+       "Low Power Efficient-cores",
+       "2"
+      ],
+      [
+       "Performance-core Max Turbo Frequency",
+       "5.3 GHz"
+      ],
+      [
+       "Efficient-core Max Turbo Frequency",
+       "4.2 GHz"
+      ],
+      [
+       "Low Power Efficient-core Max Turbo Frequency",
+       "2.4 GHz"
+      ],
+      [
+       "Performance-core base frequency",
+       "2.1 GHz"
+      ],
+      [
+       "Efficient-core base frequency",
+       "1.7 GHz"
+      ],
+      [
+       "Low Power Efficient-core Base Frequency",
+       "700 MHz"
+      ],
+      [
+       "Processor cache",
+       "12 MB"
+      ],
+      [
+       "Processor base power",
+       "15 W"
+      ],
+      [
+       "Maximum turbo power",
+       "57 W"
+      ]
+     ]
+    ],
+    [
+     "Neural processor unit (NPU)",
+     [
+      [
+       "Neural processor unit (NPU)",
+       "Intel AI Boost"
+      ],
+      [
+       "Sparsity support",
+       "Yes"
+      ],
+      [
+       "Windows Studio effects support",
+       "Yes"
+      ],
+      [
+       "AI software frameworks supported by NPU",
+       "DirectML, ONNX RT, OpenVINO, Windows ML"
+      ],
+      [
+       "NPU performance up to",
+       "12 TOPs"
+      ]
+     ]
+    ],
+    [
+     "Memory",
+     [
+      [
+       "Internal memory",
+       "16 GB"
+      ],
+      [
+       "Internal memory type",
+       "DDR5-SDRAM"
+      ],
+      [
+       "Memory form factor",
+       "SO-DIMM"
+      ],
+      [
+       "Memory layout (slots x size)",
+       "1 x 16 GB"
+      ],
+      [
+       "Memory slots",
+       "2x SO-DIMM"
+      ],
+      [
+       "Maximum internal memory",
+       "64 GB"
+      ],
+      [
+       "Memory data transfer rate",
+       "5600 MT/s"
+      ]
+     ]
+    ],
+    [
+     "Storage",
+     [
+      [
+       "Total storage capacity",
+       "512 GB"
+      ],
+      [
+       "Storage media",
+       "SSD"
+      ],
+      [
+       "Total SSDs capacity",
+       "512 GB"
+      ],
+      [
+       "Number of SSDs installed",
+       "1"
+      ],
+      [
+       "SSD capacity",
+       "512 GB"
+      ],
+      [
+       "SSD interface",
+       "PCI Express"
+      ],
+      [
+       "NVMe",
+       "Yes"
+      ],
+      [
+       "SSD form factor",
+       "M.2"
+      ],
+      [
+       "Optical drive type",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Graphics",
+     [
+      [
+       "Discrete graphics card model",
+       "Not available"
+      ],
+      [
+       "On-board graphics card",
+       "Yes"
+      ],
+      [
+       "On-board GPU manufacturer",
+       "Intel"
+      ],
+      [
+       "Discrete graphics card",
+       "No"
+      ],
+      [
+       "On-board graphics card family",
+       "Intel® Graphics"
+      ],
+      [
+       "On-board graphics card model",
+       "Intel® Graphics"
+      ]
+     ]
+    ],
+    [
+     "Audio",
+     [
+      [
+       "Audio chip",
+       "Realtek ALC3204"
+      ],
+      [
+       "Audio system",
+       "MaxxAudio Pro"
+      ],
+      [
+       "Number of built-in speakers",
+       "2"
+      ],
+      [
+       "Speakers manufacturer",
+       "Waves"
+      ],
+      [
+       "Speaker power",
+       "2.5 W"
+      ],
+      [
+       "Built-in microphone",
+       "Yes"
+      ],
+      [
+       "Number of microphones",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "Camera",
+     [
+      [
+       "Front camera",
+       "Yes"
+      ],
+      [
+       "Front camera resolution (numeric)",
+       "2.07 MP"
+      ],
+      [
+       "Front camera resolution",
+       "1920 x 1080 pixels"
+      ],
+      [
+       "Front camera HD type",
+       "Full HD"
+      ],
+      [
+       "Video capturing speed",
+       "30 fps"
+      ],
+      [
+       "Infrared (IR) camera",
+       "Yes"
+      ],
+      [
+       "Privacy camera",
+       "Yes"
+      ],
+      [
+       "Privacy type",
+       "Privacy shutter"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Top Wi-Fi standard",
+       "Wi-Fi 6E (802.11ax)"
+      ],
+      [
+       "Wi-Fi standards",
+       "Wi-Fi 5 (802.11ac), 802.11b, 802.11g, Wi-Fi 4 (802.11n), Wi-Fi 6E (802.11ax)"
+      ],
+      [
+       "Mobile network connection",
+       "No"
+      ],
+      [
+       "Antenna type",
+       "2x2"
+      ],
+      [
+       "WLAN controller model",
+       "Intel Wi-Fi 6E AX211"
+      ],
+      [
+       "WLAN controller manufacturer",
+       "Intel"
+      ],
+      [
+       "Ethernet LAN",
+       "Yes"
+      ],
+      [
+       "Ethernet LAN data rates",
+       "10,100,1000 Mbit/s"
+      ],
+      [
+       "Bluetooth",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
+       "2"
+      ],
+      [
+       "USB 3.2 Gen 2 (3.1 Gen 2) Type-C ports quantity",
+       "1"
+      ],
+      [
+       "Ethernet LAN (RJ-45) ports",
+       "1"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "2.1"
+      ],
+      [
+       "Thunderbolt 4 ports quantity",
+       "1"
+      ],
+      [
+       "Intel® Thunderbolt 4",
+       "Yes"
+      ],
+      [
+       "Combo headphone/mic port",
+       "Yes"
+      ],
+      [
+       "Power adapter barrel connector",
+       "4.5 mm"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ],
+      [
+       "PowerShare",
+       "Yes"
+      ],
+      [
+       "Number of USB ports with PowerShare support",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "Hall sensor",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Keyboard",
+     [
+      [
+       "Pointing device",
+       "Touchpad"
+      ],
+      [
+       "Numeric keypad",
+       "No"
+      ],
+      [
+       "Keyboard backlit",
+       "Yes"
+      ],
+      [
+       "Copilot key",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Software",
+     [
+      [
+       "Operating system architecture",
+       "64-bit"
+      ],
+      [
+       "Trial software",
+       "McAfee Business Protection 1-year,No Microsoft Office License included (Fed and Premier, Exception Only)"
+      ],
+      [
+       "Operating system installed",
+       "Windows 11 Pro"
+      ]
+     ]
+    ],
+    [
+     "Battery",
+     [
+      [
+       "Number of battery cells",
+       "3"
+      ],
+      [
+       "Battery capacity",
+       "55 Wh"
+      ],
+      [
+       "Battery recharge time",
+       "4 h"
+      ],
+      [
+       "Fast charging",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "AC adapter power",
+       "65 W"
+      ],
+      [
+       "AC adapter frequency",
+       "50 - 60 Hz"
+      ],
+      [
+       "AC adapter input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "DC-in jack",
+       "Yes"
+      ],
+      [
+       "USB Type-C charging port",
+       "Yes"
+      ],
+      [
+       "USB Type-C required charging power (min)",
+       "27 W"
+      ],
+      [
+       "USB Type-C required charging power (max)",
+       "65 W"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ],
+      [
+       "USB charging voltage",
+       "5,9,15,20 V"
+      ]
+     ]
+    ],
+    [
+     "Security",
+     [
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Wedge"
+      ],
+      [
+       "Fingerprint reader",
+       "Yes"
+      ],
+      [
+       "Trusted Platform Module (TPM)",
+       "Yes"
+      ],
+      [
+       "Trusted Platform Module (TPM) version",
+       "2.0"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-40 - 65 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "0 - 90%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "0 - 90%"
+      ],
+      [
+       "Operating altitude",
+       "-15.2 - 3048 m"
+      ],
+      [
+       "Non-operating altitude",
+       "-15.2 - 10668 m"
+      ],
+      [
+       "Operating shock",
+       "140 G"
+      ],
+      [
+       "Operating vibration",
+       "0.66 G"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "313.7 mm"
+      ],
+      [
+       "Depth",
+       "225.3 mm"
+      ],
+      [
+       "Height (front)",
+       "1.89 cm"
+      ],
+      [
+       "Height (rear)",
+       "2.04 cm"
+      ],
+      [
+       "Weight",
+       "1.36 kg"
       ]
      ]
     ]
@@ -36583,7 +37937,7 @@
    "category": "Laptops & desktops",
    "price": 60715,
    "stock": "in",
-   "available": 17,
+   "available": 12,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.53,
@@ -38426,7 +39780,7 @@
    "category": "Laptops & desktops",
    "price": 40170,
    "stock": "in",
-   "available": 25,
+   "available": 20,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.75,
@@ -43036,7 +44390,7 @@
    "category": "Bags & cases",
    "price": 1120,
    "stock": "in",
-   "available": 57,
+   "available": 63,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.01,
