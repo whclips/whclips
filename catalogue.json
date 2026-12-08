@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-08T08:05:05+00:00",
- "pricedAt": "2026-12-08T08:05:05+00:00",
- "priceValidUntil": "2026-12-08T10:05:05+00:00",
+ "generatedAt": "2026-12-08T08:35:04+00:00",
+ "pricedAt": "2026-12-08T08:35:04+00:00",
+ "priceValidUntil": "2026-12-08T10:35:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 165,
+ "count": 164,
  "items": [
   {
    "sku": "13L74AA",
@@ -241,7 +241,7 @@
    "category": "Bags & cases",
    "price": 910,
    "stock": "in",
-   "available": 159,
+   "available": 122,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.48,
@@ -14650,7 +14650,7 @@
    "category": "Cables, power & docks",
    "price": 6770,
    "stock": "in",
-   "available": 25,
+   "available": 24,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.567,
@@ -20094,7 +20094,7 @@
    "category": "Keyboards & mice",
    "price": 270,
    "stock": "in",
-   "available": 95,
+   "available": 87,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.081,
@@ -22270,7 +22270,7 @@
    "category": "Bags & cases",
    "price": 660,
    "stock": "in",
-   "available": 212,
+   "available": 211,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.6,
@@ -25602,176 +25602,13 @@
    "specGroups": []
   },
   {
-   "sku": "570-AAIS",
-   "name": "Dell Wired Mouse - MS116 - Black",
-   "brand": "Dell",
-   "category": "Keyboards & mice",
-   "price": 260,
-   "stock": "in",
-   "available": 26,
-   "freeDelivery": false,
-   "digital": false,
-   "shipKg": 0.09,
-   "badges": [
-    "Best seller"
-   ],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566256/570-AAIS_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566255/570-AAIS_1.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566255/570-AAIS_2.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566251/570-AAIS_3.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566252/570-AAIS_4.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566252/570-AAIS_5.jpg"
-   ],
-   "description": "The Dell Multimedia Keyboard provides a convenient keyboard solution for everyday home or office computing uses.",
-   "strap": "Ambidextrous, Optical, USB Type-A, 1000 DPI, Black",
-   "warranty": "1 Year",
-   "highlights": [
-    [
-     "Form factor",
-     "Ambidextrous"
-    ],
-    [
-     "Movement resolution",
-     "1000 DPI"
-    ],
-    [
-     "Buttons quantity",
-     "2"
-    ],
-    [
-     "Cable length",
-     "1.8 m"
-    ],
-    [
-     "Product colour",
-     "Black"
-    ],
-    [
-     "Weight",
-     "90 g"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Mouse",
-     [
-      [
-       "Number of scroll wheels",
-       "1"
-      ],
-      [
-       "Scrolling directions",
-       "Vertical"
-      ],
-      [
-       "Purpose",
-       "Office"
-      ],
-      [
-       "Device interface",
-       "USB Type-A"
-      ],
-      [
-       "Movement detection technology",
-       "Optical"
-      ],
-      [
-       "Movement resolution",
-       "1000 DPI"
-      ],
-      [
-       "Buttons type",
-       "Pressed buttons"
-      ],
-      [
-       "Scroll type",
-       "Wheel"
-      ],
-      [
-       "Scroll",
-       "Yes"
-      ],
-      [
-       "Buttons quantity",
-       "2"
-      ],
-      [
-       "Recommended usage",
-       "Universal"
-      ]
-     ]
-    ],
-    [
-     "Design",
-     [
-      [
-       "Form factor",
-       "Ambidextrous"
-      ],
-      [
-       "Product colour",
-       "Black"
-      ],
-      [
-       "Surface coloration",
-       "Monochromatic"
-      ]
-     ]
-    ],
-    [
-     "Ergonomics",
-     [
-      [
-       "Cable length",
-       "1.8 m"
-      ],
-      [
-       "Plug and Play",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Power",
-     [
-      [
-       "Power source",
-       "Cable"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Weight",
-       "90 g"
-      ]
-     ]
-    ],
-    [
-     "Other features",
-     [
-      [
-       "Compatibility",
-       "- Alienware 13 R2, 13 R3, 15 R2, 15 R3, 17 R2, 17 R3, 17 R4, Alpha R2, Area-51 R3, Area-51 R4, Aurora R5, Aurora R6, M11xR2, M17, X51 R3 - Dell Chromebook 3120 - Dell Inspiron 11 3162, 11 3168, 11 3169, 11 3179, 13 5368 2-in-1, 13 5378 2-in-1, 13 7353, 13 7368 2-in-1, 13 7378 2-in-1, 14 3421, 14 7460, 15 3537, 15 3555, 15 3559, 15 3565, 15 3567, 15 5551, 15 5565, 15 5566, 15 5567, 15 5568 2-in-1, 15 5576 Gaming, 15 5577 Gaming, 15 5578 2-in-1, 15 7558, 15 7560, 15 7569 2-in-1, 15 7579 2-in-1, 15 Gaming 7566, 15 Gaming 7567, 15 Gaming 7577, 15 N5010, 15 N5030, 15 N5040, 15 N5050, 15R 5520, 15R N5110, 17 5765, 17 5767, 17 7778 2-in-1, 17 7779 2-in-1, 17R 5720, 17R 5721, 17R 7720, 20 3064, 24 3464, 24 5459 AIO, 27 7775, 3043, 3045, 3048, 3052, 3059, 3152, 3250, 3252, 3263, 3264 AIO, 3265, 3268, 3452, 3455, 3458, 3459, 3552, 3558, 3650, 3655, 3656, 3662, 3668, 3780, 5348, 5458, 5459, 5545, 5552, 5555, 5558, 5559, 5675, 5755, 5758, 5759, 7359, 7459, 7559, 7568, Mini 10 1010, Mini 10 1012, Mini 10v 1018 - Dell Latitude 12 Rugged Tablet 7202, 3180, 3189, 3350, 3460, 3470, 3480, 3560, 3570, 3580, 5175 2-in-1, 5179, 5280, 5285 2-in-1, 5289 2-In-1, 5414 Rugged, 5480, 5580, 7200 2-in-1, 7212 Rugged Extreme Tablet, 7214 Rugged Extreme, 7275, 7280, 7285 2-in-1, 7370, 7380, 7389 2-in-1, 7400 2-in-1, 7414 Rugged Extreme, 7480, D630 ATG, D630 XFR, E5270, E5470, E5570, E7270, E7470 - Dell OptiPlex 3040, 3046, 3050, 3240, 5040, 5050, 5055, 5250 All In One, 7040, 7050, 7440, 7450, 9010 All In One, 9020 All In One - Dell Precision 5720 AIO, T1650 - Dell Precision Mobile Workstation 3510, 3520, 5510, 5520, 5540, 7510, 7520, 7710, 7720 - Dell Precision Rack 7910 - Dell Precision Tower 3420, 3620 - Dell Venue 10 7040, 10 Pro (5056), 8 Pro (5855) - Dell Vostro 14 5468, 15 5568, 200s, 260s, 3459, 3559, 3905, 5459 - Dell XPS 12 9250, 13 9350, 13 9360, 13 9365 2-in-1, 15 (9530), 15 9550, 15 9560, 27 7760, 8900, 8910, 8920, One 2710, One 2720"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
    "sku": "570-AAMH",
    "name": "Dell Wireless Mouse-WM126",
    "brand": "Dell",
    "category": "Keyboards & mice",
    "price": 330,
    "stock": "in",
-   "available": 87,
+   "available": 73,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.058,
@@ -27244,7 +27081,7 @@
    "category": "Keyboards & mice",
    "price": 1007,
    "stock": "in",
-   "available": 19,
+   "available": 18,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.08,
@@ -41010,7 +40847,7 @@
   },
   {
    "sku": "PV15250_RPLU_002_M",
-   "name": "Dell Pro 15 Essential PV15250|i7-1355U|16GB|512GB SSD|Intel Graphics|FgrPr|W11 Pro|WLAN + BT|15.6\" FHD|Kb|4 Cell|65W ProSupport and Next Business Day Onsite Service 36 Months",
+   "name": "Dell Pro 15 Essential PV15250|i7-1355U|16GB|512GB SSD|Intel Graphics|FgrPr|W11 Pro|WLAN + BT|15.6” FHD|Kb|4 Cell|65W ProSupport and Next Business Day Onsite Service 36 Months",
    "brand": "Dell",
    "category": "Laptops & desktops",
    "price": 25510,
@@ -43214,7 +43051,7 @@
    "category": "Storage & memory",
    "price": 2460,
    "stock": "in",
-   "available": 45,
+   "available": 44,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.006,
