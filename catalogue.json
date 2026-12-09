@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T10:05:03+00:00",
- "pricedAt": "2026-12-09T10:05:03+00:00",
- "priceValidUntil": "2026-12-09T12:05:03+00:00",
+ "generatedAt": "2026-12-09T10:35:05+00:00",
+ "pricedAt": "2026-12-09T10:35:05+00:00",
+ "priceValidUntil": "2026-12-09T12:35:05+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 164,
+ "count": 165,
  "items": [
   {
    "sku": "13L74AA",
@@ -241,11 +241,13 @@
    "category": "Bags & cases",
    "price": 910,
    "stock": "in",
-   "available": 122,
+   "available": 212,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.48,
-   "badges": [],
+   "badges": [
+    "Bargain"
+   ],
    "attributes": [],
    "promo": false,
    "images": [
@@ -8307,7 +8309,7 @@
    "category": "Monitors & stands",
    "price": 2150,
    "stock": "in",
-   "available": 206,
+   "available": 201,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 2.62,
@@ -9346,7 +9348,7 @@
    "category": "Monitors & stands",
    "price": 18690,
    "stock": "in",
-   "available": 14,
+   "available": 12,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 6.37,
@@ -10904,7 +10906,7 @@
    "category": "Monitors & stands",
    "price": 3110,
    "stock": "in",
-   "available": 276,
+   "available": 275,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 4.6,
@@ -13647,7 +13649,7 @@
    "category": "Monitors & stands",
    "price": 4490,
    "stock": "in",
-   "available": 73,
+   "available": 71,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 5.5,
@@ -14818,7 +14820,7 @@
    "category": "Monitors & stands",
    "price": 2810,
    "stock": "in",
-   "available": 14,
+   "available": 12,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 3.09,
@@ -19621,7 +19623,7 @@
    "category": "Keyboards & mice",
    "price": 270,
    "stock": "in",
-   "available": 81,
+   "available": 131,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.081,
@@ -21081,7 +21083,7 @@
    "category": "Bags & cases",
    "price": 540,
    "stock": "in",
-   "available": 29,
+   "available": 25,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.2,
@@ -23942,7 +23944,7 @@
    "category": "Headsets, audio & webcams",
    "price": 6410,
    "stock": "in",
-   "available": 45,
+   "available": 44,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.297,
@@ -25135,7 +25137,7 @@
    "category": "Keyboards & mice",
    "price": 330,
    "stock": "in",
-   "available": 67,
+   "available": 61,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.058,
@@ -27891,7 +27893,7 @@
    "category": "Keyboards & mice",
    "price": 880,
    "stock": "in",
-   "available": 153,
+   "available": 152,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.4,
@@ -28394,7 +28396,7 @@
    "category": "Keyboards & mice",
    "price": 900,
    "stock": "in",
-   "available": 32,
+   "available": 26,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.501,
@@ -29919,12 +29921,14 @@
    "brand": "HP",
    "category": "Accessories",
    "price": 630,
-   "stock": "low",
-   "available": 4,
+   "stock": "in",
+   "available": 19,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.16,
-   "badges": [],
+   "badges": [
+    "Bargain"
+   ],
    "attributes": [],
    "promo": false,
    "images": [
@@ -29999,18 +30003,126 @@
    ]
   },
   {
+   "sku": "63B31AA",
+   "name": "HP Accessories HP Essential Nano Combination Cable Lock",
+   "brand": "HP",
+   "category": "Cables, power & docks",
+   "price": 510,
+   "stock": "in",
+   "available": 14,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.16,
+   "badges": [
+    "Bargain"
+   ],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338161/63B31AA_0.jpg"
+   ],
+   "description": "Security Your Way Keep your laptop locked in and secured with the HP Essential Combination Nano Cable Lock, designed for any HP notebook with a Nano lock slot[1]. Choose a code only you'll remember, and loop and lock the cable lock for keyless, worry-free security almost anywhere.",
+   "strap": "1.83 m, Combination lock, Stainless steel",
+   "warranty": "1 year limited warranty",
+   "highlights": [
+    [
+     "Cable length",
+     "1.83 m"
+    ],
+    [
+     "Product colour",
+     "Stainless steel"
+    ],
+    [
+     "Weight",
+     "160 g"
+    ],
+    [
+     "Best uses",
+     "Universal"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Features",
+     [
+      [
+       "Product colour",
+       "Stainless steel"
+      ],
+      [
+       "Best uses",
+       "Universal"
+      ],
+      [
+       "Lock type",
+       "Combination lock"
+      ],
+      [
+       "Country of origin",
+       "China, Taiwan"
+      ],
+      [
+       "Compatibility",
+       "HP Elite Dragonfly 13.5 inch G3 Notebook PC; HP Elite Dragonfly G2 Notebook PC; HP Elite Dragonfly Max Notebook PC; HP Elite x2 G8 Tablet; HP Elite x360 1040 14 inch G9 2-in-1 Notebook PC; HP Elite x360 830 13.3 inch G9 2-in-1 Notebook PC; HP EliteBook 1040 14 inch G9 Notebook PC; HP EliteBook 630 13 inch G9 Notebook PC; HP EliteBook 640 14 inch G9 Notebook PC; HP EliteBook 645 14 inch G9 Notebook PC; HP EliteBook 650 15.6 inch G9 Notebook PC; HP EliteBook 655 15.6 inch G9 Notebook PC; HP EliteBook 830 G8 Notebook PC; HP EliteBook 835 G8 Notebook PC; HP EliteBook 830 G7 Notebook PC; HP EliteBook 840 14 inch G9 Notebook PC; HP EliteBook 845 14 inch G9 Notebook PC; HP EliteBook 840 Aero G8 Notebook PC; HP EliteBook 840 G8 Notebook PC; HP EliteBook 845 G8 Notebook PC; HP EliteBook 850 G8 Notebook PC; HP EliteBook 855 G8 Notebook PC; HP EliteBook 860 16 inch G9 Notebook PC; HP EliteBook 865 16 inch G9 Notebook PC; HP EliteBook x360 1030 G8 Notebook PC; HP EliteBook x360 1040 G8 Notebook PC; HP EliteBook x360 830 G8 Notebook PC; HP Fortis 14 inch G10 Chromebook; HP Pro x360 435 13.3 inch G9 Notebook PC; HP Pro x360 Fortis 11 inch G9 Notebook PC; HP Pro x360 Fortis 11 inch G10 Notebook PC; HP ProBook 430 G8 Notebook PC; HP ProBook 440 14 inch G9 Notebook PC; HP ProBook 445 14 inch G9 Notebook PC; HP ProBook 440 G8 Notebook PC; HP ProBook 445 G8 Notebook PC; HP ProBook 450 G8 Notebook PC; HP ProBook 455 G8 Notebook PC; HP ProBook 450 15.6 inch G9 Notebook PC; HP ProBook 455 15.6 inch G9 Notebook PC; HP ProBook 630 G8 Notebook PC; HP ProBook 640 G8 Notebook PC; HP ProBook 650 G8 Notebook PC; HP ProBook 635 Aero G8 Notebook PC; HP ProBook Fortis 14 inch G10 Notebook PC; HP ProBook Fortis 14 inch G9 Notebook PC; HP ProBook x360 11 G5 EE Notebook PC; HP ProBook x360 11 G6 EE Notebook PC; HP ProBook x360 11 G7 EE Notebook PC; HP ProBook x360 435 G8 Notebook PC; HP ZBook Firefly 14 inch G9 Mobile Workstation PC; HP ZBook Firefly 16 inch G9 Mobile Workstation PC; HP ZBook Firefly 14 inch G8 Mobile Workstation PC; HP ZBook Firefly 15.6 inch G8 Mobile Workstation PC; HP ZBook Fury 16 G9 Mobile Workstation PC; HP ZBook Fury 15.6 inch G8 Mobile Workstation PC; HP ZBook Fury 17.3 inch G8 Mobile Workstation PC; HP ZBook Power 15.6 inch G9 Mobile Workstation PC; HP ZBook Studio 15.6 inch G8 Mobile Workstation PC; HP ZBook Power 15.6 inch G9 Mobile Workstation PC; HP ZBook Power 15.6 inch G8 Mobile Workstation PC; HP ZBook Studio 16 inch G9 Mobile Workstation PC; HP ZHAN 66 Pro A 14 G4 Notebook PC; HP ZHAN 66 Pro A 14 G5 Notebook PC; HP ZHAN 66 Pro 14 G4 Notebook PC; HP ZHAN 66 Pro 14 G5 Notebook PC"
+      ],
+      [
+       "HP segment",
+       "Business"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Cable length",
+       "1.83 m"
+      ],
+      [
+       "Width",
+       "49 mm"
+      ],
+      [
+       "Depth",
+       "18 mm"
+      ],
+      [
+       "Height",
+       "9 mm"
+      ],
+      [
+       "Weight",
+       "160 g"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "-10 - 60 °C"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "6B8Y2AA",
    "name": "HP Accessories Renew Executive 16 Laptop Bag",
    "brand": "HP",
    "category": "Bags & cases",
    "price": 1740,
    "stock": "in",
-   "available": 33,
+   "available": 48,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.86,
    "badges": [
-    "On promotion"
+    "On promotion",
+    "Bargain"
    ],
    "attributes": [],
    "promo": true,
@@ -32366,11 +32478,13 @@
    "category": "Cables, power & docks",
    "price": 3950,
    "stock": "in",
-   "available": 99,
+   "available": 169,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.68,
-   "badges": [],
+   "badges": [
+    "Bargain"
+   ],
    "attributes": [],
    "promo": false,
    "images": [
@@ -33764,7 +33878,7 @@
    "category": "Laptops & desktops",
    "price": 43575,
    "stock": "in",
-   "available": 100,
+   "available": 26,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.92,
@@ -36586,7 +36700,7 @@
    "category": "Laptops & desktops",
    "price": 43125,
    "stock": "in",
-   "available": 8,
+   "available": 13,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.34,
@@ -41734,7 +41848,7 @@
    "category": "Laptops & desktops",
    "price": 26480,
    "stock": "in",
-   "available": 213,
+   "available": 212,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.19,
@@ -43569,11 +43683,13 @@
    "category": "Accessories",
    "price": 520,
    "stock": "in",
-   "available": 56,
+   "available": 71,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.19,
-   "badges": [],
+   "badges": [
+    "Bargain"
+   ],
    "attributes": [],
    "promo": false,
    "images": [
