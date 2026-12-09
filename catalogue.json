@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T12:05:04+00:00",
- "pricedAt": "2026-12-09T12:05:04+00:00",
- "priceValidUntil": "2026-12-09T14:05:04+00:00",
+ "generatedAt": "2026-12-09T12:35:05+00:00",
+ "pricedAt": "2026-12-09T12:35:05+00:00",
+ "priceValidUntil": "2026-12-09T14:35:05+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 165,
+ "count": 164,
  "items": [
   {
    "sku": "13L74AA",
@@ -6139,7 +6139,7 @@
    "category": "Monitors & stands",
    "price": 3160,
    "stock": "in",
-   "available": 73,
+   "available": 71,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 4.04,
@@ -13649,7 +13649,7 @@
    "category": "Monitors & stands",
    "price": 4490,
    "stock": "in",
-   "available": 71,
+   "available": 69,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 5.5,
@@ -22855,7 +22855,7 @@
    "category": "Monitors & stands",
    "price": 6110,
    "stock": "low",
-   "available": 2,
+   "available": 1,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 10,
@@ -23282,7 +23282,7 @@
    "category": "Cables, power & docks",
    "price": 2020,
    "stock": "in",
-   "available": 15,
+   "available": 14,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1,
@@ -25137,7 +25137,7 @@
    "category": "Keyboards & mice",
    "price": 330,
    "stock": "in",
-   "available": 61,
+   "available": 60,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.058,
@@ -29427,7 +29427,7 @@
    "category": "Keyboards & mice",
    "price": 1900,
    "stock": "in",
-   "available": 37,
+   "available": 36,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.513,
@@ -30420,170 +30420,6 @@
       [
        "Microphone pick-up range",
        "2 m"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
-   "sku": "722-BBCV",
-   "name": "Dell Pro 7 Webcam 4K - WB726",
-   "brand": "Dell",
-   "category": "Headsets, audio & webcams",
-   "price": 4590,
-   "stock": "low",
-   "available": 1,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 0.24,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991095/722-BBCV_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991093/722-BBCV_1.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991094/722-BBCV_2.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991094/722-BBCV_3.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991095/722-BBCV_4.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991096/722-BBCV_5.jpg"
-   ],
-   "description": "An intelligent 4K webcam engineered for full-spectrum clarity and secure workflows, delivering sharp, vibrant visuals for next-level collaboration.",
-   "strap": "3840 x 2160 pixels, 4K Ultra HD, 60 fps, 2160p, 1080p, 4x, 90°",
-   "warranty": "3 Years",
-   "highlights": [
-    [
-     "Interface",
-     "USB-C"
-    ],
-    [
-     "Cable length",
-     "2 m"
-    ],
-    [
-     "Product colour",
-     "Black"
-    ],
-    [
-     "Weight",
-     "240.4 g"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Performance",
-     [
-      [
-       "Maximum video resolution",
-       "3840 x 2160 pixels"
-      ],
-      [
-       "Maximum frame rate",
-       "60 fps"
-      ],
-      [
-       "Camera HD type",
-       "4K Ultra HD"
-      ],
-      [
-       "Supported video modes",
-       "2160p, 1080p"
-      ],
-      [
-       "Auto focus",
-       "Yes"
-      ],
-      [
-       "Zoom capability",
-       "Yes"
-      ],
-      [
-       "Digital zoom",
-       "4x"
-      ],
-      [
-       "Face tracking",
-       "Yes"
-      ],
-      [
-       "Diagonal field of view",
-       "90°"
-      ]
-     ]
-    ],
-    [
-     "Design",
-     [
-      [
-       "Interface",
-       "USB-C"
-      ],
-      [
-       "Product colour",
-       "Black"
-      ],
-      [
-       "Mounting type",
-       "Clip"
-      ],
-      [
-       "Sensor type",
-       "CMOS"
-      ],
-      [
-       "Cable length",
-       "2 m"
-      ],
-      [
-       "High Dynamic Range (HDR) supported",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Software",
-     [
-      [
-       "Windows operating systems supported",
-       "Yes"
-      ],
-      [
-       "Mac operating systems supported",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "54 mm"
-      ],
-      [
-       "Depth",
-       "660.4 mm"
-      ],
-      [
-       "Height",
-       "37 mm"
-      ],
-      [
-       "Weight",
-       "240.4 g"
-      ]
-     ]
-    ],
-    [
-     "Microphone",
-     [
-      [
-       "Built-in microphone",
-       "Yes"
-      ],
-      [
-       "Microphone pick-up range",
-       "3 m"
       ]
      ]
     ]
@@ -43257,7 +43093,7 @@
    "category": "Storage & memory",
    "price": 3750,
    "stock": "in",
-   "available": 58,
+   "available": 43,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.006,
@@ -43870,7 +43706,7 @@
    "category": "Bags & cases",
    "price": 1120,
    "stock": "in",
-   "available": 63,
+   "available": 77,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.01,
