@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T06:35:04+00:00",
- "pricedAt": "2026-12-09T06:35:04+00:00",
- "priceValidUntil": "2026-12-09T08:35:04+00:00",
+ "generatedAt": "2026-12-09T08:05:04+00:00",
+ "pricedAt": "2026-12-09T08:05:04+00:00",
+ "priceValidUntil": "2026-12-09T10:05:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 164,
+ "count": 165,
  "items": [
   {
    "sku": "13L74AA",
@@ -32517,6 +32517,293 @@
       [
        "Certification",
        "Australia MEPS; Bauart; CB; CE; CEL; China CCC; C-Tick; cTUVus; EAC; EUP Lot-5; EUP Lot-6; FCC; ISO 9241-307; KC (Korean) requirements; KCC (Korean) requirements; Korea MEPS (E-standby); NOM (Mexico); PSB for Singapore; RCM; SEPA; S-Mark for Argentina; Taiwan BSMI; VCCI; Vietnam MEPS; EUP Lot-26; Ukraine Energy label; California Energy Commission (CEC); South Africa Energy; Mexico Energy; WW application; UAE; TGM; India BIS; Cambodia ISC; PSE; Works with Chromebook certified; CEL Grade 2"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "9X3V1UT",
+   "name": "HP Accessories HP USB C 100W G6 Dock",
+   "brand": "HP",
+   "category": "Cables, power & docks",
+   "price": 3950,
+   "stock": "in",
+   "available": 99,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.68,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338179/9X3V1UT_0.jpg"
+   ],
+   "description": "Power every desk with the dock that redefines its class Kickstart your day with less hassle and more hustle. The HP USB-C 100W G6 Dock boots your ecosystem as you arrive, connects instantly[1] via a single USB-C cable, and streamlines your setup with ample ports and seamless, secure connectivity—all while staying up to date with remote manageability.",
+   "strap": "Wired, USB 3.2 Gen 2 (3.1 Gen 2) Type-C, 100 W, 2500 Mbit/s, Black, Jet black",
+   "warranty": "HP three-year limited warranty",
+   "highlights": [
+    [
+     "Maximum refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Connectivity technology",
+     "Wired"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ],
+    [
+     "Weight",
+     "680 g"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Connectivity technology",
+       "Wired"
+      ],
+      [
+       "Host interface",
+       "USB 3.2 Gen 2 (3.1 Gen 2) Type-C"
+      ],
+      [
+       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
+       "2"
+      ],
+      [
+       "USB 3.2 Gen 2 (3.1 Gen 2) Type-A ports quantity",
+       "1"
+      ],
+      [
+       "USB 3.2 Gen 2 (3.1 Gen 2) Type-C ports quantity",
+       "1"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery up to",
+       "100 W"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "2.1"
+      ],
+      [
+       "DisplayPorts quantity",
+       "2"
+      ],
+      [
+       "DisplayPort version",
+       "1.4"
+      ],
+      [
+       "Microphone in",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Ethernet LAN",
+       "Yes"
+      ],
+      [
+       "Ethernet LAN (RJ-45) ports",
+       "1"
+      ],
+      [
+       "Ethernet LAN data rates",
+       "2500 Mbit/s"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "Colour name",
+       "Jet black"
+      ],
+      [
+       "Card reader integrated",
+       "No"
+      ],
+      [
+       "HD type",
+       "4K Ultra HD"
+      ],
+      [
+       "Maximum digital resolution",
+       "3840 x 2160 pixels"
+      ],
+      [
+       "Maximum refresh rate",
+       "120 Hz"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Nano"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "LED indicators",
+       "Power"
+      ],
+      [
+       "Country of origin",
+       "China, Thailand"
+      ],
+      [
+       "Compatibility",
+       "Tested and supported on select HP commercial PCs. For HP notebook compatibility please visit - https://pcb.inc.hp.com/webapp/#!/us-en and search by notebook. Tested and supported on select 3rd party PCs. Contact your local sales representative to learn more."
+      ],
+      [
+       "HP segment",
+       "Business"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power supply",
+       "120 W"
+      ],
+      [
+       "USB cable length",
+       "1 m"
+      ]
+     ]
+    ],
+    [
+     "Software",
+     [
+      [
+       "Windows operating systems supported",
+       "Windows 10, Windows 11"
+      ],
+      [
+       "Mac operating systems supported",
+       "MacOS"
+      ],
+      [
+       "Linux operating systems supported",
+       "Yes"
+      ],
+      [
+       "Other operating systems supported",
+       "ChromeOS"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 35 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 90%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 95%"
+      ],
+      [
+       "Operating altitude",
+       "-15 - 3048 m"
+      ],
+      [
+       "Non-operating altitude",
+       "-15 - 12192 m"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "121 mm"
+      ],
+      [
+       "Depth",
+       "121 mm"
+      ],
+      [
+       "Height",
+       "51 mm"
+      ],
+      [
+       "Weight",
+       "680 g"
+      ]
+     ]
+    ],
+    [
+     "Brand-specific features",
+     [
+      [
+       "HP GTIN (EAN/UPC) with options",
+       "(ABB) 198415314048; (ABU) 198415314109"
+      ],
+      [
+       "HP GTIN (EAN/UPC)",
+       "198415314048, 198415314109"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compatible operating systems",
+       "Windows 11; Windows 10; macOS; Linux; ThinPro; ChromeOS"
+      ],
+      [
+       "Pallet dimensions (W x D x H) (imperial)",
+       "1199.9 x 997.5 x 145 mm (47.2 x 39.3 x 5.71\")"
+      ],
+      [
+       "Pallet dimensions (W x D x H)",
+       "1200 x 1000 x 145 mm"
+      ],
+      [
+       "UNSPSC-code",
+       "43211602"
+      ],
+      [
+       "Bundled software",
+       "Poly Lens (Cloud, Desktop)"
       ]
      ]
     ]
