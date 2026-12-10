@@ -10,10 +10,12 @@
 <style>
 :root{--bg:#000;--panel:#111;--bubble:#18181b;--line:#27272a;--muted:#a1a1aa;--accent:#6366f1;--me:#4f46e5;--accent-2:#c7d2fe;--link:#a5b4fc;--text:#fff;--bad:#fca5a5}
 *{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;background:#09090b;color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif;display:flex;justify-content:center}
+/* The page itself never scrolls: on a phone the keyboard would push the header off screen.
+   .app is pinned to the visible area (JS keeps its height equal to the visual viewport). */
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{background:#09090b;color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif}
 [hidden]{display:none!important}
-.app{width:100%;max-width:480px;height:100vh;height:100dvh;background:var(--bg);display:flex;flex-direction:column;overflow:hidden;border-left:1px solid #18181b;border-right:1px solid #18181b}
+.app{position:fixed;top:0;left:0;right:0;margin:0 auto;width:100%;max-width:480px;height:100vh;height:100dvh;background:var(--bg);display:flex;flex-direction:column;overflow:hidden;border-left:1px solid #18181b;border-right:1px solid #18181b}
 .strip{background:#1e1b4b;color:var(--accent-2);font-size:12px;line-height:16px;padding:8px 16px;flex:none}
 /* login */
 #login{flex:1;overflow-y:auto;padding:32px 20px;display:flex;flex-direction:column;gap:16px}
@@ -33,14 +35,19 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 .avatar{width:40px;height:40px;border-radius:20px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex:none}
 .who{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
 .who strong{font-size:15px;line-height:20px}
-.who span{font-size:12px;line-height:16px;color:var(--muted)}
+.who span{font-size:12px;line-height:16px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #out{background:none;border:0;color:var(--muted);font:inherit;font-size:12px;cursor:pointer;min-height:44px;padding:0 4px}
-#log{flex:1;overflow-y:auto;padding:12px 16px;display:flex;flex-direction:column;gap:8px;overscroll-behavior:contain}
+#log{flex:1;min-height:0;overflow-y:auto;padding:12px 16px;display:flex;flex-direction:column;gap:8px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .b{max-width:85%;border-radius:12px;padding:10px 12px;font-size:14px;line-height:20px;white-space:pre-wrap;overflow-wrap:anywhere}
 .bot{align-self:flex-start;background:var(--bubble);border-radius:12px 12px 12px 4px}
 .me{align-self:flex-end;background:var(--me);border-radius:12px 12px 4px 12px}
 .done{border:1px solid var(--accent)}
-.typing{color:var(--muted);font-size:13px}
+.time{align-self:center;font-size:11px;color:var(--muted);padding:2px 0}
+.dots{display:inline-flex;gap:4px;padding:4px 2px}
+.dots i{width:6px;height:6px;border-radius:3px;background:var(--muted);animation:blink 1.2s infinite}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.dots i{animation:none;opacity:.6}}
 .cards{display:flex;flex-direction:column;gap:8px;margin-top:8px;white-space:normal}
 .card{background:#000;border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:4px}
 .card strong{font-size:13px;line-height:18px}
@@ -59,7 +66,7 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 </style>
 </head>
 <body>
-<div class="app">
+<div class="app" id="app">
 <div class="strip">Demo by White Horse Clips. The same assistant is coming to WhatsApp.</div>
 
 <section id="login" hidden>
@@ -88,7 +95,7 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 <div id="log" role="log" aria-live="polite"></div>
 <form id="bar" autocomplete="off">
 <label for="msg" class="sr">Message</label>
-<input id="msg" placeholder="Type a message" enterkeyhint="send">
+<input id="msg" placeholder="Type a message" enterkeyhint="send" autocomplete="off">
 <button id="send" type="submit" aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></button>
 </form>
 </section>
@@ -98,11 +105,27 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 	"use strict";
 	// Same switch as members.html and checkout.html: on this PC the page talks to the local dev server.
 	var W = (location.hostname === "localhost" || location.hostname === "127.0.0.1") ? "http://localhost:8787" : "https://whclips-access-gate.green-mouse-5a6e.workers.dev";
-	var KEY = "whc-chat-demo-token";
+	var KEY = "whc-chat-demo-token", PKEY = "whc-chat-demo-profile";
 	var $ = function (id) { return document.getElementById(id); };
 	var token = "", email = "";
 	function store(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
 	function read(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
+	// What the visitor told us at login (name, company), plus a phone once given. Kept in this browser only.
+	var profile = {};
+	try { profile = JSON.parse(read(PKEY) || "{}") || {}; } catch (e) { profile = {}; }
+	function saveProfile() { store(PKEY, JSON.stringify(profile)); }
+	function first(n) { return String(n || "").trim().split(/\s+/)[0] || ""; }
+
+	/* ---------- phone keyboard: keep the app the size of what is visible ---------- */
+	var app = $("app"), vv = window.visualViewport;
+	function fit() {
+		if (!vv) return;
+		app.style.height = vv.height + "px";
+		app.style.top = vv.offsetTop + "px";
+		window.scrollTo(0, 0);
+		var lg = $("log"); if (lg) lg.scrollTop = lg.scrollHeight;
+	}
+	if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); fit(); }
 
 	async function post(path, body) {
 		var r = await fetch(W + path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
@@ -115,6 +138,8 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 	function showLogin(text, bad) {
 		token = ""; store(KEY, null);
 		$("chat").hidden = true; $("login").hidden = false; $("ask").hidden = false; $("verify").hidden = true;
+		if (profile.name) $("name").value = profile.name;
+		if (profile.company) $("company").value = profile.company;
 		say(text, bad);
 	}
 	$("ask").addEventListener("submit", async function (e) {
@@ -124,6 +149,7 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 		var r = await post("/api/request-access", { name: $("name").value.trim(), email: email, company: $("company").value.trim(), context: "the sales and service chat demo" }).catch(function () { return { ok: false, data: {} }; });
 		btn.disabled = false;
 		if (!r.ok) { say(r.data.error || "Could not send the code. Please try again.", true); return; }
+		profile.name = $("name").value.trim(); profile.company = $("company").value.trim(); saveProfile();
 		$("ask").hidden = true; $("verify").hidden = false;
 		$("sent").textContent = "We sent a 6-digit code to " + email + ". It can take a minute.";
 		say(""); $("code").focus();
@@ -134,35 +160,35 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 		var r = await post("/api/verify-code", { email: email, code: $("code").value.trim() }).catch(function () { return { ok: false, data: {} }; });
 		btn.disabled = false;
 		if (!r.ok || !r.data.token) { say(r.data.error || "That code did not work.", true); return; }
+		$("code").blur();
 		store(KEY, r.data.token); say(""); start(r.data.token);
 	});
 	$("out").addEventListener("click", function () { showLogin("Logged out."); });
 
 	/* ---------- chat ---------- */
-	var log = $("log"), input = $("msg"), flow = null, lastAsk = "";
-	var STEPS = {
-		service: [
-			["name", "Let's log a service request. What is your name?"],
-			["company", "Which company are you with?"],
-			["phone", "What number can a technician call you on?"],
-			["machine", "Which machine is it? Make and model if you have it."],
-			["fault", "What is it doing? Describe the fault in a sentence or two."]
-		],
-		person: [
-			["name", "Sure, a person will call you back. What is your name?"],
-			["company", "Which company are you with?"],
-			["phone", "What number should we call?"]
-		]
-	};
+	var log = $("log"), input = $("msg");
+	var flow = null;      // {kind, steps:[{key, ask, check?}], i, answers}
+	var lastAsk = "";     // the last price question or item, carried into a call-back
+	var busy = false;
 	function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 	function scroll() { log.scrollTop = log.scrollHeight; }
-	function bot(text, cls) { var b = el("div", "b bot" + (cls ? " " + cls : ""), text); log.appendChild(b); scroll(); return b; }
-	function me(text) { log.appendChild(el("div", "b me", text)); scroll(); }
+	function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+	function typing() { var b = el("div", "b bot"); var d = el("span", "dots"); d.setAttribute("aria-label", "typing"); d.appendChild(el("i")); d.appendChild(el("i")); d.appendChild(el("i")); b.appendChild(d); log.appendChild(b); scroll(); return b; }
+	// A reply appears after a short "typing" pause, longer for longer replies, like a person on WhatsApp.
+	async function bot(text, cls) {
+		var t = typing();
+		await wait(Math.min(450 + text.length * 12, 1300));
+		t.remove();
+		var b = el("div", "b bot" + (cls ? " " + cls : ""), text); log.appendChild(b); scroll(); return b;
+	}
+	// Once the visitor says something, earlier buttons are stale: remove them, as WhatsApp quick replies do.
+	function me(text) { Array.prototype.forEach.call(log.querySelectorAll(".chips"), function (r) { r.remove(); }); log.appendChild(el("div", "b me", text)); scroll(); }
+	function stamp() { log.appendChild(el("div", "time", "Today " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }))); }
 	function chips(list) {
 		var row = el("div", "chips");
 		list.forEach(function (c) {
 			var b = el("button", "chip", c[0]); b.type = "button";
-			b.addEventListener("click", function () { row.remove(); me(c[0]); c[1](); });
+			b.addEventListener("click", function () { if (busy) return; row.remove(); me(c[0]); c[1](); });
 			row.appendChild(b);
 		});
 		log.appendChild(row); scroll();
@@ -170,6 +196,8 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 	function menu() { chips([["Price check", priceStart], ["Service request", function () { startFlow("service"); }], ["Talk to a person", function () { startFlow("person"); }]]); }
 	// Same format as the client's own pricelist: R169,000.00
 	function rand(n) { var p = Number(n).toFixed(2).split("."); return "R" + p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "." + p[1]; }
+	function digits(t) { return String(t).replace(/\D/g, ""); }
+	function phoneOk(t) { var d = digits(t); return d.length >= 9 && d.length <= 13 && !/^(\d)\1+$/.test(d); }
 
 	async function api(path, body) {
 		body.token = token;
@@ -178,15 +206,18 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 		if (!r.ok) throw new Error(r.data.error || "Something went wrong.");
 		return r.data;
 	}
-	function priceStart() { flow = null; bot("Type what you're looking for: a description, a brand or a stock number. For example: counterbore M8."); input.focus(); }
+
+	async function priceStart() { flow = null; await bot("Type what you're looking for: a description, a brand or a stock number. For example: counterbore M8."); }
 
 	async function ask(text) {
-		lastAsk = text;
-		var wait = bot("Checking the pricelist...", "typing");
+		lastAsk = "“" + text.slice(0, 80) + "”";
+		var t = typing();
 		try {
-			var d = await api("/api/chat", { message: text });
-			wait.remove();
-			var b = bot(d.reply);
+			var pair = await Promise.all([api("/api/chat", { message: text }), wait(700)]);
+			var d = pair[0];
+			t.remove();
+			var b = el("div", "b bot", d.reply); log.appendChild(b);
+			if (d.matches.length === 1) lastAsk = d.matches[0].description + (d.matches[0].stock ? " (stock no. " + d.matches[0].stock + ")" : "");
 			if (d.matches.length) {
 				var cards = el("div", "cards");
 				d.matches.forEach(function (m) {
@@ -197,38 +228,110 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 					else c.appendChild(el("span", "por", "Price on request: a person will confirm"));
 					c.appendChild(el("span", "meta", "Stock: a person will confirm"));
 					var a = el("button", "linkbtn", "Ask a person about this →"); a.type = "button";
-					a.addEventListener("click", function () { lastAsk = m.description + (m.stock ? " (stock no. " + m.stock + ")" : ""); me("Ask a person about this"); startFlow("person"); });
+					a.addEventListener("click", function () { if (busy) return; lastAsk = m.description + (m.stock ? " (stock no. " + m.stock + ")" : ""); me("Ask a person about this"); startFlow("person"); });
 					c.appendChild(a); cards.appendChild(c);
 				});
-				b.appendChild(cards); scroll();
+				b.appendChild(cards);
 			}
+			scroll();
 			if (d.handover) chips([["Talk to a person", function () { startFlow("person"); }], ["Search again", priceStart]]);
-		} catch (e) { wait.remove(); if (e.message !== "session") bot(e.message + " A person will confirm: tap Talk to a person."); }
+			else chips([["Ask a person", function () { startFlow("person"); }], ["Another price", priceStart], ["Menu", backToMenu]]);
+		} catch (e) { t.remove(); if (e.message !== "session") { await bot(e.message + " A person will confirm."); chips([["Talk to a person", function () { startFlow("person"); }]]); } }
 	}
-	function startFlow(kind) { flow = { kind: kind, steps: STEPS[kind], i: 0, answers: {} }; bot(flow.steps[0][1]); input.focus(); }
+
+	/* A flow asks only what we don't already know. Name and company come from the login. */
+	function stepsFor(kind) {
+		var s = [];
+		if (!profile.name) s.push({ key: "name", ask: "What is your name?", check: function (v) { return v.length >= 2 && !/\d{4,}/.test(v) ? "" : "Please type your name."; } });
+		if (!profile.company) s.push({ key: "company", ask: "Which company are you with?" });
+		s.push({ key: "phone", ask: kind === "service" ? "What number can a technician call you on?" : "What number should we call?", check: function (v) { return phoneOk(v) ? "" : "That doesn't look like a full phone number. Please type it with the area code, e.g. 082 123 4567."; } });
+		if (kind === "service") {
+			s.push({ key: "machine", ask: "Which machine is it? Make and model if you have it, e.g. Hurco VM20 or a CNC lathe.", check: function (v) { return v.length >= 3 ? "" : "Please tell me which machine it is."; } });
+			s.push({ key: "fault", ask: "What is it doing? Describe the fault in a sentence or two.", check: function (v) { return v.length >= 6 ? "" : "Please describe the fault in a few words."; } });
+		}
+		return s;
+	}
+	async function startFlow(kind) {
+		flow = { kind: kind, steps: stepsFor(kind), i: 0, answers: {} };
+		var who = first(profile.name);
+		var intro = kind === "service"
+			? "Let's log a service request" + (profile.company ? " for " + profile.company : "") + "."
+			: "Sure" + (who ? ", " + who : "") + ". A person from sales will call you back" + (lastAsk ? " about " + lastAsk : "") + ".";
+		await bot(intro);
+		if (profile.phone) {
+			var step = flow.steps.findIndex(function (s) { return s.key === "phone"; });
+			await bot("Shall we use " + profile.phone + "?");
+			chips([["Yes, " + profile.phone, function () { flow.answers.phone = profile.phone; flow.steps.splice(step, 1); next(); }],
+				["Another number", function () { profile.phone = ""; next(); }]]);
+			return;
+		}
+		next();
+	}
+	async function next() {
+		if (flow.i < flow.steps.length) { await bot(flow.steps[flow.i].ask); return; }
+		var a = flow.answers, f = flow;
+		var lines = f.kind === "service"
+			? ["Here's what I'll log:", "Name: " + (a.name || profile.name), "Company: " + (a.company || profile.company), "Phone: " + a.phone, "Machine: " + a.machine, "Fault: " + a.fault]
+			: ["I'll ask sales to call " + (a.name || profile.name) + " on " + a.phone + "."];
+		await bot(lines.join("\n"));
+		chips([[f.kind === "service" ? "Log it" : "Yes, call me", submit], ["Start over", backToMenu]]);
+	}
 	async function answer(text) {
-		var key = flow.steps[flow.i][0];
-		if (key === "phone" && text.replace(/\D/g, "").length < 9) { bot("That doesn't look like a full phone number. Please type it with the area code, e.g. 082 123 4567."); return; }
-		flow.answers[key] = text; flow.i++;
-		if (flow.i < flow.steps.length) { bot(flow.steps[flow.i][1]); return; }
-		var f = flow; flow = null;
-		var body = Object.assign({ kind: f.kind }, f.answers);
-		if (f.kind === "person" && lastAsk) body.about = lastAsk;
-		var wait = bot("Logging it...", "typing");
-		try {
-			var d = await api("/api/chat/handover", body);
-			wait.remove();
-			bot(f.kind === "service"
-				? "Logged. Reference " + d.ref + ". A technician will call you on " + f.answers.phone + "."
-				: "Done. Reference " + d.ref + ". A person will call you on " + f.answers.phone + " during office hours.", "done");
-			menu();
-		} catch (e) { wait.remove(); if (e.message !== "session") { bot(e.message); menu(); } }
+		var s = flow.steps[flow.i];
+		var bad = s.check ? s.check(text) : "";
+		if (bad) { await bot(bad); return; }
+		flow.answers[s.key] = text;
+		if (s.key === "name") profile.name = text;
+		if (s.key === "company") profile.company = text;
+		if (s.key === "phone") profile.phone = text;
+		saveProfile();
+		flow.i++;
+		next();
 	}
-	$("bar").addEventListener("submit", function (e) {
+	async function submit() {
+		var f = flow; flow = null;
+		var body = Object.assign({ kind: f.kind, name: profile.name, company: profile.company }, f.answers);
+		if (f.kind === "person" && lastAsk) body.about = lastAsk;
+		var t = typing();
+		try {
+			var pair = await Promise.all([api("/api/chat/handover", body), wait(800)]);
+			t.remove();
+			var b = el("div", "b bot done", f.kind === "service"
+				? "Logged. Your reference is " + pair[0].ref + ". A technician will call you on " + body.phone + "."
+				: "Done. Your reference is " + pair[0].ref + ". Someone from sales will call you on " + body.phone + " during office hours.");
+			log.appendChild(b); scroll();
+			lastAsk = "";
+			await bot("Anything else I can help with?");
+			menu();
+		} catch (e) { t.remove(); if (e.message !== "session") { await bot(e.message); menu(); } }
+	}
+	async function backToMenu() { flow = null; lastAsk = ""; await bot("No problem. What would you like to do?"); menu(); }
+
+	// Free text outside a flow: a few plain intents, everything else is a price search. No guessing beyond that.
+	var CANCEL = /^(cancel|stop|menu|restart|start over|back|go back|main menu)\b|back to the start|start again/i;
+	var HELLO = /^(hi|hello|hey|hallo|howzit|good (morning|afternoon|evening)|morning|afternoon)\b[!. ]*$/i;
+	var THANKS = /^(thanks|thank you|thx|cheers|ok thanks|great|perfect)\b/i;
+	var PERSON = /\b(person|human|someone|somebody|agent|call me|call back|phone me|speak to|talk to|sales ?(rep|person)?)\b/i;
+	var SERVICE = /\b(service|repair|broken|break ?down|fault|technician|not working|stopped working|overheat\w*|alarm|error code)\b/i;
+
+	async function route(text) {
+		if (flow) {
+			if (CANCEL.test(text)) { await backToMenu(); return; }
+			await answer(text); return;
+		}
+		if (CANCEL.test(text) || HELLO.test(text)) { await bot("Hi" + (first(profile.name) ? " " + first(profile.name) : "") + ". I can check prices, log a service request, or put you through to a person."); menu(); return; }
+		if (THANKS.test(text)) { await bot("A pleasure. Anything else?"); menu(); return; }
+		if (PERSON.test(text)) { await startFlow("person"); return; }
+		if (SERVICE.test(text) && !/\b(price|cost|how much)\b/i.test(text)) { await startFlow("service"); return; }
+		await ask(text);
+	}
+
+	$("bar").addEventListener("submit", async function (e) {
 		e.preventDefault();
-		var text = input.value.trim(); if (!text) return;
+		var text = input.value.trim(); if (!text || busy) return;
 		input.value = ""; me(text);
-		if (flow) answer(text); else ask(text);
+		busy = true;
+		try { await route(text); } finally { busy = false; }
 	});
 
 	async function start(t) {
@@ -238,8 +341,9 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 		if (!r.ok) { showLogin("The chat could not be reached. Please try again.", true); return; }
 		$("client").textContent = r.data.client; $("initials").textContent = r.data.initials; $("sub").textContent = r.data.subtitle;
 		$("login").hidden = true; $("chat").hidden = false;
-		log.textContent = ""; flow = null;
-		bot("Hi, I can check prices, log a service request, or put you through to a person.");
+		log.textContent = ""; flow = null; fit();
+		stamp();
+		await bot("Hi" + (first(profile.name) ? " " + first(profile.name) : "") + ", I can check prices, log a service request, or put you through to a person.");
 		menu();
 	}
 
