@@ -168,6 +168,7 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 	/* ---------- chat ---------- */
 	var log = $("log"), input = $("msg");
 	var flow = null;      // {kind, steps:[{key, ask, check?}], i, answers}
+	var lastRef = "", lastKind = "";  // the last logged request, repeated when the visitor signs off
 	var lastAsk = "";     // the last price question or item, carried into a call-back
 	var busy = false;
 	function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -193,7 +194,21 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 		});
 		log.appendChild(row); scroll();
 	}
-	function menu() { chips([["Price check", priceStart], ["Service request", function () { startFlow("service"); }], ["Talk to a person", function () { startFlow("person"); }]]); }
+	function menu(offerClose) {
+		var l = [["Price check", priceStart], ["Service request", function () { startFlow("service"); }], ["Talk to a person", function () { startFlow("person"); }]];
+		if (offerClose) l.push(["No, that's all", closeChat]);
+		chips(l);
+	}
+	// A proper sign-off: thank them, repeat the reference and what happens next, end the conversation.
+	async function closeChat() {
+		flow = null; lastAsk = "";
+		var n = first(profile.name);
+		if (lastRef) await bot("You're welcome" + (n ? ", " + n : "") + ". Your reference is " + lastRef + ". " + (lastKind === "service" ? "A technician will call you to arrange the visit, and you'll get updates on this chat." : "Someone from sales will call you during office hours."));
+		else await bot("Thanks for stopping by" + (n ? ", " + n : "") + ".");
+		await bot("Have a good day. TH Machine Tools \u2014 sales and service.");
+		log.appendChild(el("div", "time", "Chat ended \u00b7 " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }))); scroll();
+		chips([["Start a new chat", async function () { lastRef = ""; await bot("Hi again" + (n ? " " + n : "") + ". I can check prices, log a service request, or put you through to a person."); menu(); }]]);
+	}
 	// Same format as the client's own pricelist: R169,000.00
 	function rand(n) { var p = Number(n).toFixed(2).split("."); return "R" + p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "." + p[1]; }
 	function digits(t) { return String(t).replace(/\D/g, ""); }
@@ -300,9 +315,9 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 				? "Logged. Your reference is " + pair[0].ref + ". A technician will call you on " + body.phone + "."
 				: "Done. Your reference is " + pair[0].ref + ". Someone from sales will call you on " + body.phone + " during office hours.");
 			log.appendChild(b); scroll();
-			lastAsk = "";
+			lastAsk = ""; lastRef = pair[0].ref; lastKind = f.kind;
 			await bot("Anything else I can help with?");
-			menu();
+			menu(true);
 		} catch (e) { t.remove(); if (e.message !== "session") { await bot(e.message); menu(); } }
 	}
 	async function backToMenu() { flow = null; lastAsk = ""; await bot("No problem. What would you like to do?"); menu(); }
@@ -311,6 +326,7 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 	var CANCEL = /^(cancel|stop|menu|restart|start over|back|go back|main menu)\b|back to the start|start again/i;
 	var HELLO = /^(hi|hello|hey|hallo|howzit|good (morning|afternoon|evening)|morning|afternoon)\b[!. ]*$/i;
 	var THANKS = /^(thanks|thank you|thx|cheers|ok thanks|great|perfect)\b/i;
+	var CLOSE = /^(no|nope|nah|no thanks?|no thank you|that'?s (all|it)|that is all|nothing( else)?|all good|i'?m (good|fine|done)|done|bye|goodbye|good ?bye|later|see you|ok bye)\b[!. ]*/i;
 	var PERSON = /\b(person|human|someone|somebody|agent|call me|call back|phone me|speak to|talk to|sales ?(rep|person)?)\b/i;
 	var SERVICE = /\b(service|repair|broken|break ?down|fault|technician|not working|stopped working|overheat\w*|alarm|error code)\b/i;
 
@@ -320,7 +336,8 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 			await answer(text); return;
 		}
 		if (CANCEL.test(text) || HELLO.test(text)) { await bot("Hi" + (first(profile.name) ? " " + first(profile.name) : "") + ". I can check prices, log a service request, or put you through to a person."); menu(); return; }
-		if (THANKS.test(text)) { await bot("A pleasure. Anything else?"); menu(); return; }
+		if (CLOSE.test(text) || (THANKS.test(text) && lastRef)) { await closeChat(); return; }
+		if (THANKS.test(text)) { await bot("A pleasure. Anything else?"); menu(true); return; }
 		if (PERSON.test(text)) { await startFlow("person"); return; }
 		if (SERVICE.test(text) && !/\b(price|cost|how much)\b/i.test(text)) { await startFlow("service"); return; }
 		await ask(text);
@@ -339,6 +356,10 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 		var r = await post("/api/chat/hello", { token: t }).catch(function () { return { status: 0, data: {} }; });
 		if (r.status === 401) { showLogin("Your demo session has ended. Please ask for a new code.", true); return; }
 		if (!r.ok) { showLogin("The chat could not be reached. Please try again.", true); return; }
+		// The login's name and company, as the server holds them, win over what this browser remembers.
+		if (r.data.name) profile.name = r.data.name;
+		if (r.data.company) profile.company = r.data.company;
+		saveProfile();
 		$("client").textContent = r.data.client; $("initials").textContent = r.data.initials; $("sub").textContent = r.data.subtitle;
 		$("login").hidden = true; $("chat").hidden = false;
 		log.textContent = ""; flow = null; fit();
