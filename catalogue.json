@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-10T07:05:04+00:00",
- "pricedAt": "2026-12-10T07:05:04+00:00",
- "priceValidUntil": "2026-12-10T09:05:04+00:00",
+ "generatedAt": "2026-12-10T07:35:03+00:00",
+ "pricedAt": "2026-12-10T07:35:03+00:00",
+ "priceValidUntil": "2026-12-10T09:35:03+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 160,
+ "count": 163,
  "items": [
   {
    "sku": "13L74AA",
@@ -32597,6 +32597,244 @@
    ]
   },
   {
+   "sku": "A1KY5AA",
+   "name": "HyperX PF Has 2 Pro 4k Wireless Gaming Mouse",
+   "brand": "HP",
+   "category": "Keyboards & mice",
+   "price": 2010,
+   "stock": "in",
+   "available": 7,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.061,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338180/A1KY5AA_0.jpg"
+   ],
+   "description": "Welcome to the Next Level The HyperX Pulsefire Haste 2 Pro 4K unlocks a whole new level of gaming performance. This is HyperX’s first mouse to support a true 4k polling rate, no extra components needed. This lightning-fast mouse reports its position to your PC four times per millisecond for incredibly accurate mouse tracking. The speed doesn’t end there! This mouse is equipped with HyperX Optical switches for smoother, faster actuation at every click. HyperX Optical Switches are engineered to maintain the tactile feel of a mechanical switch, without the input delay and debounce effect. True to the Haste family name, the Pulsefire Haste 2 Pro utilizes a lightweight 61-gram structure that you can game with for hours without the fatigue and drag of heavier peripherals. Speaking of extended gaming sessions, the Pulsefire Haste 2 Pro can game for up to 90 hours on a single charge. You can also monitor battery life, remap important functions, and set custom DPI levels with HyperX NGENUITY software. The Pulsefire Haste 2 Pro features versatile connectivity options, allowing you to switch between Bluetooth and 2.4GHz at will, or play and charge while connected via USB-C. You can even ditch the dongle and seamlessly connect to Instant Pair enabled OMEN gaming laptops. Experience enhanced gaming comfort with smooth-gliding skates and included adhesive grip tape panels. Pulsefire Haste 2 Pro is also NVIDIA Reflex Validated, so you can check system latency between your mouse and monitor and optimize your PC for performance.",
+   "strap": "Ambidextrous, Optical, Bluetooth + USB Type-C, 26000 DPI, Grey",
+   "warranty": "2 years",
+   "highlights": [
+    [
+     "Form factor",
+     "Ambidextrous"
+    ],
+    [
+     "Connectivity technology",
+     "Wireless"
+    ],
+    [
+     "Movement resolution",
+     "26000 DPI"
+    ],
+    [
+     "Buttons quantity",
+     "6"
+    ],
+    [
+     "Cable length",
+     "1.8 m"
+    ],
+    [
+     "Product colour",
+     "Grey"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Mouse",
+     [
+      [
+       "Number of scroll wheels",
+       "1"
+      ],
+      [
+       "Scrolling directions",
+       "Vertical"
+      ],
+      [
+       "Purpose",
+       "Gaming"
+      ],
+      [
+       "Connectivity technology",
+       "Wireless"
+      ],
+      [
+       "Device interface",
+       "Bluetooth + USB Type-C"
+      ],
+      [
+       "Movement detection technology",
+       "Optical"
+      ],
+      [
+       "Movement resolution",
+       "26000 DPI"
+      ],
+      [
+       "Buttons type",
+       "Pressed buttons"
+      ],
+      [
+       "Scroll type",
+       "Wheel"
+      ],
+      [
+       "Scroll",
+       "Yes"
+      ],
+      [
+       "Programmable mouse buttons",
+       "Yes"
+      ],
+      [
+       "Buttons quantity",
+       "6"
+      ],
+      [
+       "Number of programmable buttons",
+       "6"
+      ],
+      [
+       "Mouse tracking speed",
+       "650 ips"
+      ],
+      [
+       "Acceleration (max)",
+       "50 G"
+      ],
+      [
+       "Polling rate",
+       "1000,4000 Hz"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Form factor",
+       "Ambidextrous"
+      ],
+      [
+       "Ergonomic design",
+       "Yes"
+      ],
+      [
+       "Product colour",
+       "Grey"
+      ],
+      [
+       "Colour name",
+       "Slate grey"
+      ],
+      [
+       "Surface coloration",
+       "Monochromatic"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "Cable length",
+       "1.8 m"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power source",
+       "Batteries"
+      ],
+      [
+       "Rechargeable",
+       "Yes"
+      ],
+      [
+       "Battery type",
+       "Built-in battery"
+      ],
+      [
+       "Battery life (max)",
+       "90 h"
+      ],
+      [
+       "USB Type-C required charging power (min)",
+       "3 W"
+      ],
+      [
+       "USB Type-C required charging power (max)",
+       "15 W"
+      ]
+     ]
+    ],
+    [
+     "System requirements",
+     [
+      [
+       "Windows operating systems supported",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "64 mm"
+      ],
+      [
+       "Depth",
+       "100 mm"
+      ],
+      [
+       "Height",
+       "155 mm"
+      ],
+      [
+       "Weight",
+       "61 g"
+      ]
+     ]
+    ],
+    [
+     "Battery",
+     [
+      [
+       "Battery technology",
+       "Lithium-Ion (Li-Ion)"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compatibility",
+       "PC, PS5, Xbox Series X|S. Software Compatibility: NGENUITY"
+      ],
+      [
+       "UNSPSC-code",
+       "43211708"
+      ],
+      [
+       "Warranty period",
+       "2 year(s)"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "AB663419",
    "name": "Dell Memory Upgrade 8GB 1RX8 DDR4 UDIMM 3200MHz ECC Compatibility R240/R250/R340/R350/T40/T140/T150/T340/T350",
    "brand": "Dell",
@@ -37407,6 +37645,610 @@
       [
        "Operating system installed",
        "Windows 11 Pro"
+      ]
+     ]
+    ],
+    [
+     "Brand-specific features",
+     [
+      [
+       "HP speaker type",
+       "HP Dual Speakers"
+      ],
+      [
+       "HP Artificial Intelligence",
+       "AI PC"
+      ],
+      [
+       "HP segment",
+       "Business"
+      ]
+     ]
+    ],
+    [
+     "Battery",
+     [
+      [
+       "Battery technology",
+       "Lithium Polymer (LiPo)"
+      ],
+      [
+       "Number of battery cells",
+       "3"
+      ],
+      [
+       "Battery capacity",
+       "56 Wh"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "AC adapter power",
+       "65 W"
+      ],
+      [
+       "AC adapter frequency",
+       "50 - 60 Hz"
+      ],
+      [
+       "AC adapter input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "USB Type-C charging port",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Security",
+     [
+      [
+       "Fingerprint reader",
+       "Yes"
+      ],
+      [
+       "Password protection",
+       "Yes"
+      ],
+      [
+       "Password protection type",
+       "BIOS, Power on"
+      ]
+     ]
+    ],
+    [
+     "Certificates",
+     [
+      [
+       "Compliance certificates",
+       "CECP, GS mark, CCC, RoHS, Federal Communications Commission (FCC), CE, BSMI"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "359.4 mm"
+      ],
+      [
+       "Depth",
+       "251 mm"
+      ],
+      [
+       "Height (front)",
+       "1.09 cm"
+      ],
+      [
+       "Height (rear)",
+       "1.7 cm"
+      ],
+      [
+       "Weight",
+       "1.75 kg"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "UNSPSC-code",
+       "43211503"
+      ],
+      [
+       "Memory module type",
+       "SODIMM"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "CF8Q5EA",
+   "name": "HP EliteBook 8 G1i 14 inch Notebook AI Ultra 5 225U 16GB (1x16GB) DDR5 5600 512GB PCIe NVMe SSD 14WUXGAAGLED300UWVAf5MPIRISP+LP60HzbLCD Windows 11 Pro Wi Fi 7 +BT 5.4 Fingerprint Sensor HP Tamper Lock HP 3y NBD Onsite Travel NB Bdl HW Supp",
+   "brand": "HP",
+   "category": "Laptops & desktops",
+   "price": 42494,
+   "stock": "in",
+   "available": 76,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 1.39,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1792014713/CF8Q5EA_0.jpg"
+   ],
+   "description": "HP EliteBook 8 G1i 14 inch Notebook AI Ultra 5 225U 16GB (1x16GB) DDR5 5600 512GB PCIe NVMe SSD 14WUXGAAGLED300UWVAf5MPIRISP+LP60HzbLCD Windows 11 Pro Wi Fi 7 +BT 5.4 Fingerprint Sensor HP Tamper Lock HP 3y NBD Onsite Travel NB Bdl HW Supp",
+   "strap": "",
+   "warranty": "3-year manufacturer warranty",
+   "highlights": [],
+   "specs": [],
+   "specGroups": []
+  },
+  {
+   "sku": "CK8G4EA",
+   "name": "HP EliteBook 6 G1i 16 inch LTE Notebook AI Ultra 7 255U 16GB (1x16GB) DDR5 5600 512GB PCIe NVMe SSD 16.0WUXGAAG300UWVAf5MPIR60HzbntLCD Windows 11 Pro Wi Fi 7 +BT 5.4 Fingerprint Sensor HP Tamper Lock HP 3y NBD Onsite Travel NB Bdl HW Supp",
+   "brand": "HP",
+   "category": "Laptops & desktops",
+   "price": 44070,
+   "stock": "in",
+   "available": 85,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 1.75,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1792014720/CK8G4EA_0.jpg"
+   ],
+   "description": "HP CK8G4EA. Product type: Laptop, Form factor: Clamshell. Processor family: Intel Core Ultra 7, Processor model: 255U. Display diagonal: 40.6 cm (16\"), HD type: WUXGA, Display resolution: 1920 x 1200 pixels. Internal memory: 16 GB, Internal memory type: DDR5-SDRAM. Total storage capacity: 512 GB, Storage media: SSD. On-board graphics card model: Intel® Graphics. Mobile network generation: 4G. Operating system installed: Windows 11 Pro. Product colour: Silver",
+   "strap": "Intel Core Ultra 7, 40.6 cm (16\"), 1920 x 1200 pixels, 16 GB, 512 GB, Windows 11 Pro",
+   "warranty": "3-year manufacturer warranty",
+   "highlights": [
+    [
+     "Display diagonal",
+     "40.6 cm (16\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1200 pixels"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "SSD capacity",
+     "512 GB"
+    ],
+    [
+     "Form factor",
+     "Clamshell"
+    ],
+    [
+     "SSD interface",
+     "PCI Express"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Design",
+     [
+      [
+       "Colour name",
+       "Pike silver"
+      ],
+      [
+       "Product type",
+       "Laptop"
+      ],
+      [
+       "Product colour",
+       "Silver"
+      ],
+      [
+       "Form factor",
+       "Clamshell"
+      ],
+      [
+       "Market positioning",
+       "Premium"
+      ],
+      [
+       "Intel® vPro™ Platform Eligibility",
+       "No"
+      ],
+      [
+       "Country of origin",
+       "China, Thailand"
+      ],
+      [
+       "Original brand name",
+       "HP"
+      ]
+     ]
+    ],
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "40.6 cm (16\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1200 pixels"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "HD type",
+       "WUXGA"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "Display brightness",
+       "300 cd/m²"
+      ],
+      [
+       "Display diagonal (metric)",
+       "40.6 cm"
+      ],
+      [
+       "RGB colour space",
+       "sRGB"
+      ],
+      [
+       "Colour gamut",
+       "62.5%"
+      ],
+      [
+       "sRGB coverage (typical)",
+       "62.5%"
+      ]
+     ]
+    ],
+    [
+     "Processor",
+     [
+      [
+       "Processor manufacturer",
+       "Intel"
+      ],
+      [
+       "Processor family",
+       "Intel Core Ultra 7"
+      ],
+      [
+       "Processor model",
+       "255U"
+      ],
+      [
+       "Processor cores",
+       "12"
+      ],
+      [
+       "Processor threads",
+       "14"
+      ],
+      [
+       "Processor boost frequency",
+       "5.2 GHz"
+      ],
+      [
+       "Processor cache",
+       "12 MB"
+      ],
+      [
+       "Processor cache type",
+       "L3"
+      ]
+     ]
+    ],
+    [
+     "Neural processor unit (NPU)",
+     [
+      [
+       "Neural processor unit (NPU)",
+       "Intel AI Boost"
+      ],
+      [
+       "NPU performance up to",
+       "12 TOPs"
+      ]
+     ]
+    ],
+    [
+     "Memory",
+     [
+      [
+       "Internal memory",
+       "16 GB"
+      ],
+      [
+       "Internal memory type",
+       "DDR5-SDRAM"
+      ],
+      [
+       "Memory clock speed",
+       "5600 MHz"
+      ],
+      [
+       "Memory form factor",
+       "SO-DIMM"
+      ],
+      [
+       "Memory layout (slots x size)",
+       "1 x 16 GB"
+      ],
+      [
+       "Memory slots",
+       "2x SO-DIMM"
+      ],
+      [
+       "Maximum internal memory",
+       "16 GB"
+      ]
+     ]
+    ],
+    [
+     "Storage",
+     [
+      [
+       "Total storage capacity",
+       "512 GB"
+      ],
+      [
+       "Storage media",
+       "SSD"
+      ],
+      [
+       "Total SSDs capacity",
+       "512 GB"
+      ],
+      [
+       "Number of SSDs installed",
+       "1"
+      ],
+      [
+       "SSD capacity",
+       "512 GB"
+      ],
+      [
+       "SSD interface",
+       "PCI Express"
+      ],
+      [
+       "NVMe",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Graphics",
+     [
+      [
+       "On-board graphics card",
+       "Yes"
+      ],
+      [
+       "On-board GPU manufacturer",
+       "Intel"
+      ],
+      [
+       "On-board graphics card family",
+       "Intel® Graphics"
+      ],
+      [
+       "On-board graphics card model",
+       "Intel® Graphics"
+      ]
+     ]
+    ],
+    [
+     "Audio",
+     [
+      [
+       "Built-in speaker(s)",
+       "Yes"
+      ],
+      [
+       "Number of built-in speakers",
+       "2"
+      ],
+      [
+       "Number of microphones",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "Camera",
+     [
+      [
+       "Front camera",
+       "Yes"
+      ],
+      [
+       "Front camera resolution (numeric)",
+       "5 MP"
+      ],
+      [
+       "Infrared (IR) camera",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Mobile network generation",
+       "4G"
+      ],
+      [
+       "4G standard",
+       "LTE"
+      ],
+      [
+       "Wi-Fi",
+       "Yes"
+      ],
+      [
+       "Top Wi-Fi standard",
+       "Wi-Fi 7 (802.11be)"
+      ],
+      [
+       "Wi-Fi standards",
+       "Wi-Fi 7 (802.11be)"
+      ],
+      [
+       "Mobile network connection",
+       "Yes"
+      ],
+      [
+       "Antenna type",
+       "2x2"
+      ],
+      [
+       "WLAN controller model",
+       "Intel Wi-Fi 7 BE201"
+      ],
+      [
+       "WLAN controller manufacturer",
+       "Intel"
+      ],
+      [
+       "Ethernet LAN",
+       "Yes"
+      ],
+      [
+       "Bluetooth",
+       "Yes"
+      ],
+      [
+       "Bluetooth version",
+       "5.4"
+      ],
+      [
+       "WWAN controller",
+       "HP R15 4G LTE Advanced"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
+       "2"
+      ],
+      [
+       "USB4 Gen 3x2 ports quantity",
+       "2"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "2.1"
+      ],
+      [
+       "Thunderbolt 4 ports quantity",
+       "2"
+      ],
+      [
+       "Intel® Thunderbolt 4",
+       "Yes"
+      ],
+      [
+       "Microphone in",
+       "Yes"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ],
+      [
+       "USB Sleep-and-Charge",
+       "Yes"
+      ],
+      [
+       "USB Sleep-and-Charge ports",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "Temperature sensor",
+       "Yes"
+      ],
+      [
+       "Hall sensor",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Keyboard",
+     [
+      [
+       "Pointing device",
+       "Clickpad"
+      ],
+      [
+       "Numeric keypad",
+       "Yes"
+      ],
+      [
+       "Keyboard backlit",
+       "Yes"
+      ],
+      [
+       "Spill-resistant keyboard",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Software",
+     [
+      [
+       "Operating system installed",
+       "Windows 11 Pro"
+      ]
+     ]
+    ],
+    [
+     "Processor special features",
+     [
+      [
+       "Intel® Turbo Boost Technology",
+       "Yes"
       ]
      ]
     ],
