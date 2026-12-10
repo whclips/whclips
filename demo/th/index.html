@@ -200,12 +200,12 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 		chips(l);
 	}
 	// A proper sign-off: thank them, repeat the reference and what happens next, end the conversation.
-	async function closeChat() {
+	async function closeChat(thanked) {
 		flow = null; lastAsk = "";
 		var n = first(profile.name);
-		if (lastRef) await bot("You're welcome" + (n ? ", " + n : "") + ". Your reference is " + lastRef + ". " + (lastKind === "service" ? "A technician will call you to arrange the visit, and you'll get updates on this chat." : "Someone from sales will call you during office hours."));
+		if (lastRef) await bot((thanked === true ? "You're welcome" : "No problem") + (n ? ", " + n : "") + ". Your reference is " + lastRef + ". " + (lastKind === "service" ? "A technician will call you to arrange the visit." : "Someone from sales will call you during office hours."));
 		else await bot("Thanks for stopping by" + (n ? ", " + n : "") + ".");
-		await bot("Have a good day. TH Machine Tools \u2014 sales and service.");
+		await bot("Have a good day from all of us at " + $("client").textContent + ".");
 		log.appendChild(el("div", "time", "Chat ended \u00b7 " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }))); scroll();
 		chips([["Start a new chat", async function () { lastRef = ""; await bot("Hi again" + (n ? " " + n : "") + ". I can check prices, log a service request, or put you through to a person."); menu(); }]]);
 	}
@@ -336,7 +336,8 @@ header{background:var(--panel);border-bottom:1px solid var(--line);padding:12px 
 			await answer(text); return;
 		}
 		if (CANCEL.test(text) || HELLO.test(text)) { await bot("Hi" + (first(profile.name) ? " " + first(profile.name) : "") + ". I can check prices, log a service request, or put you through to a person."); menu(); return; }
-		if (CLOSE.test(text) || (THANKS.test(text) && lastRef)) { await closeChat(); return; }
+		if (THANKS.test(text) && lastRef) { await closeChat(true); return; }
+		if (CLOSE.test(text)) { await closeChat(); return; }
 		if (THANKS.test(text)) { await bot("A pleasure. Anything else?"); menu(true); return; }
 		if (PERSON.test(text)) { await startFlow("person"); return; }
 		if (SERVICE.test(text) && !/\b(price|cost|how much)\b/i.test(text)) { await startFlow("service"); return; }
