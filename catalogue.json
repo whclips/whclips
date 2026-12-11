@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T08:05:04+00:00",
- "pricedAt": "2026-12-11T08:05:04+00:00",
- "priceValidUntil": "2026-12-11T10:05:04+00:00",
+ "generatedAt": "2026-12-11T08:35:04+00:00",
+ "pricedAt": "2026-12-11T08:35:04+00:00",
+ "priceValidUntil": "2026-12-11T10:35:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
@@ -8309,7 +8309,7 @@
    "category": "Monitors & stands",
    "price": 2150,
    "stock": "in",
-   "available": 201,
+   "available": 197,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 2.62,
@@ -8798,7 +8798,7 @@
    "category": "Monitors & stands",
    "price": 8260,
    "stock": "in",
-   "available": 19,
+   "available": 17,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 6.2,
@@ -18688,7 +18688,7 @@
    "category": "Monitors & stands",
    "price": 6090,
    "stock": "in",
-   "available": 10,
+   "available": 8,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 6.14,
@@ -21083,7 +21083,7 @@
    "category": "Bags & cases",
    "price": 540,
    "stock": "in",
-   "available": 25,
+   "available": 24,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.2,
@@ -22508,7 +22508,7 @@
    "category": "Cables, power & docks",
    "price": 1980,
    "stock": "in",
-   "available": 59,
+   "available": 58,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.094,
@@ -24988,13 +24988,176 @@
    "specGroups": []
   },
   {
+   "sku": "570-AAIS",
+   "name": "Dell Wired Mouse - MS116 - Black",
+   "brand": "Dell",
+   "category": "Keyboards & mice",
+   "price": 260,
+   "stock": "low",
+   "available": 5,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.09,
+   "badges": [
+    "Best seller"
+   ],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566256/570-AAIS_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566255/570-AAIS_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566255/570-AAIS_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566251/570-AAIS_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566252/570-AAIS_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566252/570-AAIS_5.jpg"
+   ],
+   "description": "The Dell Multimedia Keyboard provides a convenient keyboard solution for everyday home or office computing uses.",
+   "strap": "Ambidextrous, Optical, USB Type-A, 1000 DPI, Black",
+   "warranty": "1 Year",
+   "highlights": [
+    [
+     "Form factor",
+     "Ambidextrous"
+    ],
+    [
+     "Movement resolution",
+     "1000 DPI"
+    ],
+    [
+     "Buttons quantity",
+     "2"
+    ],
+    [
+     "Cable length",
+     "1.8 m"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ],
+    [
+     "Weight",
+     "90 g"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Mouse",
+     [
+      [
+       "Number of scroll wheels",
+       "1"
+      ],
+      [
+       "Scrolling directions",
+       "Vertical"
+      ],
+      [
+       "Purpose",
+       "Office"
+      ],
+      [
+       "Device interface",
+       "USB Type-A"
+      ],
+      [
+       "Movement detection technology",
+       "Optical"
+      ],
+      [
+       "Movement resolution",
+       "1000 DPI"
+      ],
+      [
+       "Buttons type",
+       "Pressed buttons"
+      ],
+      [
+       "Scroll type",
+       "Wheel"
+      ],
+      [
+       "Scroll",
+       "Yes"
+      ],
+      [
+       "Buttons quantity",
+       "2"
+      ],
+      [
+       "Recommended usage",
+       "Universal"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Form factor",
+       "Ambidextrous"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Surface coloration",
+       "Monochromatic"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "Cable length",
+       "1.8 m"
+      ],
+      [
+       "Plug and Play",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power source",
+       "Cable"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Weight",
+       "90 g"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compatibility",
+       "- Alienware 13 R2, 13 R3, 15 R2, 15 R3, 17 R2, 17 R3, 17 R4, Alpha R2, Area-51 R3, Area-51 R4, Aurora R5, Aurora R6, M11xR2, M17, X51 R3 - Dell Chromebook 3120 - Dell Inspiron 11 3162, 11 3168, 11 3169, 11 3179, 13 5368 2-in-1, 13 5378 2-in-1, 13 7353, 13 7368 2-in-1, 13 7378 2-in-1, 14 3421, 14 7460, 15 3537, 15 3555, 15 3559, 15 3565, 15 3567, 15 5551, 15 5565, 15 5566, 15 5567, 15 5568 2-in-1, 15 5576 Gaming, 15 5577 Gaming, 15 5578 2-in-1, 15 7558, 15 7560, 15 7569 2-in-1, 15 7579 2-in-1, 15 Gaming 7566, 15 Gaming 7567, 15 Gaming 7577, 15 N5010, 15 N5030, 15 N5040, 15 N5050, 15R 5520, 15R N5110, 17 5765, 17 5767, 17 7778 2-in-1, 17 7779 2-in-1, 17R 5720, 17R 5721, 17R 7720, 20 3064, 24 3464, 24 5459 AIO, 27 7775, 3043, 3045, 3048, 3052, 3059, 3152, 3250, 3252, 3263, 3264 AIO, 3265, 3268, 3452, 3455, 3458, 3459, 3552, 3558, 3650, 3655, 3656, 3662, 3668, 3780, 5348, 5458, 5459, 5545, 5552, 5555, 5558, 5559, 5675, 5755, 5758, 5759, 7359, 7459, 7559, 7568, Mini 10 1010, Mini 10 1012, Mini 10v 1018 - Dell Latitude 12 Rugged Tablet 7202, 3180, 3189, 3350, 3460, 3470, 3480, 3560, 3570, 3580, 5175 2-in-1, 5179, 5280, 5285 2-in-1, 5289 2-In-1, 5414 Rugged, 5480, 5580, 7200 2-in-1, 7212 Rugged Extreme Tablet, 7214 Rugged Extreme, 7275, 7280, 7285 2-in-1, 7370, 7380, 7389 2-in-1, 7400 2-in-1, 7414 Rugged Extreme, 7480, D630 ATG, D630 XFR, E5270, E5470, E5570, E7270, E7470 - Dell OptiPlex 3040, 3046, 3050, 3240, 5040, 5050, 5055, 5250 All In One, 7040, 7050, 7440, 7450, 9010 All In One, 9020 All In One - Dell Precision 5720 AIO, T1650 - Dell Precision Mobile Workstation 3510, 3520, 5510, 5520, 5540, 7510, 7520, 7710, 7720 - Dell Precision Rack 7910 - Dell Precision Tower 3420, 3620 - Dell Venue 10 7040, 10 Pro (5056), 8 Pro (5855) - Dell Vostro 14 5468, 15 5568, 200s, 260s, 3459, 3559, 3905, 5459 - Dell XPS 12 9250, 13 9350, 13 9360, 13 9365 2-in-1, 15 (9530), 15 9550, 15 9560, 27 7760, 8900, 8910, 8920, One 2710, One 2720"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "570-AAMH",
    "name": "Dell Wireless Mouse-WM126",
    "brand": "Dell",
    "category": "Keyboards & mice",
    "price": 330,
    "stock": "in",
-   "available": 16,
+   "available": 14,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.058,
@@ -27750,7 +27913,7 @@
    "category": "Keyboards & mice",
    "price": 880,
    "stock": "in",
-   "available": 137,
+   "available": 135,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.4,
@@ -36392,700 +36555,6 @@
    ]
   },
   {
-   "sku": "BTO217_PB14250_EMEA",
-   "name": "Dell Pro 14 Plus|U7-268V|32GB|512GB SSD|FgrPr|W11 Pro|IR Cam & Mic|WLAN + BT|14.0” FHD+|Backlit Kb|3 Cell|vPro ProSupport and Next Business Day Onsite Service 36 Months",
-   "brand": "Dell",
-   "category": "Laptops & desktops",
-   "price": 60715,
-   "stock": "in",
-   "available": 12,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 1.53,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990739/BTO217_PB14250_EMEA_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990739/BTO217_PB14250_EMEA_1.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990737/BTO217_PB14250_EMEA_2.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990744/BTO217_PB14250_EMEA_3.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990737/BTO217_PB14250_EMEA_4.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990737/BTO217_PB14250_EMEA_5.jpg"
-   ],
-   "description": "DELL Pro 14 Plus PB14250. Product type: Laptop, Form factor: Clamshell. Processor family: Intel Core Ultra 7, Processor model: 268V. Display diagonal: 35.6 cm (14\"), HD type: Full HD+, Display resolution: 1920 x 1200 pixels. Internal memory: 32 GB, Internal memory type: LPDDR5x-SDRAM. Total storage capacity: 512 GB, Storage media: SSD. On-board graphics card model: Intel Arc Graphics 140V. Operating system installed: Windows 11 Pro. Product colour: Aluminium. Weight: 1.53 kg",
-   "strap": "Intel Core Ultra 7, 35.6 cm (14\"), 1920 x 1200 pixels, 32 GB, 512 GB, Windows 11 Pro",
-   "warranty": "",
-   "highlights": [
-    [
-     "Display diagonal",
-     "35.6 cm (14\")"
-    ],
-    [
-     "Display resolution",
-     "1920 x 1200 pixels"
-    ],
-    [
-     "Maximum refresh rate",
-     "60 Hz"
-    ],
-    [
-     "Panel type",
-     "IPS"
-    ],
-    [
-     "SSD capacity",
-     "512 GB"
-    ],
-    [
-     "Form factor",
-     "Clamshell"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Design",
-     [
-      [
-       "Product type",
-       "Laptop"
-      ],
-      [
-       "Product colour",
-       "Aluminium"
-      ],
-      [
-       "Form factor",
-       "Clamshell"
-      ],
-      [
-       "Housing material",
-       "Aluminium"
-      ],
-      [
-       "Intel® vPro™ Platform Eligibility",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Display",
-     [
-      [
-       "Display diagonal",
-       "35.6 cm (14\")"
-      ],
-      [
-       "Display resolution",
-       "1920 x 1200 pixels"
-      ],
-      [
-       "Touchscreen",
-       "No"
-      ],
-      [
-       "HD type",
-       "Full HD+"
-      ],
-      [
-       "Panel type",
-       "IPS"
-      ],
-      [
-       "Anti-glare screen",
-       "Yes"
-      ],
-      [
-       "Display brightness",
-       "300 cd/m²"
-      ],
-      [
-       "Pixel density",
-       "162 ppi"
-      ],
-      [
-       "RGB colour space",
-       "NTSC"
-      ],
-      [
-       "Colour gamut",
-       "45%"
-      ],
-      [
-       "Maximum refresh rate",
-       "60 Hz"
-      ],
-      [
-       "Contrast ratio (typical)",
-       "600:1"
-      ]
-     ]
-    ],
-    [
-     "Processor",
-     [
-      [
-       "Processor manufacturer",
-       "Intel"
-      ],
-      [
-       "Processor family",
-       "Intel Core Ultra 7"
-      ],
-      [
-       "Processor generation",
-       "Intel Core Ultra (Series 2)"
-      ],
-      [
-       "Processor model",
-       "268V"
-      ],
-      [
-       "Processor cores",
-       "8"
-      ],
-      [
-       "Processor threads",
-       "8"
-      ],
-      [
-       "Processor boost frequency",
-       "5 GHz"
-      ],
-      [
-       "Performance cores",
-       "4"
-      ],
-      [
-       "Low Power Efficient-cores",
-       "4"
-      ],
-      [
-       "Performance-core Max Turbo Frequency",
-       "5 GHz"
-      ],
-      [
-       "Low Power Efficient-core Max Turbo Frequency",
-       "3.7 GHz"
-      ],
-      [
-       "Performance-core base frequency",
-       "2.2 GHz"
-      ],
-      [
-       "Low Power Efficient-core Base Frequency",
-       "2200 MHz"
-      ],
-      [
-       "Processor cache",
-       "12 MB"
-      ],
-      [
-       "Processor cache type",
-       "Smart Cache"
-      ],
-      [
-       "Processor base power",
-       "17 W"
-      ],
-      [
-       "Maximum turbo power",
-       "37 W"
-      ]
-     ]
-    ],
-    [
-     "Neural processor unit (NPU)",
-     [
-      [
-       "Copilot+ PC",
-       "Yes"
-      ],
-      [
-       "Neural processor unit (NPU)",
-       "Intel AI Boost"
-      ],
-      [
-       "Sparsity support",
-       "Yes"
-      ],
-      [
-       "Windows Studio effects support",
-       "Yes"
-      ],
-      [
-       "AI software frameworks supported by NPU",
-       "DirectML, OpenVINO, Windows ML, ONNX RT, WebNN"
-      ],
-      [
-       "Total processor performance up to",
-       "118 TOPs"
-      ],
-      [
-       "NPU performance up to",
-       "48 TOPs"
-      ],
-      [
-       "GPU performance up to",
-       "66 TOPs"
-      ]
-     ]
-    ],
-    [
-     "Memory",
-     [
-      [
-       "Internal memory",
-       "32 GB"
-      ],
-      [
-       "Internal memory type",
-       "LPDDR5x-SDRAM"
-      ],
-      [
-       "Memory form factor",
-       "On-board"
-      ],
-      [
-       "Maximum internal memory",
-       "32 GB"
-      ],
-      [
-       "Memory data transfer rate",
-       "8533 MT/s"
-      ]
-     ]
-    ],
-    [
-     "Storage",
-     [
-      [
-       "Total storage capacity",
-       "512 GB"
-      ],
-      [
-       "Storage media",
-       "SSD"
-      ],
-      [
-       "Total SSDs capacity",
-       "512 GB"
-      ],
-      [
-       "Number of SSDs installed",
-       "1"
-      ],
-      [
-       "SSD capacity",
-       "512 GB"
-      ],
-      [
-       "SSD interface",
-       "PCI Express 4.0"
-      ],
-      [
-       "NVMe",
-       "Yes"
-      ],
-      [
-       "SSD form factor",
-       "M.2"
-      ],
-      [
-       "Optical drive type",
-       "No"
-      ]
-     ]
-    ],
-    [
-     "Graphics",
-     [
-      [
-       "Discrete graphics card model",
-       "Not available"
-      ],
-      [
-       "On-board graphics card",
-       "Yes"
-      ],
-      [
-       "On-board GPU manufacturer",
-       "Intel"
-      ],
-      [
-       "Discrete graphics card",
-       "No"
-      ],
-      [
-       "On-board graphics card family",
-       "Intel Arc Graphics"
-      ],
-      [
-       "On-board graphics card model",
-       "Intel Arc Graphics 140V"
-      ]
-     ]
-    ],
-    [
-     "Audio",
-     [
-      [
-       "Audio chip",
-       "Cirrus Logic CS42L43"
-      ],
-      [
-       "Number of built-in speakers",
-       "2"
-      ],
-      [
-       "Speaker power",
-       "2 W"
-      ],
-      [
-       "Built-in microphone",
-       "Yes"
-      ],
-      [
-       "Number of microphones",
-       "2"
-      ]
-     ]
-    ],
-    [
-     "Camera",
-     [
-      [
-       "Front camera",
-       "Yes"
-      ],
-      [
-       "Front camera resolution (numeric)",
-       "5.2 MP"
-      ],
-      [
-       "Front camera resolution",
-       "2560 x 1440 pixels"
-      ],
-      [
-       "Front camera HD type",
-       "Quad HD"
-      ],
-      [
-       "Video capturing speed",
-       "30 fps"
-      ],
-      [
-       "Infrared (IR) camera",
-       "Yes"
-      ],
-      [
-       "Privacy camera",
-       "Yes"
-      ],
-      [
-       "Privacy type",
-       "Privacy shutter"
-      ]
-     ]
-    ],
-    [
-     "Network",
-     [
-      [
-       "Top Wi-Fi standard",
-       "Wi-Fi 7 (802.11be)"
-      ],
-      [
-       "Wi-Fi standards",
-       "802.11a, 802.11b, 802.11g, Wi-Fi 4 (802.11n), Wi-Fi 5 (802.11ac), Wi-Fi 6E (802.11ax), Wi-Fi 7 (802.11be)"
-      ],
-      [
-       "Mobile network connection",
-       "No"
-      ],
-      [
-       "Wi-Fi band",
-       "Tri-band (2.4 GHz / 5 GHz / 6 GHz)"
-      ],
-      [
-       "Wi-Fi data rate (max)",
-       "5760 Mbit/s"
-      ],
-      [
-       "Antenna type",
-       "2x2"
-      ],
-      [
-       "WLAN controller model",
-       "Intel Wi-Fi 7 BE201"
-      ],
-      [
-       "WLAN controller manufacturer",
-       "Intel"
-      ],
-      [
-       "Bluetooth",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Ports & interfaces",
-     [
-      [
-       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
-       "2"
-      ],
-      [
-       "HDMI ports quantity",
-       "1"
-      ],
-      [
-       "HDMI version",
-       "2.1"
-      ],
-      [
-       "Thunderbolt 4 ports quantity",
-       "2"
-      ],
-      [
-       "Intel® Thunderbolt 4",
-       "Yes"
-      ],
-      [
-       "Combo headphone/mic port",
-       "Yes"
-      ],
-      [
-       "USB Type-C DisplayPort Alternate Mode",
-       "Yes"
-      ],
-      [
-       "PowerShare",
-       "Yes"
-      ],
-      [
-       "Number of USB ports with PowerShare support",
-       "1"
-      ]
-     ]
-    ],
-    [
-     "Keyboard",
-     [
-      [
-       "Pointing device",
-       "Touchpad"
-      ],
-      [
-       "Numeric keypad",
-       "No"
-      ],
-      [
-       "Keyboard backlit",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Software",
-     [
-      [
-       "Operating system architecture",
-       "64-bit"
-      ],
-      [
-       "Trial software",
-       "Activate Your Microsoft 365 For A 30 Day Trial,McAfee® Business Protection 1-year"
-      ],
-      [
-       "Operating system installed",
-       "Windows 11 Pro"
-      ]
-     ]
-    ],
-    [
-     "Brand-specific features",
-     [
-      [
-       "Brand specific technologies",
-       "Control Vault 3+, Express Charge Boost capable, TNR"
-      ]
-     ]
-    ],
-    [
-     "Battery",
-     [
-      [
-       "Number of battery cells",
-       "3"
-      ],
-      [
-       "Battery capacity",
-       "55 Wh"
-      ],
-      [
-       "Battery recharge time",
-       "4 h"
-      ],
-      [
-       "Fast charging",
-       "Yes"
-      ],
-      [
-       "Battery charge indicator",
-       "Yes"
-      ]
-     ]
-    ],
-    [
-     "Power",
-     [
-      [
-       "AC adapter power",
-       "65 W"
-      ],
-      [
-       "AC adapter frequency",
-       "50 - 60 Hz"
-      ],
-      [
-       "AC adapter input voltage",
-       "100 - 240 V"
-      ],
-      [
-       "USB Type-C charging port",
-       "Yes"
-      ],
-      [
-       "USB Type-C required charging power (min)",
-       "27 W"
-      ],
-      [
-       "USB Type-C required charging power (max)",
-       "65 W"
-      ],
-      [
-       "USB Power Delivery (USB PD)",
-       "Yes"
-      ],
-      [
-       "USB charging voltage",
-       "5,9,15,20 V"
-      ]
-     ]
-    ],
-    [
-     "Security",
-     [
-      [
-       "Cable lock slot",
-       "Yes"
-      ],
-      [
-       "Cable lock slot type",
-       "Wedge"
-      ],
-      [
-       "Fingerprint reader",
-       "Yes"
-      ],
-      [
-       "Smart card reader",
-       "Yes"
-      ],
-      [
-       "Face recognition",
-       "Yes"
-      ],
-      [
-       "Trusted Platform Module (TPM)",
-       "Yes"
-      ],
-      [
-       "Trusted Platform Module (TPM) version",
-       "2.0"
-      ]
-     ]
-    ],
-    [
-     "Operational conditions",
-     [
-      [
-       "Operating temperature (T-T)",
-       "0 - 35 °C"
-      ],
-      [
-       "Storage temperature (T-T)",
-       "-40 - 65 °C"
-      ],
-      [
-       "Operating relative humidity (H-H)",
-       "10 - 90%"
-      ],
-      [
-       "Storage relative humidity (H-H)",
-       "0 - 95%"
-      ],
-      [
-       "Operating altitude",
-       "-15.2 - 3048 m"
-      ],
-      [
-       "Non-operating altitude",
-       "-15.2 - 10668 m"
-      ],
-      [
-       "Operating shock",
-       "110 G"
-      ],
-      [
-       "Non-operating shock",
-       "160 G"
-      ],
-      [
-       "Operating vibration",
-       "0.66 G"
-      ],
-      [
-       "Non-operating vibration",
-       "1.3 G"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "313.5 mm"
-      ],
-      [
-       "Depth",
-       "224 mm"
-      ],
-      [
-       "Height",
-       "21.2 mm"
-      ],
-      [
-       "Height (front)",
-       "1.95 cm"
-      ],
-      [
-       "Height (rear)",
-       "2 cm"
-      ],
-      [
-       "Weight",
-       "1.53 kg"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
    "sku": "C67GNEA",
    "name": "HP ProBook 4 G1a 16 inch Ryzen 5 230 16GB (1x16GB) DDR5 5600 512GB PCIe NVMe Value SSD 16.0 WUXGA AG 300 UWVA 5MPIR 60HzbntLCD Windows 11 Pro 64 Wi Fi 7+BT5.4AIM Tamper Lock Fingerprint Sensor HP 3y Onsite Notebook Bundle HW Supp",
    "brand": "HP",
@@ -42855,7 +42324,7 @@
    "category": "Bags & cases",
    "price": 1120,
    "stock": "in",
-   "available": 77,
+   "available": 76,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.01,
