@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-11T14:05:04+00:00",
- "pricedAt": "2026-12-11T14:05:04+00:00",
- "priceValidUntil": "2026-12-11T16:05:04+00:00",
+ "generatedAt": "2026-12-11T14:35:05+00:00",
+ "pricedAt": "2026-12-11T14:35:05+00:00",
+ "priceValidUntil": "2026-12-11T16:35:05+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 161,
+ "count": 160,
  "items": [
   {
    "sku": "13L74AA",
@@ -13639,7 +13639,7 @@
    "category": "Cables, power & docks",
    "price": 6770,
    "stock": "in",
-   "available": 22,
+   "available": 21,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.567,
@@ -20000,7 +20000,7 @@
    "category": "Bags & cases",
    "price": 850,
    "stock": "in",
-   "available": 69,
+   "available": 68,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.59,
@@ -26937,7 +26937,7 @@
    "category": "Keyboards & mice",
    "price": 290,
    "stock": "in",
-   "available": 32,
+   "available": 22,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.082,
@@ -27373,7 +27373,7 @@
    "category": "Keyboards & mice",
    "price": 880,
    "stock": "in",
-   "available": 134,
+   "available": 130,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.4,
@@ -29740,7 +29740,7 @@
    "category": "Headsets, audio & webcams",
    "price": 1550,
    "stock": "in",
-   "available": 8,
+   "available": 7,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.151,
@@ -31794,7 +31794,7 @@
    "category": "Cables, power & docks",
    "price": 3950,
    "stock": "in",
-   "available": 169,
+   "available": 167,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.68,
@@ -37744,167 +37744,6 @@
    ]
   },
   {
-   "sku": "CN600GL",
-   "name": "Targus Classic 16” Backpack",
-   "brand": "Targus",
-   "category": "Bags & cases",
-   "price": 940,
-   "stock": "low",
-   "available": 1,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 0.69,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338206/CN600GL_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338207/CN600GL_1.jpg"
-   ],
-   "description": "Introducing the CN600GL, a timeless classic reengineered to meet the demands of the modern professional. Two decades after its debut, the CN600GL emerges with a fresh, contemporary design that incorporates eco-friendly credentials using 6 recycled water bottles, making it a conscious choice for the environmentally aware professional. Re-designed to meet the needs of today’s professionals, the CN600GL features durable water-resistant fabric to keep your essentials dry, even in unpredictable weather. Its suspended laptop protection safeguards your devices from impacts, while ample organisational space ensures everything has its place. Equipped with up-to-date features, this backpack enhances accessibility with three-tiered zippered front pockets and a trolley strap for convenient travel. For a comfortable carrying experience, it includes adjustable contoured shoulder straps, a reinforced top handle, and a breathable back panel to help keep you cool. All these features are paired with Targus's expected level of laptop protection, making it perfect for everyday use. Designed for Comfort Experience comfort that moves with you. Whether you're navigating the daily commute, travelling to the next big meeting, or just out and about, this backpack's ergonomic, padded shoulder straps evenly distribute weight, minimising strain and maximising comfort for all-day use. The Targus 15-16” Classic EcoSmart® Backpack is made to fit perfectly into your life, whatever it throws at you. Take a Load Off Engineered for the long haul with ergonomic shoulder straps, a padded back panel, adjustable sternum strap, and trolley strap to set on rolling luggage, this bag delivers on your commuting comfort. A Commuter’s Dream Not all commutes are the same. Whether you need a slim bag for tight spaces or something bigger for all your day’s needs, this bag can accommodate. With More external pockets and on-the-go quick access to everything and an anti-theft deterrent feature on the zips of the main compartment to keep your valuables safe and sound! Limited Lifetime Warranty We’re so confident that the Targus 15-16” Classic EcoSmart® Backpack is made to last, we put a Limited Lifetime Warranty on it. This doesn’t just guarantee you’re getting the very best quality, it also means that you’re contributing positively to the planet by reducing waste. The Bottle Reborn You no longer have to choose between good looks and eco-friendly design. This sustainable backpack was designed with the environment in mind. By using GRS-certified recycled materials, 6 plastic bottles were kept out of our waterways and landfills. This material was then shredded, spun into yarn, and sewn into this eco-friendly laptop backpack's fabric.",
-   "strap": "Backpack, 40.6 cm (16\"), Shoulder strap, 690 g",
-   "warranty": "Limited Lifetime",
-   "highlights": [
-    [
-     "Case type",
-     "Backpack"
-    ],
-    [
-     "Material",
-     "Polyethylene terephthalate (PET)"
-    ],
-    [
-     "Weight",
-     "690 g"
-    ],
-    [
-     "Surface coloration",
-     "Monochromatic"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Features",
-     [
-      [
-       "Surface coloration",
-       "Monochromatic"
-      ],
-      [
-       "Maximum screen size",
-       "40.6 cm (16\")"
-      ],
-      [
-       "Case type",
-       "Backpack"
-      ],
-      [
-       "Material",
-       "Polyethylene terephthalate (PET)"
-      ],
-      [
-       "Product main colour",
-       "Black"
-      ],
-      [
-       "Gender",
-       "Unisex"
-      ],
-      [
-       "Integrated compartment(s)",
-       "Yes"
-      ],
-      [
-       "Brand compatibility",
-       "Any brand"
-      ],
-      [
-       "Interior pockets",
-       "Accessory pocket"
-      ],
-      [
-       "Front pocket",
-       "Yes"
-      ],
-      [
-       "Exterior pockets",
-       "Front pocket, Side pocket"
-      ],
-      [
-       "Number of front pockets",
-       "3"
-      ],
-      [
-       "Carrying handle(s)",
-       "Yes"
-      ],
-      [
-       "Shoulder strap",
-       "Yes"
-      ],
-      [
-       "Trolley retainer strap",
-       "Yes"
-      ],
-      [
-       "Protection features",
-       "Impact resistant"
-      ],
-      [
-       "Product made with recycled materials",
-       "Yes"
-      ],
-      [
-       "Product recycled materials",
-       "Polyethylene terephthalate (PET)"
-      ],
-      [
-       "Closure type",
-       "Zipper"
-      ],
-      [
-       "Country of origin",
-       "China"
-      ],
-      [
-       "Quantity",
-       "1"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "310 mm"
-      ],
-      [
-       "Depth",
-       "175 mm"
-      ],
-      [
-       "Height",
-       "455 mm"
-      ],
-      [
-       "Weight",
-       "690 g"
-      ],
-      [
-       "Notebook compartment dimensions (W x D x H)",
-       "386 x 260 x 20.3 mm"
-      ],
-      [
-       "Volume",
-       "25 L"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
    "sku": "G1V61AA",
    "name": "HP Accessories IWC Desktop Mini/TC",
    "brand": "HP",
@@ -41169,7 +41008,7 @@
    "category": "Storage & memory",
    "price": 3750,
    "stock": "in",
-   "available": 31,
+   "available": 30,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.006,
@@ -41784,7 +41623,7 @@
    "category": "Bags & cases",
    "price": 1120,
    "stock": "in",
-   "available": 26,
+   "available": 24,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1.01,
