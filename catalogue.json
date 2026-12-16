@@ -1,11 +1,264 @@
 {
- "generatedAt": "2026-12-16T05:05:03+00:00",
- "pricedAt": "2026-12-16T05:05:03+00:00",
- "priceValidUntil": "2026-12-16T07:05:03+00:00",
+ "generatedAt": "2026-12-16T05:35:04+00:00",
+ "pricedAt": "2026-12-16T05:35:04+00:00",
+ "priceValidUntil": "2026-12-16T07:35:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 0,
- "items": []
+ "count": 1,
+ "items": [
+  {
+   "sku": "R8M98A",
+   "name": "HPE ANW AP-503 (RW) Campus AP",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 6890,
+   "stock": "in",
+   "available": 8,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.255,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338244/R8M98A_0.jpg"
+   ],
+   "description": "HPE ANW AP-503 (RW) Campus AP",
+   "strap": "",
+   "warranty": "Limited warranty - lifetime",
+   "highlights": [
+    [
+     "Capacity",
+     "Wireless clients per Wi-Fi radio: 256"
+    ],
+    [
+     "Form Factor",
+     "External"
+    ],
+    [
+     "Connectivity Technology",
+     "Wireless"
+    ],
+    [
+     "Weight",
+     "255 g"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Radio access point"
+      ],
+      [
+       "Ruggedized Design",
+       "Indoor"
+      ],
+      [
+       "Width",
+       "3.5 cm"
+      ],
+      [
+       "Depth",
+       "14.5 cm"
+      ],
+      [
+       "Height",
+       "14.5 cm"
+      ],
+      [
+       "Weight",
+       "255 g"
+      ]
+     ]
+    ],
+    [
+     "Networking",
+     [
+      [
+       "Form Factor",
+       "External"
+      ],
+      [
+       "Connectivity Technology",
+       "Wireless"
+      ],
+      [
+       "Data Transfer Rate",
+       "1.49 Gbps"
+      ],
+      [
+       "Line Coding Format",
+       "CCK, 64 QAM, 256 QAM, BPSK, QPSK, 16 QAM, OFDM, 1024 QAM, OFDMA"
+      ],
+      [
+       "Data Link Protocol",
+       "IEEE 802.11b, IEEE 802.11a, IEEE 802.11g, IEEE 802.11n, IEEE 802.11ac, Bluetooth 5.0, 802.11ax"
+      ],
+      [
+       "Spread Spectrum Method",
+       "DSSS, OFDMA"
+      ],
+      [
+       "Frequency Band",
+       "2.4 GHz, 5 GHz"
+      ],
+      [
+       "Performance",
+       "Maximum data rate (5 GHz): 1.2 Gbps"
+      ],
+      [
+       "Performance",
+       "Maximum data rate (2.4 GHz): 574 Mbps"
+      ],
+      [
+       "Capacity",
+       "Wireless clients per Wi-Fi radio: 256"
+      ],
+      [
+       "Capacity",
+       "BSSIDs per radio: 16"
+      ],
+      [
+       "Capacity",
+       "OFDMA units: 8"
+      ],
+      [
+       "Status Indicators",
+       "Power, system, status"
+      ],
+      [
+       "Features",
+       "2x2:2 streams"
+      ],
+      [
+       "Encryption Algorithm",
+       "SSL, WPA, WPA2, WPA3"
+      ],
+      [
+       "Compliant Standards",
+       "IEEE 802.11b, IEEE 802.11a, IEEE 802.3af, IEEE 802.11g, IEEE 802.11n, IEEE 802.3at, IEEE 802.3az, IEEE 802.11ac, IEEE 802.11ax, Wi-Fi CERTIFIED 6"
+      ]
+     ]
+    ],
+    [
+     "Aerial",
+     [
+      [
+       "Antenna",
+       "Internal"
+      ],
+      [
+       "Antenna Qty",
+       "2"
+      ],
+      [
+       "Directivity",
+       "Omni-directional"
+      ],
+      [
+       "Gain Level",
+       "4.8 dBi"
+      ]
+     ]
+    ],
+    [
+     "Internet of Things (IoT)",
+     [
+      [
+       "Internet of Things (IoT) Compatible",
+       "Yes"
+      ],
+      [
+       "Communications Technology",
+       "Bluetooth Low Energy (LE), Zigbee"
+      ]
+     ]
+    ],
+    [
+     "Expansion / Connectivity",
+     [
+      [
+       "Interfaces",
+       "1 x 1000Base-T - RJ-45"
+      ],
+      [
+       "Interfaces",
+       "1 x USB 2.0 - Type A"
+      ],
+      [
+       "Interfaces",
+       "1 x console - micro-USB"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "MTBF",
+       "106 years"
+      ],
+      [
+       "Compliant Standards",
+       "UL 2043, FCC, EN 60601-1-1, CE/EMC, Directive 2014/35/EU, Directive 2014/30/EU, ISED, Directive 2014/53/EU, IEC/EN/UL 60950, ETS 300 019 Class 2.3, ETS 300 019 Class 1.2"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power Over Ethernet (PoE) Supported",
+       "PoE Class 3"
+      ],
+      [
+       "Power Consumption Operational",
+       "4.7 Watt"
+      ]
+     ]
+    ],
+    [
+     "Software / System Requirements",
+     [
+      [
+       "OS Required",
+       "ArubaOS, InstantOS"
+      ]
+     ]
+    ],
+    [
+     "Manufacturer Warranty",
+     [
+      [
+       "Service & Support",
+       "Limited warranty - lifetime"
+      ]
+     ]
+    ],
+    [
+     "Environmental Parameters",
+     [
+      [
+       "Min Operating Temperature",
+       "0 °C"
+      ],
+      [
+       "Max Operating Temperature",
+       "50 °C"
+      ],
+      [
+       "Humidity Range Operating",
+       "5 - 93% (non-condensing)"
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
 }
