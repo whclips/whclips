@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T14:05:04+00:00",
- "pricedAt": "2026-12-18T14:05:04+00:00",
- "priceValidUntil": "2026-12-18T16:05:04+00:00",
+ "generatedAt": "2026-12-18T14:35:03+00:00",
+ "pricedAt": "2026-12-18T14:35:03+00:00",
+ "priceValidUntil": "2026-12-18T16:35:03+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
@@ -17389,7 +17389,7 @@
    "category": "Keyboards & mice",
    "price": 270,
    "stock": "in",
-   "available": 90,
+   "available": 93,
    "freeDelivery": false,
    "digital": false,
    "shipKg": 0.081,
@@ -20701,7 +20701,7 @@
    "category": "Cables, power & docks",
    "price": 2020,
    "stock": "in",
-   "available": 12,
+   "available": 10,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 1,
@@ -25269,7 +25269,7 @@
    "category": "Keyboards & mice",
    "price": 880,
    "stock": "in",
-   "available": 104,
+   "available": 94,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.4,
@@ -26002,7 +26002,7 @@
    "category": "Keyboards & mice",
    "price": 5360,
    "stock": "in",
-   "available": 7,
+   "available": 6,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.728,
@@ -26523,7 +26523,7 @@
    "category": "Keyboards & mice",
    "price": 890,
    "stock": "in",
-   "available": 156,
+   "available": 155,
    "freeDelivery": true,
    "digital": false,
    "shipKg": 0.406,
@@ -27286,6 +27286,93 @@
       [
        "64-bit computing",
        "Yes"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "63B28AA",
+   "name": "HP Accessories HP Nano Combo Cab Lk",
+   "brand": "HP",
+   "category": "Accessories",
+   "price": 630,
+   "stock": "in",
+   "available": 19,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.16,
+   "badges": [
+    "Bargain"
+   ],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338160/63B28AA_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338160/63B28AA_1.jpg"
+   ],
+   "description": "Locked and Secured Anywhere Keep your laptop locked in and secured with the HP Combination Nano Cable Lock, designed for any HP notebook with a nano lock slot[1]. Loop and lock with a unique pre-set combination for keyless, worry-free security almost anywhere.",
+   "strap": "1.83 m, Combination lock, Stainless steel",
+   "warranty": "One-year limited warranty",
+   "highlights": [
+    [
+     "Cable length",
+     "1.83 m"
+    ],
+    [
+     "Product colour",
+     "Stainless steel"
+    ],
+    [
+     "Weight",
+     "160 g"
+    ],
+    [
+     "Best uses",
+     "Universal"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Features",
+     [
+      [
+       "Product colour",
+       "Stainless steel"
+      ],
+      [
+       "Best uses",
+       "Universal"
+      ],
+      [
+       "Lock type",
+       "Combination lock"
+      ],
+      [
+       "Country of origin",
+       "China, Taiwan"
+      ],
+      [
+       "Compatibility",
+       "HP Elite Dragonfly 13.5 inch G3 Notebook PC; HP Elite Dragonfly G2 Notebook PC; HP Elite Dragonfly Max Notebook PC; HP Elite x2 G8 Tablet; HP Elite x360 1040 14 inch G9 2-in-1 Notebook PC; HP Elite x360 830 13.3 inch G9 2-in-1 Notebook PC; HP EliteBook 1040 14 inch G9 Notebook PC; HP EliteBook 630 13 inch G9 Notebook PC; HP EliteBook 640 14 inch G9 Notebook PC; HP EliteBook 645 14 inch G9 Notebook PC; HP EliteBook 650 15.6 inch G9 Notebook PC; HP EliteBook 655 15.6 inch G9 Notebook PC; HP EliteBook 830 G8 Notebook PC; HP EliteBook 835 G8 Notebook PC; HP EliteBook 830 G7 Notebook PC; HP EliteBook 840 14 inch G9 Notebook PC; HP EliteBook 845 14 inch G9 Notebook PC; HP EliteBook 840 Aero G8 Notebook PC; HP EliteBook 840 G8 Notebook PC; HP EliteBook 845 G8 Notebook PC; HP EliteBook 850 G8 Notebook PC; HP EliteBook 855 G8 Notebook PC; HP EliteBook 860 16 inch G9 Notebook PC; HP EliteBook 865 16 inch G9 Notebook PC; HP EliteBook x360 1030 G8 Notebook PC; HP EliteBook x360 1040 G8 Notebook PC; HP EliteBook x360 830 G8 Notebook PC; HP Fortis 14 inch G10 Chromebook; HP Pro x360 435 13.3 inch G9 Notebook PC; HP Pro x360 Fortis 11 inch G9 Notebook PC; HP Pro x360 Fortis 11 inch G10 Notebook PC; HP ProBook 430 G8 Notebook PC; HP ProBook 440 14 inch G9 Notebook PC; HP ProBook 445 14 inch G9 Notebook PC; HP ProBook 440 G8 Notebook PC; HP ProBook 445 G8 Notebook PC; HP ProBook 450 G8 Notebook PC; HP ProBook 455 G8 Notebook PC; HP ProBook 450 15.6 inch G9 Notebook PC; HP ProBook 455 15.6 inch G9 Notebook PC; HP ProBook 630 G8 Notebook PC; HP ProBook 640 G8 Notebook PC; HP ProBook 650 G8 Notebook PC; HP ProBook 635 Aero G8 Notebook PC; HP ProBook Fortis 14 inch G10 Notebook PC; HP ProBook Fortis 14 inch G9 Notebook PC; HP ProBook x360 11 G5 EE Notebook PC; HP ProBook x360 11 G6 EE Notebook PC; HP ProBook x360 11 G7 EE Notebook PC; HP ProBook x360 435 G8 Notebook PC; HP ZBook Firefly 14 inch G9 Mobile Workstation PC; HP ZBook Firefly 16 inch G9 Mobile Workstation PC; HP ZBook Firefly 14 inch G8 Mobile Workstation PC; HP ZBook Firefly 15.6 inch G8 Mobile Workstation PC; HP ZBook Fury 16 G9 Mobile Workstation PC; HP ZBook Fury 15.6 inch G8 Mobile Workstation PC; HP ZBook Fury 17.3 inch G8 Mobile Workstation PC; HP ZBook Power 15.6 inch G9 Mobile Workstation PC; HP ZBook Studio 15.6 inch G8 Mobile Workstation PC; HP ZBook Power 15.6 inch G9 Mobile Workstation PC; HP ZBook Power 15.6 inch G8 Mobile Workstation PC; HP ZBook Studio 16 inch G9 Mobile Workstation PC; HP ZHAN 66 Pro A 14 G4 Notebook PC; HP ZHAN 66 Pro A 14 G5 Notebook PC; HP ZHAN 66 Pro 14 G4 Notebook PC; HP ZHAN 66 Pro 14 G5 Notebook PC"
+      ],
+      [
+       "HP segment",
+       "Business"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Cable length",
+       "1.83 m"
+      ],
+      [
+       "Weight",
+       "160 g"
       ]
      ]
     ]
@@ -40029,152 +40116,6 @@
       [
        "Dimensions (WxDxH)",
        "381 x 200 x 480 mm"
-      ]
-     ]
-    ]
-   ]
-  },
-  {
-   "sku": "TSB911GL",
-   "name": "Targus Bag CitySmart Essential Multi Fit 12.5 15.6 Laptop Backpack Black",
-   "brand": "Targus",
-   "category": "Bags & cases",
-   "price": 1130,
-   "stock": "low",
-   "available": 2,
-   "freeDelivery": true,
-   "digital": false,
-   "shipKg": 0.72,
-   "badges": [],
-   "attributes": [],
-   "promo": false,
-   "images": [
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566269/TSB911GL_0.jpg",
-    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566269/TSB911GL_1.jpg"
-   ],
-   "description": "The 15-16\" CitySmart™ Essentials Backpack delivers intuitive organization in a tailored design. Featuring separate compartments for your laptop and tablet, and plenty of nooks for your office supplies and devices, this pack deliver the necessary protection for your gear. The Targus 12”-16” CitySmart™ Backpack delivers device protection and intuitive organization in a polished pack with a clean-lined frame. Designed to fit laptops 12”-16”, this bag has padded, adjustable shoulder straps and a padded back that ensure a comfortable fit once it’s on your shoulders. A deep front compartment features a workstation for your business cards, pens, small gadgets, and other office supplies, while the font quick-stash pocket provides easy access to your small accessories. For maximum protection, a weather-resistant base helps keep your devices and docs safe from the elements, while thoughtful features like a pass-through trolley strap and water bottle pocket add to its functionality. With professional good looks, convenient features, and protective details, the CitySmart™ Essentials Backpack fits the way you work.",
-   "strap": "Backpack, 40.6 cm (16\"), Shoulder strap, 720 g",
-   "warranty": "Limited lifetime",
-   "highlights": [
-    [
-     "Case type",
-     "Backpack"
-    ],
-    [
-     "Weight",
-     "720 g"
-    ],
-    [
-     "Surface coloration",
-     "Monochromatic"
-    ],
-    [
-     "Maximum screen size",
-     "40.6 cm (16\")"
-    ]
-   ],
-   "specs": [],
-   "specGroups": [
-    [
-     "Features",
-     [
-      [
-       "Surface coloration",
-       "Monochromatic"
-      ],
-      [
-       "Maximum screen size",
-       "40.6 cm (16\")"
-      ],
-      [
-       "Case type",
-       "Backpack"
-      ],
-      [
-       "Product main colour",
-       "Black, Grey"
-      ],
-      [
-       "Gender",
-       "Unisex"
-      ],
-      [
-       "Tablet compartment",
-       "Yes"
-      ],
-      [
-       "Brand compatibility",
-       "Any brand"
-      ],
-      [
-       "Interior pockets",
-       "Accessory pocket"
-      ],
-      [
-       "Front pocket",
-       "Yes"
-      ],
-      [
-       "Exterior pockets",
-       "Front pocket, Side pocket"
-      ],
-      [
-       "Number of front pockets",
-       "2"
-      ],
-      [
-       "Carrying handle(s)",
-       "Yes"
-      ],
-      [
-       "Shoulder strap",
-       "Yes"
-      ],
-      [
-       "Trolley retainer strap",
-       "Yes"
-      ],
-      [
-       "Closure type",
-       "Zipper"
-      ],
-      [
-       "Quantity",
-       "1"
-      ]
-     ]
-    ],
-    [
-     "Weight & dimensions",
-     [
-      [
-       "Width",
-       "304.8 mm"
-      ],
-      [
-       "Depth",
-       "140 mm"
-      ],
-      [
-       "Height",
-       "460 mm"
-      ],
-      [
-       "Weight",
-       "720 g"
-      ],
-      [
-       "Volume",
-       "24 L"
-      ]
-     ]
-    ],
-    [
-     "Other features",
-     [
-      [
-       "Water bottle holder",
-       "Yes"
       ]
      ]
     ]
