@@ -17,9 +17,10 @@ Last-known, ex-VAT, gathered from search results on 18 December 2026. Re-verify 
 | iKhokha | 2.75% to R40k, 2.50% by R100k, 2.85% Nedbank-banked, R2.50 per settlement | Medium | Its own pages conflict. |
 | Paystack | card 2.9% + R1, EFT 2% no flat fee | Medium | EFT has no R2 minimum, so it suits small online payments. |
 | Peach Payments | 2.95% + R1.50, R300-R499 monthly | Medium | Poor fit below roughly R100k/month. |
+| Stitch (stitch.money) | Capitec Pay 1.9% or 2%, local card / Apple Pay 2.95%, Pay Later 5.7%, payout R2-R2.30 standard and R10-R11.50 instant | Medium | Help pages disagree. Online checkout only. No rate found for pay-by-bank from other banks. Payer's bank may add its own fee. stitch.co is a different company. |
 | SumUp, Adumo, Netcash | no SA card rate found | Unverified | Netcash Zapper 3.5% + R2. |
 
-Not covered: FNB, Standard Bank, Absa and Nedbank merchant machines, Stitch, PayShap fees, Yoco Online.
+Not covered: FNB, Standard Bank, Absa and Nedbank merchant machines, PayShap fees, Yoco Online.
 
 ## Reference case (the Nail Boutique baseline)
 

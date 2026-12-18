@@ -111,6 +111,8 @@ prov = [
  ("Paystack card", 0.029, 1, 0, 0, "Medium. Third-party sources."),
  ("Paystack EFT / Capitec Pay (online)", 0.02, 0, 0, 0, "Medium. 2% no flat fee. Online only."),
  ("Peach Payments Growth plan", 0.0295, 1.5, 0, 499, "Medium. Sources differ (R300 vs R499 monthly)."),
+ ("Stitch Capitec Pay (online)", 0.019, 0, 0, 0, "Medium. Help pages say 1.9% or 2%. Excludes R2-R2.30 per payout. Online checkout only; rate for other banks not found."),
+ ("Stitch card / Apple Pay (online)", 0.0295, 0, 0, 0, "Medium. 2.95% local cards. Excludes payout fee."),
 ]
 for i, (n, p, fx, mn, mo, note) in enumerate(prov):
     r = 9 + i
@@ -124,9 +126,9 @@ for i, (n, p, fx, mn, mo, note) in enumerate(prov):
     put(fs, f"K{r}", f"=Baseline!$B$26-I{r}", base, R0)
     put(fs, f"L{r}", note, base, wrap=True)
 
-put(fs, "A21", "Scenarios A-E", bold)
-header(fs, 22, ["Scenario", "Description", "Monthly cost ex-VAT", "Monthly cost after VAT treatment", "% of revenue (after VAT)", "Net to owner per month"])
-fs.row_dimensions[22].height = 32
+put(fs, "A23", "Scenarios A-E", bold)
+header(fs, 24, ["Scenario", "Description", "Monthly cost ex-VAT", "Monthly cost after VAT treatment", "% of revenue (after VAT)", "Net to owner per month"])
+fs.row_dimensions[24].height = 32
 sc = [
  ("A", "All payments in-salon on Yoco Core (2.3% + R49)", "=H9"),
  ("B", "All on Yoco at the higher quoted rate (2.7%)", "=H10"),
@@ -136,16 +138,16 @@ sc = [
  ("E", "All on PayFast card (3.2% + R2)", "=H12"),
 ]
 for i, (k, d, f) in enumerate(sc):
-    r = 23 + i
+    r = 25 + i
     put(fs, f"A{r}", k, bold); put(fs, f"B{r}", d, base, wrap=True)
     put(fs, f"C{r}", f, base, R); put(fs, f"D{r}", f"=C{r}*$B$5", base, R)
     put(fs, f"E{r}", f"=D{r}/Baseline!$B$26", base, PCT2); put(fs, f"F{r}", f"=Baseline!$B$26-D{r}", base, R0)
-put(fs, "A29", "Scenario D assumes deposits are never refunded and PayFast's R2 minimum applies to each deposit. Refund fee treatment is unverified.")
-put(fs, "A30", "All rates came from published or third-party pages found in search (Dec 2026) - confirm each with the provider before quoting to the owner.")
+put(fs, "A31", "Scenario D assumes deposits are never refunded and PayFast's R2 minimum applies to each deposit. Refund fee treatment is unverified.")
+put(fs, "A32", "All rates came from published or third-party pages found in search (Dec 2026) - confirm each with the provider before quoting to the owner.")
 widths = {"A": 40, "B": 38, "C": 18, "D": 18, "E": 16, "F": 18, "G": 16, "H": 18, "I": 20, "J": 16, "K": 18, "L": 70}
 for k, v in widths.items(): fs.column_dimensions[k].width = v
-for r in range(9, 19): fs.row_dimensions[r].height = 42
-for r in range(23, 28): fs.row_dimensions[r].height = 30
+for r in range(9, 9 + len(prov)): fs.row_dimensions[r].height = 42
+for r in range(25, 30): fs.row_dimensions[r].height = 30
 
 # ---------------- NoShow ----------------
 ns = wb.create_sheet("NoShow")
@@ -166,7 +168,7 @@ rows = [
  (14, "No-shows per month with deposit", "=B8*B5", '0.0', ""),
  (15, "Monthly loss with deposit", "=B14*(B9*(1-B6)-B7)", R0, "Forfeited deposits are kept by the owner"),
  (16, "Revenue protected by the deposit", "=B13-B15", R0, ""),
- (17, "Extra payment fees of deposit scheme vs Scenario A (after VAT)", "=Fees!D26-Fees!D23", R, "Negative = deposit scheme is cheaper"),
+ (17, "Extra payment fees of deposit scheme vs Scenario A (after VAT)", "=Fees!D28-Fees!D25", R, "Negative = deposit scheme is cheaper"),
  (18, "Net monthly gain from deposits", "=B16-B17", R0, ""),
  (19, "Net annual gain from deposits", "=B18*12", R0, ""),
 ]
@@ -185,9 +187,9 @@ lines = [
  ("Cells to edit", "Baseline B4:B12. Fees B3, B6 and each provider's B:E. NoShow B4:B6."),
  ("Baseline", "Inputs supplied by the user. At these inputs: revenue R23,760/month, 108 transactions, 121.5 hrs used, 46.5 hrs unsold, 72.3% utilisation."),
  ("VAT", "All provider rates are ex-VAT. 'After VAT treatment' multiplies by 1.15 unless Fees!B3 = Yes."),
- ("Unverified", "Zapper direct, Ozow own %, SumUp SA, Adumo, Netcash card rates, PayShap fees, Yoco machine fee, Capitec 1.85% (conflicting sources)."),
- ("Not covered", "FNB, Standard Bank, Absa, Nedbank merchant machines; Stitch; Yoco Online."),
- ("Sources", "yoco.com/za/pricing; payfast.io/fees; knowledgebase.ikhokha.com/ikhokha-transaction-rates; capitecbank.co.za/business/transact/card-machines; mctaba.com Capitec merchant rates; peachpayments.com/fees; support.paystack.com Pay with EFT."),
+ ("Unverified", "Stitch payout fee (R2 vs R2.30) and Capitec Pay rate (1.9% vs 2%); Zapper direct, Ozow own %, SumUp SA, Adumo, Netcash card rates, PayShap fees, Yoco machine fee, Capitec 1.85% (conflicting sources)."),
+ ("Not covered", "FNB, Standard Bank, Absa, Nedbank merchant machines; Stitch rate for non-Capitec banks; Yoco Online."),
+ ("Sources", "yoco.com/za/pricing; payfast.io/fees; knowledgebase.ikhokha.com/ikhokha-transaction-rates; capitecbank.co.za/business/transact/card-machines; mctaba.com Capitec merchant rates; peachpayments.com/fees; support.paystack.com Pay with EFT; help-express.stitch.money (processing fees)."),
 ]
 for i, (k, v) in enumerate(lines):
     put(nt, f"A{3+i}", k, bold); put(nt, f"B{3+i}", v, base, wrap=True)

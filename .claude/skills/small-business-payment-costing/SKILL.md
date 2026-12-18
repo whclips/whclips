@@ -1,6 +1,6 @@
 ---
 name: small-business-payment-costing
-description: Choose and cost digital payment options (card machines, payment gateways, QR, instant EFT) for a small South African service business, such as a salon, studio or clinic, and build the costing workbook. Use whenever the user asks which payment provider fits a small business, wants PayFast, Yoco, Peach, Zapper, Ozow, Capitec, iKhokha or Paystack compared, asks how to maximise what the owner keeps after payment fees, or wants a capacity/revenue baseline with payment costs and a no-show deposit analysis, even if they never say "workbook" or "skill".
+description: Choose and cost digital payment options (card machines, payment gateways, QR, instant EFT) for a small South African service business, such as a salon, studio or clinic, and build the costing workbook. Use whenever the user asks which payment provider fits a small business, wants PayFast, Yoco, Peach, Zapper, Ozow, Capitec, iKhokha, Paystack or Stitch compared, asks how to maximise what the owner keeps after payment fees, or wants a capacity/revenue baseline with payment costs and a no-show deposit analysis, even if they never say "workbook" or "skill".
 ---
 
 # Small-business payment costing (South Africa)
