@@ -13,7 +13,7 @@ Last-known, ex-VAT, gathered from search results on 18 December 2026. Re-verify 
 | SnapScan direct | about 2.55-2.95% by turnover, machine capped at 2.5% | Medium | Third-party article. |
 | Zapper direct | not found | Unverified | Ask Zapper sales. |
 | Ozow | about 2% via resellers, own % not published | Unverified | R3 per payout or refund. |
-| Capitec Business machine | 1.85% local cards to R50k/month, Capitec-banked | Low | One third-party source, conflicts with a 0.85% figure. Machine about R1,399, account R50/month. |
+| Capitec Business machine | 1.85% headline, tiered by monthly sales; 0.85% local debit shown for the R50k-R500k band; Capitec-banked | Medium | Capitec's own pages, but the under-R50k band split between debit and credit is not shown in what I found. Rates adjust after 3 months of higher sales. Pro machine R699, Print R1,399 one-off, account R50/month. A 2025 two-month 0% promotion has probably expired. |
 | iKhokha | 2.75% to R40k, 2.50% by R100k, 2.85% Nedbank-banked, R2.50 per settlement | Medium | Its own pages conflict. |
 | Paystack | card 2.9% + R1, EFT 2% no flat fee | Medium | EFT has no R2 minimum, so it suits small online payments. |
 | Peach Payments | 2.95% + R1.50, R300-R499 monthly | Medium | Poor fit below roughly R100k/month. |

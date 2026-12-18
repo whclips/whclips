@@ -106,7 +106,7 @@ prov = [
  ("Yoco Go", 0.0295, 0, 0, 0, "Medium. Excludes R2.50 payout fee on days used."),
  ("PayFast card", 0.032, 2, 0, 0, "High. payfast.io/fees: 3.2% + R2 (one page variant 3.25%)."),
  ("PayFast instant EFT / Capitec Pay", 0.02, 0, 2, 0, "High. payfast.io/fees: 2% with R2 minimum."),
- ("Capitec Business machine", 0.0185, 0, 0, 0, "LOW. One third-party source, conflicts with a 0.85% figure. Capitec-banked only. Excludes R50 account fee and ~R1,399 machine. Get written quote."),
+ ("Capitec Business machine", 0.0185, 0, 0, 0, "Medium. Capitec pages: 1.85% headline, tiered by monthly sales (R50k-R500k band shows 0.85% local debit). Capitec-banked only. Excludes R50 account fee and one-off machine (Pro R699, Print R1,399). Get the band for under R50k in writing."),
  ("iKhokha machine", 0.0275, 0, 0, 0, "Medium. 2.75% up to R40k/month. Excludes R2.50 per settlement."),
  ("Paystack card", 0.029, 1, 0, 0, "Medium. Third-party sources."),
  ("Paystack EFT / Capitec Pay (online)", 0.02, 0, 0, 0, "Medium. 2% no flat fee. Online only."),
