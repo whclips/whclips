@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T07:05:05+00:00",
- "pricedAt": "2026-12-23T07:05:05+00:00",
- "priceValidUntil": "2026-12-23T09:05:05+00:00",
+ "generatedAt": "2026-12-23T07:35:05+00:00",
+ "pricedAt": "2026-12-23T07:35:05+00:00",
+ "priceValidUntil": "2026-12-23T09:35:05+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 149,
+ "count": 152,
  "items": [
   {
    "sku": "13L74AA",
@@ -17554,6 +17554,136 @@
       [
        "UNSPSC-code",
        "43211708"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "2DW53AA",
+   "name": "HP Accessories HP B300 PC Mounting Bracket",
+   "brand": "HP",
+   "category": "Accessories",
+   "price": 730,
+   "stock": "in",
+   "available": 23,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.318,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338046/2DW53AA_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338047/2DW53AA_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338047/2DW53AA_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338047/2DW53AA_3.jpg"
+   ],
+   "description": "Create a compact, efficient workspace Customize an altogether better solution with the HP B300 PC Mounting Bracket, which lets you attach your HP Workstation, HP Desktop Mini, HP Chromebox or select HP Thin Client directly behind select 2017 and 2018 HP EliteDisplays and HP Z Displays.[1]",
+   "strap": "Black",
+   "warranty": "One-year limited warranty. Additional support is available 24 hours a day, seven days a week by phone as well as online support forms.",
+   "highlights": [
+    [
+     "Weight",
+     "318 g"
+    ],
+    [
+     "Width",
+     "246.3 mm"
+    ],
+    [
+     "Depth",
+     "115 mm"
+    ],
+    [
+     "Height",
+     "51.9 mm"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Weight",
+       "318 g"
+      ],
+      [
+       "Width",
+       "246.3 mm"
+      ],
+      [
+       "Depth",
+       "115 mm"
+      ],
+      [
+       "Height",
+       "51.9 mm"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "3FB01AA",
+   "name": "HP Accessories HP XMM 7360 LTE Advance WWAN",
+   "brand": "HP",
+   "category": "Accessories",
+   "price": 5510,
+   "stock": "in",
+   "available": 19,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.006,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338060/3FB01AA_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338060/3FB01AA_1.jpg"
+   ],
+   "description": "Check e-mail, browse the Internet, and connect to your corporate network with dedicated broadband from the HP XMM 7360 LTE-Advance WWAN, for select HP Business Notebooks with Windows 10. Fast, flexible freedom. Connect in more places and enjoy the speed of broadband and 4G networks with roaming across multiple networks around the world on a secure, private connection that delivers enhanced security vs. public Wi-Fi. Find your way Enjoy integrated location identification and personal navigation from the built-in GPS. World-class support Rest easy with a one-year limited warranty.",
+   "strap": "42 mm, 30 mm, 2.3 mm, 6.2 g",
+   "warranty": "One-year limited warranty.",
+   "highlights": [
+    [
+     "Weight",
+     "6.2 g"
+    ],
+    [
+     "Width",
+     "42 mm"
+    ],
+    [
+     "Depth",
+     "30 mm"
+    ],
+    [
+     "Height",
+     "2.3 mm"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "42 mm"
+      ],
+      [
+       "Depth",
+       "30 mm"
+      ],
+      [
+       "Height",
+       "2.3 mm"
+      ],
+      [
+       "Weight",
+       "6.2 g"
       ]
      ]
     ]
@@ -36124,6 +36254,154 @@
       [
        "Memory module type",
        "SODIMM"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "G1V61AA",
+   "name": "HP Accessories IWC Desktop Mini/TC",
+   "brand": "HP",
+   "category": "Accessories",
+   "price": 2150,
+   "stock": "low",
+   "available": 1,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 5,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338216/G1V61AA_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338217/G1V61AA_1.jpg"
+   ],
+   "description": "Make the most of small work spaces with an HP IWC Desktop Mini/Thin Client that lets you create a compact desktop solution by combining a display[1] with your choice of platform[1] and giving you convenient front access to all of its inputs. - No more reaching around. - Save time and work smarter with easy front access to your platform's inputs, connectors, and power buttons. Even better, you don't have to move the entire IWC around during the day to get to them. - Keep it clean. - Run your display and platform cables through the IWC's guides. Secure the HP Desktop Mini or HP Chromebox power brick out of the way in the brick holder on the back of the stand. - Work comfortably throughout the day. - Find your best viewing position with adjustable height, tilt, and swivel adjustment settings. - Pair with your choice of display and platform. - Enjoy compatibility with a wide range of monitors, including most of the HP Pro and Elite portfolios and an HP Desktop Mini, HP Thin Client or HP Chromebox.[1]. - Rest easy. - Get the reassurance of a one-year parts replacement limited warranty. Additional support is available (North America only) seven days a week, 24 hours a day by phone as well as through online support forums.",
+   "strap": "5 kg, 43.2 cm (17\"), 61 cm (24\"), 100 x 100 mm, Height adjustment, Black",
+   "warranty": "The HP Integrated Work Center – Desktop Mini / Thin Client carries a one-year limited warranty. Technical support is available seven days a week, 24 hours a day, by phone, as well as online support forums. Certain restrictions and exclusions apply.",
+   "highlights": [
+    [
+     "Product colour",
+     "Black"
+    ],
+    [
+     "Weight",
+     "2.6 kg"
+    ],
+    [
+     "Maximum weight capacity",
+     "5 kg"
+    ],
+    [
+     "Minimum screen size",
+     "43.2 cm (17\")"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Mounting",
+     [
+      [
+       "Maximum weight capacity",
+       "5 kg"
+      ],
+      [
+       "Minimum screen size",
+       "43.2 cm (17\")"
+      ],
+      [
+       "Number of displays supported",
+       "1"
+      ],
+      [
+       "Maximum screen size",
+       "61 cm (24\")"
+      ],
+      [
+       "Mounting type",
+       "Desk"
+      ],
+      [
+       "Minimum VESA mount",
+       "100 x 100 mm"
+      ],
+      [
+       "Maximum VESA mount",
+       "100 x 100 mm"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "Height adjustment",
+       "Yes"
+      ],
+      [
+       "Height adjustment range",
+       "0 - 130 mm"
+      ],
+      [
+       "Tilt angle range",
+       "-3 - 30°"
+      ],
+      [
+       "Swivel angle range",
+       "-180 - 180°"
+      ],
+      [
+       "Cable management",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "HP segment",
+       "Business"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "411 mm"
+      ],
+      [
+       "Depth",
+       "259 mm"
+      ],
+      [
+       "Height",
+       "274 mm"
+      ],
+      [
+       "Weight",
+       "2.6 kg"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compliance certificates",
+       "RoHS"
+      ],
+      [
+       "Certification",
+       "VESA FDMI MIS-D, 100, C"
       ]
      ]
     ]
