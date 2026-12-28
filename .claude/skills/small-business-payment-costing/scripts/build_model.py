@@ -88,7 +88,7 @@ ws.column_dimensions["A"].width = 40; ws.column_dimensions["B"].width = 16; ws.c
 fs = wb.create_sheet("Fees")
 put(fs, "A1", "Payment fee comparison and scenarios A-E (all rates ex-VAT unless stated)", title)
 put(fs, "A3", "Owner VAT-registered? (Yes/No)", bold); put(fs, "B3", "No", blue, fill=yellow)
-put(fs, "C3", "Open item - confirm. Search of SARS pages: compulsory threshold R2.3m, voluntary R120k from 1 April 2026. Her ~R285k/year is under the compulsory level.")
+put(fs, "C3", "Open item - confirm with the owner. SARS Budget 2026 FAQ (read 18 Dec 2026): compulsory threshold R2.3m, voluntary R120k from 1 April 2026. Her ~R285k/year is under the compulsory level.")
 dv = DataValidation(type="list", formula1='"Yes,No"', allow_blank=False); fs.add_data_validation(dv); dv.add("B3")
 put(fs, "A4", "VAT rate"); put(fs, "B4", 0.15, blue, PCT); put(fs, "C4", "South African standard rate")
 put(fs, "A5", "Fee cost multiplier"); put(fs, "B5", '=IF(B3="Yes",1,1+B4)', base, '0.00')
