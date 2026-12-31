@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T08:05:05+00:00",
- "pricedAt": "2026-12-31T08:05:05+00:00",
- "priceValidUntil": "2026-12-31T10:05:05+00:00",
+ "generatedAt": "2026-12-31T08:35:04+00:00",
+ "pricedAt": "2026-12-31T08:35:04+00:00",
+ "priceValidUntil": "2026-12-31T10:35:04+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
@@ -32413,7 +32413,7 @@
   },
   {
    "sku": "BTO211_PB14250_EMEA",
-   "name": "Dell Pro 14 Plus|U5-236V|16GB|512GB SSD|FgrPr|W11 Pro|IR Cam & Mic|WLAN + BT|14.0\" FHD+|Backlit Kb|3 Cell|vPro ProSupport and Next Business Day Onsite Service 36 Months",
+   "name": "Dell Pro 14 Plus|U5-236V|16GB|512GB SSD|FgrPr|W11 Pro|IR Cam & Mic|WLAN + BT|14.0” FHD+|Backlit Kb|3 Cell|vPro ProSupport and Next Business Day Onsite Service 36 Months",
    "brand": "Dell",
    "category": "Laptops & desktops",
    "price": 42355,
@@ -38110,7 +38110,7 @@
   },
   {
    "sku": "PV15250_RPLU_003_M",
-   "name": "Dell Pro 15 Essential PV15250|I5-1334U|16GB|1TB SSD|Intel Graphics|FgrPr|W11 Pro|WLAN + BT|15.6\" FHD|Kb|3 Cell|65W ProSupport and Next Business Day Onsite Service 36 Months",
+   "name": "Dell Pro 15 Essential PV15250|I5-1334U|16GB|1TB SSD|Intel Graphics|FgrPr|W11 Pro|WLAN + BT|15.6” FHD|Kb|3 Cell|65W ProSupport and Next Business Day Onsite Service 36 Months",
    "brand": "Dell",
    "category": "Laptops & desktops",
    "price": 26480,
