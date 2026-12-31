@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-31T06:35:05+00:00",
- "pricedAt": "2026-12-31T06:35:05+00:00",
- "priceValidUntil": "2026-12-31T08:35:05+00:00",
+ "generatedAt": "2026-12-31T07:05:03+00:00",
+ "pricedAt": "2026-12-31T07:05:03+00:00",
+ "priceValidUntil": "2026-12-31T09:05:03+00:00",
  "refreshHours": 1,
  "currency": "ZAR",
  "pricesIncludeVat": false,
  "vatNote": "Prices are in South African Rand. White Horse Clips (Pty) Ltd is not registered for VAT; no VAT is charged.",
- "count": 121,
+ "count": 152,
  "items": [
   {
    "sku": "13L74AA",
@@ -9107,6 +9107,552 @@
    ]
   },
   {
+   "sku": "210-BRDS",
+   "name": "Dell Pro 27 Plus 4K USB-C Hub Monitor - P2725QE",
+   "brand": "Dell",
+   "category": "Monitors & stands",
+   "price": 11190,
+   "stock": "low",
+   "available": 1,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 6.23,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338016/210-BRDS_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338017/210-BRDS_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338017/210-BRDS_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338017/210-BRDS_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338017/210-BRDS_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338017/210-BRDS_5.jpg"
+   ],
+   "description": "Stay productive with this 27-inch 4K monitor featuring extensive connectivity and certified by TÜV for 4 star eye comfort.",
+   "strap": "68.6 cm (27\"), 3840 x 2160 pixels, 4K Ultra HD, LCD, 8 ms, Black, Silver",
+   "warranty": "3 Years Advance Exchange Service",
+   "highlights": [
+    [
+     "Display diagonal",
+     "68.6 cm (27\")"
+    ],
+    [
+     "Display resolution",
+     "3840 x 2160 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "Response time",
+     "8 ms"
+    ],
+    [
+     "Product colour",
+     "Black, Silver"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "68.6 cm (27\")"
+      ],
+      [
+       "Display resolution",
+       "3840 x 2160 pixels"
+      ],
+      [
+       "HD type",
+       "4K Ultra HD"
+      ],
+      [
+       "Native aspect ratio",
+       "16:9"
+      ],
+      [
+       "Display technology",
+       "LCD"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "LED backlight",
+       "Yes"
+      ],
+      [
+       "Backlight type",
+       "Edge LED"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "Display brightness (typical)",
+       "350 cd/m²"
+      ],
+      [
+       "Response time",
+       "8 ms"
+      ],
+      [
+       "Response time measurement type",
+       "GTG (Gray to Gray)"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Screen shape",
+       "Flat"
+      ],
+      [
+       "Supported graphics resolutions",
+       "640 x 480 (VGA), 720 x 400, 800 x 600 (SVGA), 1024 x 768 (XGA), 1152 x 864 (XGA+), 1280 x 1024 (SXGA), 1280 x 720 (HD 720), 1600 x 900, 1920 x 1080 (HD 1080), 2560 x 1440, 3840 x 2160"
+      ],
+      [
+       "Supported video modes",
+       "480p, 576p, 720p, 1080p, 2160p"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "1500:1"
+      ],
+      [
+       "Maximum refresh rate",
+       "100 Hz"
+      ],
+      [
+       "Viewing angle, horizontal",
+       "178°"
+      ],
+      [
+       "Viewing angle, vertical",
+       "178°"
+      ],
+      [
+       "Display number of colours",
+       "1.07 billion colours"
+      ],
+      [
+       "Response time (fast)",
+       "5 ms"
+      ],
+      [
+       "Pixel pitch",
+       "0.1554 x 0.1554 mm"
+      ],
+      [
+       "Pixel density",
+       "163 ppi"
+      ],
+      [
+       "Viewable size, horizontal",
+       "59.7 cm"
+      ],
+      [
+       "Viewable size, vertical",
+       "33.6 cm"
+      ],
+      [
+       "Digital horizontal frequency",
+       "30 - 227 kHz"
+      ],
+      [
+       "Digital vertical frequency",
+       "48 - 100 Hz"
+      ],
+      [
+       "High Dynamic Range (HDR) supported",
+       "No"
+      ],
+      [
+       "Surface hardness",
+       "3H"
+      ],
+      [
+       "sRGB coverage (typical)",
+       "99%"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "NVIDIA G-SYNC",
+       "No"
+      ],
+      [
+       "AMD FreeSync",
+       "No"
+      ],
+      [
+       "Flicker-free technology",
+       "Yes"
+      ],
+      [
+       "Low Blue Light technology",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Multimedia",
+     [
+      [
+       "Built-in speaker(s)",
+       "No"
+      ],
+      [
+       "Built-in camera",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Market positioning",
+       "Office"
+      ],
+      [
+       "Product colour",
+       "Black, Silver"
+      ],
+      [
+       "Front bezel colour",
+       "Black"
+      ],
+      [
+       "Detachable stand",
+       "Yes"
+      ],
+      [
+       "Feet colour",
+       "Silver"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Built-in USB hub",
+       "Yes"
+      ],
+      [
+       "USB hub version",
+       "3.2 Gen 1 (3.1 Gen 1)"
+      ],
+      [
+       "USB upstream port type",
+       "USB Type-C"
+      ],
+      [
+       "Number of USB Type-C upstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-A downstream ports quantity",
+       "3"
+      ],
+      [
+       "USB Type-C downstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery up to",
+       "90 W"
+      ],
+      [
+       "HDMI",
+       "Yes"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "2.1"
+      ],
+      [
+       "DisplayPorts quantity",
+       "1"
+      ],
+      [
+       "DisplayPort version",
+       "1.4"
+      ],
+      [
+       "Headphone out",
+       "No"
+      ],
+      [
+       "HDCP",
+       "Yes"
+      ],
+      [
+       "HDCP version",
+       "2.3"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Wi-Fi",
+       "No"
+      ],
+      [
+       "Ethernet LAN",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "VESA mounting",
+       "Yes"
+      ],
+      [
+       "Panel mounting interface",
+       "100 x 100 mm"
+      ],
+      [
+       "Wall mountable",
+       "Yes"
+      ],
+      [
+       "Cable management",
+       "Yes"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Kensington"
+      ],
+      [
+       "Height adjustment",
+       "Yes"
+      ],
+      [
+       "Adjustable height (max)",
+       "15 cm"
+      ],
+      [
+       "Pivot",
+       "Yes"
+      ],
+      [
+       "Pivot angle",
+       "-90 - 90°"
+      ],
+      [
+       "Swivelling",
+       "Yes"
+      ],
+      [
+       "Swivel angle range",
+       "-45 - 45°"
+      ],
+      [
+       "Tilt adjustment",
+       "Yes"
+      ],
+      [
+       "Tilt angle range",
+       "-5 - 21°"
+      ],
+      [
+       "On Screen Display (OSD)",
+       "Yes"
+      ],
+      [
+       "Plug and Play",
+       "Yes"
+      ],
+      [
+       "LED indicators",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Energy efficiency class (SDR)",
+       "F"
+      ],
+      [
+       "Energy efficiency class (HDR)",
+       "Not available"
+      ],
+      [
+       "Energy consumption (SDR) per 1000 hours",
+       "26 kWh"
+      ],
+      [
+       "Power consumption (typical)",
+       "19.6 W"
+      ],
+      [
+       "Power consumption (standby)",
+       "0.3 W"
+      ],
+      [
+       "Power consumption (max)",
+       "200 W"
+      ],
+      [
+       "Power consumption (off)",
+       "0.3 W"
+      ],
+      [
+       "AC input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC input frequency",
+       "50/60 Hz"
+      ],
+      [
+       "Power supply type",
+       "Internal"
+      ],
+      [
+       "Energy efficiency scale",
+       "A to G"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 80%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 90%"
+      ],
+      [
+       "Operating altitude",
+       "0 - 5000 m"
+      ],
+      [
+       "Non-operating altitude",
+       "5000 - 12191 m"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width (with stand)",
+       "612.5 mm"
+      ],
+      [
+       "Depth (with stand)",
+       "192.2 mm"
+      ],
+      [
+       "Height (with stand)",
+       "535.7 mm"
+      ],
+      [
+       "Weight (with stand)",
+       "6.23 kg"
+      ],
+      [
+       "Width (without stand)",
+       "612.5 mm"
+      ],
+      [
+       "Depth (without stand)",
+       "50 mm"
+      ],
+      [
+       "Height (without stand)",
+       "356.6 mm"
+      ],
+      [
+       "Weight (without stand)",
+       "4.62 kg"
+      ],
+      [
+       "Bezel width (side)",
+       "7.88 mm"
+      ],
+      [
+       "Bezel width (top)",
+       "7.88 mm"
+      ],
+      [
+       "Bezel width (bottom)",
+       "1.3 cm"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "RJ-45 ports quantity",
+       "1"
+      ],
+      [
+       "Packaging content",
+       "1 x USB-C to C 10Gbps, 100W cable -1.00 m"
+      ],
+      [
+       "Compliance certificates",
+       "RoHS"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "210-BRFM",
    "name": "Dell Pro Smart Dock - SD25",
    "brand": "Dell",
@@ -9799,6 +10345,532 @@
       [
        "Weight",
        "550 g"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "210-BRVT",
+   "name": "Dell 32 Plus 4K QD-OLED Monitor- S3225QC",
+   "brand": "Dell",
+   "category": "Monitors & stands",
+   "price": 18820,
+   "stock": "low",
+   "available": 3,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 9.78,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338022/210-BRVT_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338022/210-BRVT_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338022/210-BRVT_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338022/210-BRVT_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338023/210-BRVT_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338023/210-BRVT_5.jpg"
+   ],
+   "description": "A 31.6-inch 4K QD-OLED monitor with AI-enhanced 3D Spatial Audio for captivating entertainment experiences.",
+   "strap": "80.3 cm (31.6\"), 3840 x 2160 pixels, 4K Ultra HD, QD-OLED, 0.03 ms, Black, Silver",
+   "warranty": "3 Years Base Adv Ex",
+   "highlights": [
+    [
+     "Display diagonal",
+     "80.3 cm (31.6\")"
+    ],
+    [
+     "Display resolution",
+     "3840 x 2160 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel type",
+     "OLED"
+    ],
+    [
+     "Response time",
+     "0.03 ms"
+    ],
+    [
+     "Product colour",
+     "Black, Silver"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "80.3 cm (31.6\")"
+      ],
+      [
+       "Display resolution",
+       "3840 x 2160 pixels"
+      ],
+      [
+       "HD type",
+       "4K Ultra HD"
+      ],
+      [
+       "Native aspect ratio",
+       "16:9"
+      ],
+      [
+       "Display technology",
+       "QD-OLED"
+      ],
+      [
+       "Panel type",
+       "OLED"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "Display brightness (peak)",
+       "1000 cd/m²"
+      ],
+      [
+       "Display brightness (typical)",
+       "250 cd/m²"
+      ],
+      [
+       "Response time",
+       "0.03 ms"
+      ],
+      [
+       "Response time measurement type",
+       "GTG (Gray to Gray)"
+      ],
+      [
+       "Screen shape",
+       "Flat"
+      ],
+      [
+       "Supported graphics resolutions",
+       "640 x 480 (VGA), 720 x 400, 800 x 600 (SVGA), 1024 x 768 (XGA), 1152 x 864 (XGA+), 1280 x 1024 (SXGA), 1280 x 720 (HD 720), 1280 x 800 (WXGA), 1280 x 960, 1440 x 900 (WXGA+), 1680 x 1050 (WSXGA+), 1920 x 1080 (HD 1080), 2560 x 1440, 3840 x 2160"
+      ],
+      [
+       "Supported video modes",
+       "480i, 480p, 576i, 576p, 720p, 1080i, 1080p, 2160p"
+      ],
+      [
+       "Contrast ratio (dynamic)",
+       "1500000:1"
+      ],
+      [
+       "Maximum refresh rate",
+       "120 Hz"
+      ],
+      [
+       "Viewing angle, horizontal",
+       "178°"
+      ],
+      [
+       "Viewing angle, vertical",
+       "178°"
+      ],
+      [
+       "Display number of colours",
+       "1.07 billion colours"
+      ],
+      [
+       "Pixel pitch",
+       "0.1814 x 0.1814 mm"
+      ],
+      [
+       "Pixel density",
+       "140 ppi"
+      ],
+      [
+       "Viewable size, horizontal",
+       "69.9 cm"
+      ],
+      [
+       "Viewable size, vertical",
+       "39.5 cm"
+      ],
+      [
+       "Digital horizontal frequency",
+       "25 - 300 kHz"
+      ],
+      [
+       "Digital vertical frequency",
+       "48 - 120 Hz"
+      ],
+      [
+       "Display diagonal (metric)",
+       "80.3 cm"
+      ],
+      [
+       "High Dynamic Range (HDR) supported",
+       "Yes"
+      ],
+      [
+       "High Dynamic Range (HDR) technology",
+       "DisplayHDR 400 True Black"
+      ],
+      [
+       "DCI-P3 coverage",
+       "99%"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "NVIDIA G-SYNC",
+       "No"
+      ],
+      [
+       "AMD FreeSync",
+       "Yes"
+      ],
+      [
+       "AMD FreeSync type",
+       "FreeSync Premium Pro"
+      ],
+      [
+       "Flicker-free technology",
+       "Yes"
+      ],
+      [
+       "Low Blue Light technology",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Multimedia",
+     [
+      [
+       "Number of speakers",
+       "5"
+      ],
+      [
+       "RMS rated power",
+       "25 W"
+      ],
+      [
+       "Built-in speaker(s)",
+       "Yes"
+      ],
+      [
+       "Built-in camera",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Market positioning",
+       "Office"
+      ],
+      [
+       "Product colour",
+       "Black, Silver"
+      ],
+      [
+       "Front bezel colour",
+       "Black"
+      ],
+      [
+       "Detachable stand",
+       "Yes"
+      ],
+      [
+       "Feet colour",
+       "Silver"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Built-in USB hub",
+       "Yes"
+      ],
+      [
+       "USB hub version",
+       "3.2 Gen 1 (3.1 Gen 1)"
+      ],
+      [
+       "USB upstream port type",
+       "USB Type-C"
+      ],
+      [
+       "Number of USB Type-C upstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-C downstream ports quantity",
+       "2"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery up to",
+       "90 W"
+      ],
+      [
+       "HDMI",
+       "Yes"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "2.1"
+      ],
+      [
+       "Headphone out",
+       "No"
+      ],
+      [
+       "HDCP",
+       "Yes"
+      ],
+      [
+       "HDCP version",
+       "1.4/2.3"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Wi-Fi",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "VESA mounting",
+       "Yes"
+      ],
+      [
+       "Panel mounting interface",
+       "100 x 100 mm"
+      ],
+      [
+       "Cable management",
+       "Yes"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Kensington"
+      ],
+      [
+       "Height adjustment",
+       "Yes"
+      ],
+      [
+       "Adjustable height (max)",
+       "11 cm"
+      ],
+      [
+       "Pivot",
+       "No"
+      ],
+      [
+       "Swivelling",
+       "Yes"
+      ],
+      [
+       "Swivel angle range",
+       "-4 - 4°"
+      ],
+      [
+       "Tilt adjustment",
+       "Yes"
+      ],
+      [
+       "Tilt angle range",
+       "-5 - 21°"
+      ],
+      [
+       "Picture-in-Picture",
+       "Yes"
+      ],
+      [
+       "On Screen Display (OSD)",
+       "Yes"
+      ],
+      [
+       "Plug and Play",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Energy efficiency class (SDR)",
+       "G"
+      ],
+      [
+       "Energy efficiency class (HDR)",
+       "G"
+      ],
+      [
+       "Energy consumption (SDR) per 1000 hours",
+       "40 kWh"
+      ],
+      [
+       "Energy consumption (HDR) per 1000 hours",
+       "40 kWh"
+      ],
+      [
+       "Power consumption (typical)",
+       "40 W"
+      ],
+      [
+       "Power consumption (standby)",
+       "0.5 W"
+      ],
+      [
+       "Power consumption (max)",
+       "320 W"
+      ],
+      [
+       "Power consumption (off)",
+       "0.3 W"
+      ],
+      [
+       "AC input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC input frequency",
+       "50/60 Hz"
+      ],
+      [
+       "Input current",
+       "4 A"
+      ],
+      [
+       "Power supply type",
+       "Internal"
+      ],
+      [
+       "Energy efficiency scale",
+       "A to G"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 80%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 90%"
+      ],
+      [
+       "Operating altitude",
+       "0 - 5000 m"
+      ],
+      [
+       "Non-operating altitude",
+       "5000 - 12191 m"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width (with stand)",
+       "718.8 mm"
+      ],
+      [
+       "Depth (with stand)",
+       "223.7 mm"
+      ],
+      [
+       "Height (with stand)",
+       "614 mm"
+      ],
+      [
+       "Weight (with stand)",
+       "9.78 kg"
+      ],
+      [
+       "Width (without stand)",
+       "718.8 mm"
+      ],
+      [
+       "Depth (without stand)",
+       "70.3 mm"
+      ],
+      [
+       "Height (without stand)",
+       "457.6 mm"
+      ],
+      [
+       "Weight (without stand)",
+       "6.95 kg"
+      ],
+      [
+       "Bezel width (side)",
+       "9.65 mm"
+      ],
+      [
+       "Bezel width (top)",
+       "6.66 mm"
+      ],
+      [
+       "Bezel width (bottom)",
+       "5.63 cm"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compliance certificates",
+       "RoHS"
       ]
      ]
     ]
@@ -11508,6 +12580,925 @@
    ]
   },
   {
+   "sku": "210-BTTF",
+   "name": "Dell 24 240Hz Monitor - SE2426HG",
+   "brand": "Dell",
+   "category": "Monitors & stands",
+   "price": 2810,
+   "stock": "in",
+   "available": 6,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 3.09,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338032/210-BTTF_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338031/210-BTTF_5.jpg"
+   ],
+   "description": "DELL SE2426HG. Display diagonal: 60.5 cm (23.8\"), Display resolution: 1920 x 1080 pixels, HD type: Full HD, Display technology: LCD, Response time: 0.5 ms, Native aspect ratio: 16:9, Viewing angle, horizontal: 178°, Viewing angle, vertical: 178°. VESA mounting. Product colour: Black",
+   "strap": "60.5 cm (23.8\"), 1920 x 1080 pixels, Full HD, LCD, 0.5 ms, Black",
+   "warranty": "",
+   "highlights": [
+    [
+     "Display diagonal",
+     "60.5 cm (23.8\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1080 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "240 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "Response time",
+     "0.5 ms"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "60.5 cm (23.8\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1080 pixels"
+      ],
+      [
+       "HD type",
+       "Full HD"
+      ],
+      [
+       "Native aspect ratio",
+       "16:9"
+      ],
+      [
+       "Display technology",
+       "LCD"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "LED backlight",
+       "Yes"
+      ],
+      [
+       "Backlight type",
+       "Edge LED"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "Display brightness (typical)",
+       "300 cd/m²"
+      ],
+      [
+       "Response time",
+       "0.5 ms"
+      ],
+      [
+       "Response time measurement type",
+       "GTG (Gray to Gray)"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Screen shape",
+       "Flat"
+      ],
+      [
+       "Supported graphics resolutions",
+       "640 x 480 (VGA), 720 x 400, 800 x 600 (SVGA), 1024 x 768 (XGA), 1152 x 864 (XGA+), 1280 x 800 (WXGA), 1280 x 1024 (SXGA), 1680 x 1050 (WSXGA+), 1920 x 1080 (HD 1080)"
+      ],
+      [
+       "Supported video modes",
+       "480p, 576p, 720p, 1080i, 1080p"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "1000:1"
+      ],
+      [
+       "Maximum refresh rate",
+       "240 Hz"
+      ],
+      [
+       "Viewing angle, horizontal",
+       "178°"
+      ],
+      [
+       "Viewing angle, vertical",
+       "178°"
+      ],
+      [
+       "Display number of colours",
+       "16.7 million colours"
+      ],
+      [
+       "Response time (fast)",
+       "5 ms"
+      ],
+      [
+       "Pixel pitch",
+       "0.2745 x 0.2745 mm"
+      ],
+      [
+       "Pixel density",
+       "93 ppi"
+      ],
+      [
+       "Viewable size, horizontal",
+       "52.7 cm"
+      ],
+      [
+       "Viewable size, vertical",
+       "29.6 cm"
+      ],
+      [
+       "Digital horizontal frequency",
+       "30 - 280 kHz"
+      ],
+      [
+       "Digital vertical frequency",
+       "48 - 240 Hz"
+      ],
+      [
+       "Display diagonal (metric)",
+       "60.47 cm"
+      ],
+      [
+       "High Dynamic Range (HDR) supported",
+       "Yes"
+      ],
+      [
+       "High Dynamic Range (HDR) technology",
+       "High Dynamic Range 10 (HDR10)"
+      ],
+      [
+       "Surface hardness",
+       "3H"
+      ],
+      [
+       "sRGB coverage (typical)",
+       "99%"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "NVIDIA G-SYNC",
+       "No"
+      ],
+      [
+       "AMD FreeSync",
+       "Yes"
+      ],
+      [
+       "AMD FreeSync type",
+       "FreeSync Premium"
+      ],
+      [
+       "Game mode",
+       "Yes"
+      ],
+      [
+       "Smart modes",
+       "FPS, MOBA/RTS, Sports, RPG"
+      ]
+     ]
+    ],
+    [
+     "Multimedia",
+     [
+      [
+       "Built-in speaker(s)",
+       "No"
+      ],
+      [
+       "Built-in camera",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Market positioning",
+       "Gaming"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Front bezel colour",
+       "Black"
+      ],
+      [
+       "Detachable stand",
+       "Yes"
+      ],
+      [
+       "Feet colour",
+       "Black"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Built-in USB hub",
+       "No"
+      ],
+      [
+       "HDMI",
+       "Yes"
+      ],
+      [
+       "HDMI ports quantity",
+       "2"
+      ],
+      [
+       "DisplayPorts quantity",
+       "1"
+      ],
+      [
+       "DisplayPort out version",
+       "1.4"
+      ],
+      [
+       "Headphone out",
+       "Yes"
+      ],
+      [
+       "Headphone connectivity",
+       "3.5 mm"
+      ],
+      [
+       "HDCP",
+       "Yes"
+      ],
+      [
+       "HDCP version",
+       "2.3"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "VESA mounting",
+       "Yes"
+      ],
+      [
+       "Panel mounting interface",
+       "100 x 100 mm"
+      ],
+      [
+       "Cable management",
+       "Yes"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Kensington"
+      ],
+      [
+       "Height adjustment",
+       "No"
+      ],
+      [
+       "Tilt adjustment",
+       "Yes"
+      ],
+      [
+       "Tilt angle range",
+       "-5 - 21°"
+      ],
+      [
+       "On Screen Display (OSD)",
+       "Yes"
+      ],
+      [
+       "Plug and Play",
+       "Yes"
+      ],
+      [
+       "LED indicators",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Energy efficiency class (SDR)",
+       "D"
+      ],
+      [
+       "Energy efficiency class (HDR)",
+       "E"
+      ],
+      [
+       "Energy consumption (SDR) per 1000 hours",
+       "14 kWh"
+      ],
+      [
+       "Energy consumption (HDR) per 1000 hours",
+       "18 kWh"
+      ],
+      [
+       "Power consumption (typical)",
+       "14 W"
+      ],
+      [
+       "Power consumption (standby)",
+       "0.3 W"
+      ],
+      [
+       "Power consumption (max)",
+       "40 W"
+      ],
+      [
+       "Power consumption (off)",
+       "0.3 W"
+      ],
+      [
+       "AC input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC input frequency",
+       "50/60 Hz"
+      ],
+      [
+       "Power supply type",
+       "Internal"
+      ],
+      [
+       "Energy efficiency scale",
+       "A to G"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 80%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 90%"
+      ],
+      [
+       "Operating altitude",
+       "0 - 5000 m"
+      ],
+      [
+       "Non-operating altitude",
+       "5000 - 12192 m"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width (with stand)",
+       "538.8 mm"
+      ],
+      [
+       "Depth (with stand)",
+       "188 mm"
+      ],
+      [
+       "Height (with stand)",
+       "412.3 mm"
+      ],
+      [
+       "Weight (with stand)",
+       "3.09 kg"
+      ],
+      [
+       "Width (without stand)",
+       "538.8 mm"
+      ],
+      [
+       "Depth (without stand)",
+       "47.2 mm"
+      ],
+      [
+       "Height (without stand)",
+       "317.1 mm"
+      ],
+      [
+       "Weight (without stand)",
+       "2.72 kg"
+      ],
+      [
+       "Bezel width (side)",
+       "5.9 mm"
+      ],
+      [
+       "Bezel width (top)",
+       "5.9 mm"
+      ],
+      [
+       "Bezel width (bottom)",
+       "1.47 cm"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compliance certificates",
+       "RoHS"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "210-BVHR",
+   "name": "Dell Pro P 27 USB-C Hub Conferencing Monitor - P2726DEB",
+   "brand": "Dell",
+   "category": "Monitors & stands",
+   "price": 9740,
+   "stock": "low",
+   "available": 2,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 6.74,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991030/210-BVHR_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991032/210-BVHR_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991027/210-BVHR_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991024/210-BVHR_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991024/210-BVHR_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991025/210-BVHR_5.jpg"
+   ],
+   "description": "Experience effortless collaboration with a 27-inch QHD IPS monitor, featuring a built-in webcam, speakers, and microphone for enhanced productivity.",
+   "strap": "68.6 cm (27\"), LCD, 2560 x 1440 pixels, Quad HD, 16:9, IPS",
+   "warranty": "3 Years Base Adv Ex",
+   "highlights": [
+    [
+     "Display diagonal",
+     "68.6 cm (27\")"
+    ],
+    [
+     "Display resolution",
+     "2560 x 1440 pixels"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "Response time",
+     "8 ms"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "68.6 cm (27\")"
+      ],
+      [
+       "Display technology",
+       "LCD"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "LED backlight",
+       "Yes"
+      ],
+      [
+       "LED backlighting type",
+       "Edge-LED"
+      ],
+      [
+       "Display resolution",
+       "2560 x 1440 pixels"
+      ],
+      [
+       "Display brightness",
+       "350 cd/m²"
+      ],
+      [
+       "HD type",
+       "Quad HD"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "Native aspect ratio",
+       "16:9"
+      ],
+      [
+       "Native refresh rate",
+       "60 Hz"
+      ],
+      [
+       "Response time",
+       "8 ms"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "1500:1"
+      ],
+      [
+       "Viewing angle, horizontal",
+       "178°"
+      ],
+      [
+       "Viewing angle, vertical",
+       "178°"
+      ],
+      [
+       "Display number of colours",
+       "16.78 million colours"
+      ],
+      [
+       "sRGB coverage (typical)",
+       "99%"
+      ],
+      [
+       "Pixel pitch",
+       "0.2331 x 0.2331 mm"
+      ],
+      [
+       "Active display area (W x H)",
+       "596.74 x 335.66 mm"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Camera",
+     [
+      [
+       "Built-in camera",
+       "Yes"
+      ],
+      [
+       "Megapixel (approx.)",
+       "4 MP"
+      ]
+     ]
+    ],
+    [
+     "Audio",
+     [
+      [
+       "Built-in speaker(s)",
+       "Yes"
+      ],
+      [
+       "Number of built-in speakers",
+       "2"
+      ],
+      [
+       "RMS rated power",
+       "10 W"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Screen shape",
+       "Flat"
+      ],
+      [
+       "VESA mounting",
+       "Yes"
+      ],
+      [
+       "Panel mounting interface",
+       "100 x 100 mm"
+      ],
+      [
+       "Bezel width (bottom)",
+       "1.7 cm"
+      ],
+      [
+       "Bezel width (side)",
+       "7.8 mm"
+      ],
+      [
+       "Bezel width (top)",
+       "7.8 mm"
+      ],
+      [
+       "Mounting type",
+       "Desk"
+      ],
+      [
+       "Height adjustment",
+       "Yes"
+      ],
+      [
+       "Height adjustment",
+       "15 cm"
+      ],
+      [
+       "Pivot",
+       "Yes"
+      ],
+      [
+       "Pivot angle",
+       "-90 - 90°"
+      ],
+      [
+       "Swivelling",
+       "Yes"
+      ],
+      [
+       "Swivel angle range",
+       "-45 - 45°"
+      ],
+      [
+       "Tilt angle range",
+       "-5 - 21°"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "2.1"
+      ],
+      [
+       "DVI port",
+       "No"
+      ],
+      [
+       "DisplayPorts quantity",
+       "2"
+      ],
+      [
+       "Number of USB Type-B upstream ports quantity",
+       "1"
+      ],
+      [
+       "Number of USB Type-C upstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-A downstream ports quantity",
+       "2"
+      ],
+      [
+       "USB port",
+       "Yes"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery up to",
+       "90 W"
+      ],
+      [
+       "USB charging port",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Computer system",
+     [
+      [
+       "Computer system",
+       "No"
+      ],
+      [
+       "Windows operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mac operating systems supported",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "On Screen Display (OSD)",
+       "Yes"
+      ],
+      [
+       "HDCP",
+       "Yes"
+      ],
+      [
+       "HDCP version",
+       "1.4"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power consumption (typical)",
+       "20.9 W"
+      ],
+      [
+       "Power consumption (max)",
+       "205 W"
+      ],
+      [
+       "Power consumption (standby)",
+       "0.5 W"
+      ],
+      [
+       "AC input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC input frequency",
+       "50/60 Hz"
+      ],
+      [
+       "Energy efficiency scale",
+       "A to G"
+      ],
+      [
+       "Energy efficiency class (SDR)",
+       "E"
+      ],
+      [
+       "Energy consumption (SDR) per 1000 hours",
+       "21 kWh"
+      ],
+      [
+       "Power supply type",
+       "Internal"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 80%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 90%"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Display width",
+       "612.3 mm"
+      ],
+      [
+       "Display depth",
+       "60.1 mm"
+      ],
+      [
+       "Display height",
+       "392.6 mm"
+      ],
+      [
+       "Display weight",
+       "5.16 kg"
+      ],
+      [
+       "Width (with stand)",
+       "612.3 mm"
+      ],
+      [
+       "Depth (with stand)",
+       "192.3 mm"
+      ],
+      [
+       "Height (with stand)",
+       "567.8 mm"
+      ],
+      [
+       "Weight (with stand)",
+       "6.74 kg"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Ethernet LAN",
+       "Yes"
+      ],
+      [
+       "Ethernet LAN (RJ-45) ports",
+       "1"
+      ],
+      [
+       "Wi-Fi",
+       "No"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "210-BVHS",
    "name": "Dell Pro P 24 USB-C Hub Conferencing Monitor - P2426HEB",
    "brand": "Dell",
@@ -12949,6 +14940,1017 @@
    ]
   },
   {
+   "sku": "210-BVJT",
+   "name": "Dell Pro P 24 16:10 USB-C Hub Monitor - P2426E",
+   "brand": "Dell",
+   "category": "Monitors & stands",
+   "price": 6420,
+   "stock": "in",
+   "available": 28,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 4.95,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991036/210-BVJT_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991035/210-BVJT_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991033/210-BVJT_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991030/210-BVJT_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991030/210-BVJT_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991031/210-BVJT_5.jpg"
+   ],
+   "description": "Equipped for seamless productivity, this 24-inch 16:10 FHD hub monitor offers extensive connectivity, up to 100W of power delivery, and TÜV-certified 4-star eye comfort.",
+   "strap": "61.2 cm (24.1\"), 1920 x 1200 pixels, WUXGA, LCD, 8 ms, Black",
+   "warranty": "3 Years Advance Exchange Service",
+   "highlights": [
+    [
+     "Display diagonal",
+     "61.2 cm (24.1\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1200 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "100 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "Response time",
+     "8 ms"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "61.2 cm (24.1\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1200 pixels"
+      ],
+      [
+       "HD type",
+       "WUXGA"
+      ],
+      [
+       "Native aspect ratio",
+       "16:10"
+      ],
+      [
+       "Display technology",
+       "LCD"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "LED backlight",
+       "Yes"
+      ],
+      [
+       "Backlight type",
+       "Edge LED"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "Display brightness (peak)",
+       "300 cd/m²"
+      ],
+      [
+       "Response time",
+       "8 ms"
+      ],
+      [
+       "Response time measurement type",
+       "GTG (Gray to Gray)"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Screen shape",
+       "Flat"
+      ],
+      [
+       "Supported graphics resolutions",
+       "640 x 480 (VGA), 720 x 400, 800 x 600 (SVGA), 1024 x 768 (XGA), 1152 x 864 (XGA+), 1280 x 1024 (SXGA), 1600 x 900, 1920 x 1080 (HD 1080), 1920 x 1200 (WUXGA)"
+      ],
+      [
+       "Supported video modes",
+       "1080p, 720p, 576p, 480p"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "1500:1"
+      ],
+      [
+       "Maximum refresh rate",
+       "100 Hz"
+      ],
+      [
+       "Viewing angle, horizontal",
+       "178°"
+      ],
+      [
+       "Viewing angle, vertical",
+       "178°"
+      ],
+      [
+       "Display number of colours",
+       "16.7 million colours"
+      ],
+      [
+       "Response time (fast)",
+       "5 ms"
+      ],
+      [
+       "Pixel pitch",
+       "0.27 x 0.27 mm"
+      ],
+      [
+       "Pixel density",
+       "94 ppi"
+      ],
+      [
+       "Viewable size, horizontal",
+       "51.8 cm"
+      ],
+      [
+       "Viewable size, vertical",
+       "32.4 cm"
+      ],
+      [
+       "Viewable size diagonal",
+       "61.1 cm"
+      ],
+      [
+       "Digital horizontal frequency",
+       "30 - 127 kHz"
+      ],
+      [
+       "Digital vertical frequency",
+       "48 - 100 Hz"
+      ],
+      [
+       "Surface hardness",
+       "3H"
+      ],
+      [
+       "Colour depth",
+       "8 bit"
+      ],
+      [
+       "sRGB coverage (typical)",
+       "99%"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "NVIDIA G-SYNC",
+       "No"
+      ],
+      [
+       "AMD FreeSync",
+       "No"
+      ],
+      [
+       "Flicker-free technology",
+       "Yes"
+      ],
+      [
+       "Low Blue Light technology",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Multimedia",
+     [
+      [
+       "Built-in speaker(s)",
+       "No"
+      ],
+      [
+       "Built-in camera",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Market positioning",
+       "Consumer"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Built-in USB hub",
+       "Yes"
+      ],
+      [
+       "USB upstream port type",
+       "USB Type-C"
+      ],
+      [
+       "Number of USB Type-C upstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-A downstream ports quantity",
+       "3"
+      ],
+      [
+       "USB Type-C downstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery up to",
+       "96 W"
+      ],
+      [
+       "HDMI",
+       "Yes"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "1.4"
+      ],
+      [
+       "DisplayPorts quantity",
+       "1"
+      ],
+      [
+       "DisplayPort out quantity",
+       "1"
+      ],
+      [
+       "DisplayPort out version",
+       "1.4"
+      ],
+      [
+       "Headphone out",
+       "No"
+      ],
+      [
+       "HDCP",
+       "Yes"
+      ],
+      [
+       "HDCP version",
+       "1.4"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Ethernet LAN",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "VESA mounting",
+       "Yes"
+      ],
+      [
+       "Panel mounting interface",
+       "100 x 100 mm"
+      ],
+      [
+       "Cable management",
+       "Yes"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Kensington"
+      ],
+      [
+       "Height adjustment",
+       "Yes"
+      ],
+      [
+       "Adjustable height (max)",
+       "15 cm"
+      ],
+      [
+       "Pivot",
+       "Yes"
+      ],
+      [
+       "Pivot angle",
+       "-90 - 90°"
+      ],
+      [
+       "Swivelling",
+       "Yes"
+      ],
+      [
+       "Swivel angle range",
+       "-45 - 45°"
+      ],
+      [
+       "Tilt adjustment",
+       "Yes"
+      ],
+      [
+       "Tilt angle range",
+       "-5 - 21°"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Energy efficiency class (SDR)",
+       "D"
+      ],
+      [
+       "Energy efficiency class (HDR)",
+       "Not available"
+      ],
+      [
+       "Energy consumption (SDR) per 1000 hours",
+       "15 kWh"
+      ],
+      [
+       "Power consumption (typical)",
+       "15 W"
+      ],
+      [
+       "Power consumption (standby)",
+       "0.3 W"
+      ],
+      [
+       "Power consumption (max)",
+       "205 W"
+      ],
+      [
+       "Power consumption (off)",
+       "0.3 W"
+      ],
+      [
+       "AC input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC input frequency",
+       "50/60 Hz"
+      ],
+      [
+       "Input current",
+       "2.5 A"
+      ],
+      [
+       "Power supply type",
+       "Internal"
+      ],
+      [
+       "Energy efficiency scale",
+       "A to G"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 80%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 90%"
+      ],
+      [
+       "Operating altitude",
+       "0 - 5000 m"
+      ],
+      [
+       "Non-operating altitude",
+       "5000 - 12192 m"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width (with stand)",
+       "531.8 mm"
+      ],
+      [
+       "Depth (with stand)",
+       "181.8 mm"
+      ],
+      [
+       "Height (with stand)",
+       "511.2 mm"
+      ],
+      [
+       "Weight (with stand)",
+       "4.95 kg"
+      ],
+      [
+       "Width (without stand)",
+       "531.8 mm"
+      ],
+      [
+       "Depth (without stand)",
+       "50 mm"
+      ],
+      [
+       "Height (without stand)",
+       "343.7 mm"
+      ],
+      [
+       "Weight (without stand)",
+       "3.45 kg"
+      ],
+      [
+       "Bezel width (side)",
+       "6.7 mm"
+      ],
+      [
+       "Bezel width (top)",
+       "6.7 mm"
+      ],
+      [
+       "Bezel width (bottom)",
+       "1.3 cm"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compliance certificates",
+       "RoHS"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "210-BVKM",
+   "name": "Dell Pro P 24 Monitor - P2426H",
+   "brand": "Dell",
+   "category": "Monitors & stands",
+   "price": 3940,
+   "stock": "in",
+   "available": 90,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 4.84,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566245/210-BVKM_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566248/210-BVKM_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566241/210-BVKM_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566239/210-BVKM_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566239/210-BVKM_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566239/210-BVKM_5.jpg"
+   ],
+   "description": "Equipped for seamless productivity, this 23.8-inch FHD monitor offers extensive connectivity, high refresh rate and TÜV-certified 4-star eye comfort.",
+   "strap": "61 cm (24\"), 1920 x 1080 pixels, Full HD, LCD, 8 ms, Black",
+   "warranty": "3 Years Advance Exchange Service",
+   "highlights": [
+    [
+     "Display diagonal",
+     "61 cm (24\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1080 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "Response time",
+     "8 ms"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "61 cm (24\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1080 pixels"
+      ],
+      [
+       "HD type",
+       "Full HD"
+      ],
+      [
+       "Native aspect ratio",
+       "16:9"
+      ],
+      [
+       "Display technology",
+       "LCD"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "LED backlight",
+       "Yes"
+      ],
+      [
+       "Backlight type",
+       "Edge LED"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "Display brightness (typical)",
+       "300 cd/m²"
+      ],
+      [
+       "Response time",
+       "8 ms"
+      ],
+      [
+       "Response time measurement type",
+       "GTG (Gray to Gray)"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Screen shape",
+       "Flat"
+      ],
+      [
+       "Supported graphics resolutions",
+       "640 x 480 (VGA), 720 x 400, 800 x 600 (SVGA), 1024 x 768 (XGA), 1152 x 864 (XGA+), 1280 x 720 (HD 720), 1280 x 1024 (SXGA), 1600 x 900, 1920 x 1080 (HD 1080)"
+      ],
+      [
+       "Supported video modes",
+       "1080p, 720p, 576p, 480p"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "1500:1"
+      ],
+      [
+       "Maximum refresh rate",
+       "120 Hz"
+      ],
+      [
+       "Viewing angle, horizontal",
+       "178°"
+      ],
+      [
+       "Viewing angle, vertical",
+       "178°"
+      ],
+      [
+       "Display number of colours",
+       "16.7 million colours"
+      ],
+      [
+       "Response time (fast)",
+       "5 ms"
+      ],
+      [
+       "Pixel pitch",
+       "0.2745 x 0.2745 mm"
+      ],
+      [
+       "Pixel density",
+       "93 ppi"
+      ],
+      [
+       "Horizontal scan range",
+       "30 - 135 kHz"
+      ],
+      [
+       "Vertical scan range",
+       "48 - 120 Hz"
+      ],
+      [
+       "Viewable size, horizontal",
+       "52.7 cm"
+      ],
+      [
+       "Viewable size, vertical",
+       "29.6 cm"
+      ],
+      [
+       "Viewable size diagonal",
+       "60.5 cm"
+      ],
+      [
+       "Surface hardness",
+       "3H"
+      ],
+      [
+       "sRGB coverage (typical)",
+       "99%"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "NVIDIA G-SYNC",
+       "No"
+      ],
+      [
+       "AMD FreeSync",
+       "No"
+      ],
+      [
+       "Flicker-free technology",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Multimedia",
+     [
+      [
+       "Built-in speaker(s)",
+       "No"
+      ],
+      [
+       "Built-in camera",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Product colour",
+       "Black"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Built-in USB hub",
+       "Yes"
+      ],
+      [
+       "USB hub version",
+       "2.0 / 3.2 Gen 1 (3.1 Gen 1)"
+      ],
+      [
+       "USB upstream port type",
+       "USB Type-B"
+      ],
+      [
+       "Number of downstream ports",
+       "4"
+      ],
+      [
+       "Number of USB Type-B upstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-A downstream ports quantity",
+       "2"
+      ],
+      [
+       "USB Type-C downstream ports quantity",
+       "2"
+      ],
+      [
+       "HDMI",
+       "Yes"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "1.4"
+      ],
+      [
+       "DisplayPorts quantity",
+       "1"
+      ],
+      [
+       "DisplayPort version",
+       "1.4"
+      ],
+      [
+       "Headphone out",
+       "No"
+      ],
+      [
+       "HDCP",
+       "Yes"
+      ],
+      [
+       "HDCP version",
+       "1.4"
+      ],
+      [
+       "Charging port type",
+       "USB Type-C"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "VESA mounting",
+       "Yes"
+      ],
+      [
+       "Panel mounting interface",
+       "100 x 100 mm"
+      ],
+      [
+       "Cable management",
+       "Yes"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Kensington"
+      ],
+      [
+       "Height adjustment",
+       "Yes"
+      ],
+      [
+       "Adjustable height (max)",
+       "15 cm"
+      ],
+      [
+       "Pivot",
+       "Yes"
+      ],
+      [
+       "Pivot angle",
+       "-90 - 90°"
+      ],
+      [
+       "Swivelling",
+       "Yes"
+      ],
+      [
+       "Swivel angle range",
+       "-45 - 45°"
+      ],
+      [
+       "Tilt adjustment",
+       "Yes"
+      ],
+      [
+       "Tilt angle range",
+       "-5 - 21°"
+      ],
+      [
+       "On Screen Display (OSD)",
+       "Yes"
+      ],
+      [
+       "Plug and Play",
+       "Yes"
+      ],
+      [
+       "LED indicators",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Energy efficiency class (SDR)",
+       "C"
+      ],
+      [
+       "Energy efficiency class (HDR)",
+       "Not available"
+      ],
+      [
+       "Energy consumption (SDR) per 1000 hours",
+       "12 kWh"
+      ],
+      [
+       "Power consumption (typical)",
+       "11.7 W"
+      ],
+      [
+       "Power consumption (standby)",
+       "0.3 W"
+      ],
+      [
+       "Power consumption (max)",
+       "74 W"
+      ],
+      [
+       "Power consumption (off)",
+       "0.3 W"
+      ],
+      [
+       "AC input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC input frequency",
+       "50/60 Hz"
+      ],
+      [
+       "Power supply type",
+       "Internal"
+      ],
+      [
+       "Energy efficiency scale",
+       "A to G"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 80%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 90%"
+      ],
+      [
+       "Operating altitude",
+       "0 - 5000 m"
+      ],
+      [
+       "Non-operating altitude",
+       "0 - 12192 m"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width (with stand)",
+       "538.6 mm"
+      ],
+      [
+       "Depth (with stand)",
+       "181.8 mm"
+      ],
+      [
+       "Height (with stand)",
+       "410.8 mm"
+      ],
+      [
+       "Weight (with stand)",
+       "4.84 kg"
+      ],
+      [
+       "Width (without stand)",
+       "538.6 mm"
+      ],
+      [
+       "Depth (without stand)",
+       "50 mm"
+      ],
+      [
+       "Height (without stand)",
+       "314.2 mm"
+      ],
+      [
+       "Weight (without stand)",
+       "3.34 kg"
+      ],
+      [
+       "Bezel width (side)",
+       "5.8 mm"
+      ],
+      [
+       "Bezel width (top)",
+       "5.8 mm"
+      ],
+      [
+       "Bezel width (bottom)",
+       "1.2 cm"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Compliance certificates",
+       "RoHS"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "210-BVKP",
    "name": "Dell Pro P 27 Monitor - P2726H",
    "brand": "Dell",
@@ -13437,6 +16439,524 @@
     [
      "Other features",
      [
+      [
+       "Compliance certificates",
+       "RoHS"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "210-BVKQ",
+   "name": "Dell Pro P 27 USB-C Hub Monitor - P2726HE",
+   "brand": "Dell",
+   "category": "Monitors & stands",
+   "price": 6090,
+   "stock": "low",
+   "available": 1,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 6.14,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338045/210-BVKQ_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338047/210-BVKQ_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338044/210-BVKQ_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338044/210-BVKQ_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338045/210-BVKQ_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338045/210-BVKQ_5.jpg"
+   ],
+   "description": "Equipped for seamless productivity, this 27-inch FHD hub monitor offers extensive connectivity, up to 100W of power delivery, and TÜV-certified 4-star eye comfort.",
+   "strap": "68.6 cm (27\"), 1920 x 1080 pixels, Full HD, LCD, 8 ms, Grey",
+   "warranty": "3 Years Advance Exchange Service",
+   "highlights": [
+    [
+     "Display diagonal",
+     "68.6 cm (27\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1080 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "Response time",
+     "8 ms"
+    ],
+    [
+     "Product colour",
+     "Grey"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "68.6 cm (27\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1080 pixels"
+      ],
+      [
+       "HD type",
+       "Full HD"
+      ],
+      [
+       "Native aspect ratio",
+       "16:9"
+      ],
+      [
+       "Display technology",
+       "LCD"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "LED backlight",
+       "Yes"
+      ],
+      [
+       "Backlight type",
+       "Edge LED"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "Display brightness (peak)",
+       "300 cd/m²"
+      ],
+      [
+       "Response time",
+       "8 ms"
+      ],
+      [
+       "Response time measurement type",
+       "GTG (Gray to Gray)"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Screen shape",
+       "Flat"
+      ],
+      [
+       "Supported graphics resolutions",
+       "640 x 480 (VGA), 720 x 400, 800 x 600 (SVGA), 1024 x 768 (XGA), 1152 x 864 (XGA+), 1280 x 1024 (SXGA), 1600 x 900, 1920 x 1080 (HD 1080)"
+      ],
+      [
+       "Supported video modes",
+       "1080p, 720p, 576p, 480p"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "1500:1"
+      ],
+      [
+       "Maximum refresh rate",
+       "120 Hz"
+      ],
+      [
+       "Viewing angle, horizontal",
+       "178°"
+      ],
+      [
+       "Viewing angle, vertical",
+       "178°"
+      ],
+      [
+       "Display number of colours",
+       "16.7 million colours"
+      ],
+      [
+       "Response time (fast)",
+       "5 ms"
+      ],
+      [
+       "Pixel pitch",
+       "0.3114 x 0.3114 mm"
+      ],
+      [
+       "Pixel density",
+       "82 ppi"
+      ],
+      [
+       "Viewable size, horizontal",
+       "59.8 cm"
+      ],
+      [
+       "Viewable size, vertical",
+       "33.6 cm"
+      ],
+      [
+       "Viewable size diagonal",
+       "68.6 cm"
+      ],
+      [
+       "Digital horizontal frequency",
+       "30 - 135 kHz"
+      ],
+      [
+       "Digital vertical frequency",
+       "48 - 120 Hz"
+      ],
+      [
+       "Surface hardness",
+       "3H"
+      ],
+      [
+       "sRGB coverage (typical)",
+       "99%"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "NVIDIA G-SYNC",
+       "No"
+      ],
+      [
+       "AMD FreeSync",
+       "No"
+      ],
+      [
+       "Flicker-free technology",
+       "Yes"
+      ],
+      [
+       "Low Blue Light technology",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Multimedia",
+     [
+      [
+       "Built-in speaker(s)",
+       "No"
+      ],
+      [
+       "Built-in camera",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Market positioning",
+       "Consumer"
+      ],
+      [
+       "Product colour",
+       "Grey"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Built-in USB hub",
+       "Yes"
+      ],
+      [
+       "USB upstream port type",
+       "USB Type-C"
+      ],
+      [
+       "Number of USB Type-C upstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-A downstream ports quantity",
+       "2"
+      ],
+      [
+       "USB Type-C downstream ports quantity",
+       "1"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery up to",
+       "96 W"
+      ],
+      [
+       "HDMI",
+       "Yes"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "1.4"
+      ],
+      [
+       "DisplayPorts quantity",
+       "1"
+      ],
+      [
+       "DisplayPort out quantity",
+       "1"
+      ],
+      [
+       "DisplayPort out version",
+       "1.4"
+      ],
+      [
+       "Headphone out",
+       "No"
+      ],
+      [
+       "HDCP",
+       "Yes"
+      ],
+      [
+       "HDCP version",
+       "1.4"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Ethernet LAN",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "VESA mounting",
+       "Yes"
+      ],
+      [
+       "Panel mounting interface",
+       "100 x 100 mm"
+      ],
+      [
+       "Cable management",
+       "Yes"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Kensington"
+      ],
+      [
+       "Height adjustment",
+       "Yes"
+      ],
+      [
+       "Adjustable height (max)",
+       "15 cm"
+      ],
+      [
+       "Pivot",
+       "Yes"
+      ],
+      [
+       "Pivot angle",
+       "-90 - 90°"
+      ],
+      [
+       "Swivelling",
+       "Yes"
+      ],
+      [
+       "Swivel angle range",
+       "-45 - 45°"
+      ],
+      [
+       "Tilt adjustment",
+       "Yes"
+      ],
+      [
+       "Tilt angle range",
+       "-5 - 21°"
+      ],
+      [
+       "On Screen Display (OSD)",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Energy efficiency class (SDR)",
+       "D"
+      ],
+      [
+       "Energy efficiency class (HDR)",
+       "Not available"
+      ],
+      [
+       "Energy consumption (SDR) per 1000 hours",
+       "15 kWh"
+      ],
+      [
+       "Power consumption (typical)",
+       "14.9 W"
+      ],
+      [
+       "Power consumption (standby)",
+       "0.5 W"
+      ],
+      [
+       "Power consumption (max)",
+       "205 W"
+      ],
+      [
+       "Power consumption (off)",
+       "0.3 W"
+      ],
+      [
+       "AC input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC input frequency",
+       "50/60 Hz"
+      ],
+      [
+       "Input current",
+       "2.5 A"
+      ],
+      [
+       "Power supply type",
+       "Internal"
+      ],
+      [
+       "Energy efficiency scale",
+       "A to G"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-20 - 60 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 80%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "5 - 90%"
+      ],
+      [
+       "Operating altitude",
+       "0 - 5000 m"
+      ],
+      [
+       "Non-operating altitude",
+       "5000 - 12192 m"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width (with stand)",
+       "610.7 mm"
+      ],
+      [
+       "Depth (with stand)",
+       "192.3 mm"
+      ],
+      [
+       "Height (with stand)",
+       "534.6 mm"
+      ],
+      [
+       "Weight (with stand)",
+       "6.14 kg"
+      ],
+      [
+       "Width (without stand)",
+       "610.7 mm"
+      ],
+      [
+       "Depth (without stand)",
+       "50 mm"
+      ],
+      [
+       "Height (without stand)",
+       "354.7 mm"
+      ],
+      [
+       "Weight (without stand)",
+       "4.5 kg"
+      ],
+      [
+       "Bezel width (side)",
+       "6.4 mm"
+      ],
+      [
+       "Bezel width (top)",
+       "6.4 mm"
+      ],
+      [
+       "Bezel width (bottom)",
+       "1.2 cm"
+      ]
+     ]
+    ],
+    [
+     "Other features",
+     [
+      [
+       "Packaging content",
+       "C13 Power Cord T10 (Euro)"
+      ],
       [
        "Compliance certificates",
        "RoHS"
@@ -15588,6 +19108,139 @@
    ]
   },
   {
+   "sku": "460-BDXW",
+   "name": "Dell Pro 14-16 Premium EcoLoop Briefcase (CC7625)",
+   "brand": "Dell",
+   "category": "Bags & cases",
+   "price": 2030,
+   "stock": "in",
+   "available": 6,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.92,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338086/460-BDXW_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338087/460-BDXW_1.jpg"
+   ],
+   "description": "A premium quality briefcase ideal for business travel, offering ultimate laptop protection and smart organisation in a design made for sustainability.",
+   "strap": "Briefcase, 40.6 cm (16\"), Shoulder strap, 920 g",
+   "warranty": "3 Years",
+   "highlights": [
+    [
+     "Case type",
+     "Briefcase"
+    ],
+    [
+     "Material",
+     "Fabric, Foam, Polyester, Polyethylene"
+    ],
+    [
+     "Weight",
+     "920 g"
+    ],
+    [
+     "Surface coloration",
+     "Monochromatic"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Features",
+     [
+      [
+       "Surface coloration",
+       "Monochromatic"
+      ],
+      [
+       "Maximum screen size",
+       "40.6 cm (16\")"
+      ],
+      [
+       "Case type",
+       "Briefcase"
+      ],
+      [
+       "Material",
+       "Fabric, Foam, Polyester, Polyethylene"
+      ],
+      [
+       "Product main colour",
+       "Black"
+      ],
+      [
+       "Brand compatibility",
+       "Dell"
+      ],
+      [
+       "Front pocket",
+       "Yes"
+      ],
+      [
+       "Exterior pockets",
+       "Back pocket, Front pocket"
+      ],
+      [
+       "Number of front pockets",
+       "3"
+      ],
+      [
+       "Back pocket(s)",
+       "Yes"
+      ],
+      [
+       "Carrying handle(s)",
+       "Yes"
+      ],
+      [
+       "Shoulder strap",
+       "Yes"
+      ],
+      [
+       "Product made with recycled materials",
+       "Yes"
+      ],
+      [
+       "Product recycled materials",
+       "Recycled plastic"
+      ],
+      [
+       "Overall recycled content",
+       "10%"
+      ],
+      [
+       "Quantity",
+       "1"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "400 mm"
+      ],
+      [
+       "Depth",
+       "130 mm"
+      ],
+      [
+       "Height",
+       "310 mm"
+      ],
+      [
+       "Weight",
+       "920 g"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "460-BFCJ",
    "name": "Dell Pro 13-14 Plus EcoLoop Backpack CP5426G",
    "brand": "Dell",
@@ -16024,6 +19677,123 @@
    ]
   },
   {
+   "sku": "460-BFGD",
+   "name": "Dell Pro 15-16 Plus EcoLoop Sleeve CV5626",
+   "brand": "Dell",
+   "category": "Bags & cases",
+   "price": 740,
+   "stock": "in",
+   "available": 28,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.399,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338094/460-BFGD_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338095/460-BFGD_3.jpg"
+   ],
+   "description": "The Dell Pro 15-16 Plus EcoLoop Sleeve delivers slim, eco-conscious protection with 360° cushioning and water-resistant materials.",
+   "strap": "Sleeve case, 40.6 cm (16\"), Shoulder strap, 399.2 g",
+   "warranty": "3 Years",
+   "highlights": [
+    [
+     "Case type",
+     "Sleeve case"
+    ],
+    [
+     "Material",
+     "Fabric, Foam, Plastic"
+    ],
+    [
+     "Weight",
+     "399.2 g"
+    ],
+    [
+     "Surface coloration",
+     "Monochromatic"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Features",
+     [
+      [
+       "Surface coloration",
+       "Monochromatic"
+      ],
+      [
+       "Maximum screen size",
+       "40.6 cm (16\")"
+      ],
+      [
+       "Case type",
+       "Sleeve case"
+      ],
+      [
+       "Material",
+       "Fabric, Foam, Plastic"
+      ],
+      [
+       "Product main colour",
+       "Black"
+      ],
+      [
+       "Brand compatibility",
+       "Dell"
+      ],
+      [
+       "Front pocket",
+       "Yes"
+      ],
+      [
+       "Carrying handle(s)",
+       "Yes"
+      ],
+      [
+       "Shoulder strap",
+       "Yes"
+      ],
+      [
+       "Protection features",
+       "Scratch resistant, Fireproof, Water resistant"
+      ],
+      [
+       "Closure type",
+       "Zipper"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "395 mm"
+      ],
+      [
+       "Depth",
+       "35 mm"
+      ],
+      [
+       "Height",
+       "295 mm"
+      ],
+      [
+       "Weight",
+       "399.2 g"
+      ],
+      [
+       "Volume",
+       "2 L"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "470-ACFH",
    "name": "Kit - Type C dongle (7.4mm)",
    "brand": "Dell",
@@ -16234,6 +20004,121 @@
       [
        "Windows operating systems supported",
        "Windows 10, Windows 11 x64"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "470-BDNL",
+   "name": "Dell DisplayPort 1.4 Cable - CB325D",
+   "brand": "Dell",
+   "category": "Cables, power & docks",
+   "price": 350,
+   "stock": "in",
+   "available": 64,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.091,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566265/470-BDNL_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566265/470-BDNL_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566265/470-BDNL_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566266/470-BDNL_3.jpg"
+   ],
+   "description": "DELL CB325D. Cable length: 1.8 m, Connector 1: DisplayPort, Connector 2: DisplayPort. Weight: 91 g",
+   "strap": "1.8 m, DisplayPort, DisplayPort, Male, Male, 7680 x 4320 pixels",
+   "warranty": "1 Year",
+   "highlights": [
+    [
+     "Maximum refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Cable length",
+     "1.8 m"
+    ],
+    [
+     "Connector 1",
+     "DisplayPort"
+    ],
+    [
+     "Connector 2",
+     "DisplayPort"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ],
+    [
+     "Weight",
+     "91 g"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Features",
+     [
+      [
+       "Connector 1 form factor",
+       "Straight"
+      ],
+      [
+       "Connector 2 form factor",
+       "Straight"
+      ],
+      [
+       "DisplayPort version",
+       "1.4"
+      ],
+      [
+       "Maximum resolution",
+       "7680 x 4320 pixels"
+      ],
+      [
+       "Maximum refresh rate",
+       "120 Hz"
+      ],
+      [
+       "Cable length",
+       "1.8 m"
+      ],
+      [
+       "Connector 1",
+       "DisplayPort"
+      ],
+      [
+       "Connector 2",
+       "DisplayPort"
+      ],
+      [
+       "Connector 1 gender",
+       "Male"
+      ],
+      [
+       "Connector 2 gender",
+       "Male"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Plug and Play",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Weight",
+       "91 g"
       ]
      ]
     ]
@@ -16808,6 +20693,30 @@
      ]
     ]
    ]
+  },
+  {
+   "sku": "492-BDSB",
+   "name": "Dell 100W USB-C GaN Ultra Slim AC Adapter with Power Cord - South Africa",
+   "brand": "Dell",
+   "category": "Cables, power & docks",
+   "price": 2020,
+   "stock": "in",
+   "available": 10,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 1,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791990703/492-BDSB_0.jpg"
+   ],
+   "description": "Dell 100W USB-C GaN Ultra Slim AC Adapter with Power Cord - South Africa",
+   "strap": "",
+   "warranty": "",
+   "highlights": [],
+   "specs": [],
+   "specGroups": []
   },
   {
    "sku": "520-BBDH",
@@ -17746,6 +21655,285 @@
       [
        "USB Type-C required charging power (max)",
        "2.5 W"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "520-BBNM",
+   "name": "Dell Pro Plus Earbuds - EB525",
+   "brand": "Dell",
+   "category": "Headsets, audio & webcams",
+   "price": 4490,
+   "stock": "in",
+   "available": 133,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.062,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566263/520-BBNM_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566259/520-BBNM_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566259/520-BBNM_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566260/520-BBNM_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566260/520-BBNM_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566267/520-BBNM_5.jpg"
+   ],
+   "description": "Redefine audio clarity with an AI-based noise-cancelling mic and Adaptive ANC, designed for modern professionals.",
+   "strap": "True Wireless Stereo (TWS), Calls/Music, Headset, Black",
+   "warranty": "3 Years",
+   "highlights": [
+    [
+     "Connectivity technology",
+     "True Wireless Stereo (TWS)"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ],
+    [
+     "Product type",
+     "Headset"
+    ],
+    [
+     "Wearing style",
+     "In-ear"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Performance",
+     [
+      [
+       "Product type",
+       "Headset"
+      ],
+      [
+       "Wearing style",
+       "In-ear"
+      ],
+      [
+       "Recommended usage",
+       "Calls/Music"
+      ],
+      [
+       "Headset type",
+       "Binaural"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Operating keys",
+       "Bluetooth pairing"
+      ],
+      [
+       "Protection features",
+       "Dustproof, Waterproof"
+      ],
+      [
+       "International Protection (IP) code",
+       "IP54"
+      ],
+      [
+       "Signal-to-Noise Ratio (SNR)",
+       "66 dB"
+      ],
+      [
+       "Number of paired devices remembered",
+       "8"
+      ],
+      [
+       "Number of simultaneously connected devices (max)",
+       "2"
+      ],
+      [
+       "Hearing protection",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "Connectivity technology",
+       "True Wireless Stereo (TWS)"
+      ],
+      [
+       "Bluetooth",
+       "Yes"
+      ],
+      [
+       "Bluetooth version",
+       "5.3"
+      ],
+      [
+       "Frequency response (music mode)",
+       "20 - 20000 Hz"
+      ],
+      [
+       "Wireless range",
+       "30 m"
+      ]
+     ]
+    ],
+    [
+     "Headphones",
+     [
+      [
+       "Ear coupling",
+       "Intraaural"
+      ],
+      [
+       "Headphone sensitivity",
+       "106 dB"
+      ],
+      [
+       "Noise canceling",
+       "Yes"
+      ],
+      [
+       "Noise canceling type",
+       "Active"
+      ]
+     ]
+    ],
+    [
+     "Microphone",
+     [
+      [
+       "Microphone type",
+       "Built-in"
+      ],
+      [
+       "Microphone frequency",
+       "100 - 8000 Hz"
+      ],
+      [
+       "Microphone sensitivity",
+       "-35 dB"
+      ],
+      [
+       "MEMS (Micro-Electro-Mechanical System) microphone",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Battery",
+     [
+      [
+       "Battery operated",
+       "Yes"
+      ],
+      [
+       "Battery type",
+       "Built-in battery"
+      ],
+      [
+       "Battery capacity",
+       "66 mAh"
+      ],
+      [
+       "Talk time (with charging case)",
+       "16.5 h"
+      ],
+      [
+       "Battery capacity (charging case)",
+       "500 mAh"
+      ],
+      [
+       "Continuous audio playback time (charging case/ANC on)",
+       "33 h"
+      ],
+      [
+       "Continuous audio playback time (ANC on)",
+       "8 h"
+      ],
+      [
+       "Battery recharge time",
+       "2 h"
+      ],
+      [
+       "Fast charging",
+       "Yes"
+      ],
+      [
+       "Fast charging time",
+       "5 min"
+      ],
+      [
+       "Talk time (ANC on)",
+       "5 h"
+      ],
+      [
+       "Wireless charging",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "System requirements",
+     [
+      [
+       "Windows operating systems supported",
+       "Windows 10, Windows 11"
+      ],
+      [
+       "Mac operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mobile operating systems supported",
+       "Android, iOS"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "24.6 mm"
+      ],
+      [
+       "Depth",
+       "23.5 mm"
+      ],
+      [
+       "Height",
+       "32.2 mm"
+      ],
+      [
+       "Left earpiece weight",
+       "6 g"
+      ],
+      [
+       "Right earpiece weight",
+       "6 g"
+      ],
+      [
+       "Charging case dimensions (W x D x H)",
+       "30.86 x 58 x 63.87 mm"
+      ],
+      [
+       "Charging case weight",
+       "50.4 g"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "USB Type-C charging port",
+       "Yes"
       ]
      ]
     ]
@@ -20208,6 +24396,236 @@
    ]
   },
   {
+   "sku": "570-BBLF",
+   "name": "Dell Pro 5 Mouse - MS526",
+   "brand": "Dell",
+   "category": "Keyboards & mice",
+   "price": 460,
+   "stock": "in",
+   "available": 27,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.081,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338141/570-BBLF_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338141/570-BBLF_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338141/570-BBLF_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338141/570-BBLF_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338141/570-BBLF_4.jpg"
+   ],
+   "description": "Symmetrical mouse that is designed for comfort with up to 6K DPI, smoother glide, and industry-leading battery life.",
+   "strap": "Ambidextrous, Optical, RF Wireless, 6000 DPI, Black",
+   "warranty": "3 Years NBD Advance Exchange",
+   "highlights": [
+    [
+     "Form factor",
+     "Ambidextrous"
+    ],
+    [
+     "Connectivity technology",
+     "Wireless"
+    ],
+    [
+     "Movement resolution",
+     "6000 DPI"
+    ],
+    [
+     "Buttons quantity",
+     "3"
+    ],
+    [
+     "Material",
+     "Plastic"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Mouse",
+     [
+      [
+       "Number of scroll wheels",
+       "1"
+      ],
+      [
+       "Scrolling directions",
+       "Vertical"
+      ],
+      [
+       "Purpose",
+       "Office"
+      ],
+      [
+       "Connectivity technology",
+       "Wireless"
+      ],
+      [
+       "Device interface",
+       "RF Wireless"
+      ],
+      [
+       "Movement detection technology",
+       "Optical"
+      ],
+      [
+       "Movement resolution",
+       "6000 DPI"
+      ],
+      [
+       "Scroll type",
+       "Wheel"
+      ],
+      [
+       "Programmable mouse buttons",
+       "Yes"
+      ],
+      [
+       "Buttons quantity",
+       "3"
+      ],
+      [
+       "Number of programmable buttons",
+       "3"
+      ],
+      [
+       "Customizable movement resolution",
+       "Yes"
+      ],
+      [
+       "Frequency band",
+       "2.4 GHz"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Form factor",
+       "Ambidextrous"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Material",
+       "Plastic"
+      ]
+     ]
+    ],
+    [
+     "Ergonomics",
+     [
+      [
+       "Wireless range",
+       "10 m"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power source",
+       "Batteries"
+      ],
+      [
+       "Number of batteries supported",
+       "1"
+      ],
+      [
+       "Battery type",
+       "AA"
+      ],
+      [
+       "USB Type-C charging port",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "System requirements",
+     [
+      [
+       "Windows operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mac operating systems supported",
+       "Yes"
+      ],
+      [
+       "Linux operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mobile operating systems supported",
+       "Android, iOS"
+      ],
+      [
+       "Other operating systems supported",
+       "ChromeOS"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-40 - 65 °C"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "0 - 95%"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "61.7 mm"
+      ],
+      [
+       "Depth",
+       "115 mm"
+      ],
+      [
+       "Height",
+       "39.4 mm"
+      ],
+      [
+       "Weight",
+       "81.15 g"
+      ]
+     ]
+    ],
+    [
+     "Battery",
+     [
+      [
+       "Battery technology",
+       "Alkaline"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "570-BBLH",
    "name": "Dell Pro 7 Silent Mouse - MS726",
    "brand": "Dell",
@@ -20403,6 +24821,178 @@
       [
        "Weight",
        "73 g"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "570-BBMJ",
+   "name": "Dell Mouse - WM118",
+   "brand": "Dell",
+   "category": "Keyboards & mice",
+   "price": 290,
+   "stock": "in",
+   "available": 21,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.082,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566254/570-BBMJ_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1789566254/570-BBMJ_1.jpg"
+   ],
+   "description": "The WM118 Wireless Optical Mouse from Dell offers you everyday wireless performance with excellent battery life. It is designed to create a clutter-free workspace with a reliable, plug-and-play RF wireless connection. This wireless mouse provides reliable performance and a stable wireless connection through the USB anchored RF wireless dongle. Its Plug and play feature allows for easy installation so users can get started using their mouse within minutes, with no confusing software or setup requirements. The small size and wireless performance help to make WM118 wireless optical mouse a great option for on-the-go users.",
+   "strap": "Ambidextrous, Optical, RF Wireless, 1000 DPI, Black",
+   "warranty": "3 Years NBD Advance Exchange",
+   "highlights": [
+    [
+     "Form factor",
+     "Ambidextrous"
+    ],
+    [
+     "Connectivity technology",
+     "Wireless"
+    ],
+    [
+     "Movement resolution",
+     "1000 DPI"
+    ],
+    [
+     "Buttons quantity",
+     "3"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ],
+    [
+     "Weight",
+     "82 g"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Mouse",
+     [
+      [
+       "Number of scroll wheels",
+       "1"
+      ],
+      [
+       "Scrolling directions",
+       "Vertical"
+      ],
+      [
+       "Purpose",
+       "Universal"
+      ],
+      [
+       "Connectivity technology",
+       "Wireless"
+      ],
+      [
+       "Device interface",
+       "RF Wireless"
+      ],
+      [
+       "Movement detection technology",
+       "Optical"
+      ],
+      [
+       "Movement resolution",
+       "1000 DPI"
+      ],
+      [
+       "Scroll type",
+       "Wheel"
+      ],
+      [
+       "Buttons quantity",
+       "3"
+      ],
+      [
+       "Frequency band",
+       "2.4 GHz"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Form factor",
+       "Ambidextrous"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power source",
+       "Batteries"
+      ],
+      [
+       "Number of batteries supported",
+       "1"
+      ],
+      [
+       "Battery type",
+       "AA"
+      ],
+      [
+       "Service life of battery",
+       "18 month(s)"
+      ]
+     ]
+    ],
+    [
+     "System requirements",
+     [
+      [
+       "Windows operating systems supported",
+       "Yes"
+      ],
+      [
+       "Linux operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mobile operating systems supported",
+       "Android"
+      ],
+      [
+       "Other operating systems supported",
+       "ChromeOS, DOS"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "63 mm"
+      ],
+      [
+       "Depth",
+       "101.5 mm"
+      ],
+      [
+       "Height",
+       "34.4 mm"
+      ],
+      [
+       "Weight",
+       "82 g"
       ]
      ]
     ]
@@ -21927,6 +26517,531 @@
    ]
   },
   {
+   "sku": "580-BDKV",
+   "name": "Dell Pro 5 Keyboard and Mouse - KM526 - US International (QWERTY) - Black",
+   "brand": "Dell",
+   "category": "Keyboards & mice",
+   "price": 890,
+   "stock": "in",
+   "available": 145,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.406,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991086/580-BDKV_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991087/580-BDKV_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991086/580-BDKV_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991085/580-BDKV_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991086/580-BDKV_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1791991086/580-BDKV_5.jpg"
+   ],
+   "description": "A keyboard and mouse combo that is designed for comfort with smooth typing keys, easier glide and industry-leading battery life.",
+   "strap": "Wireless, RF Wireless, Plunger key switch, QWERTY, Black, Mouse included",
+   "warranty": "3 Years NBD Advance Exchange",
+   "highlights": [
+    [
+     "Form factor",
+     "Ambidextrous"
+    ],
+    [
+     "Connectivity technology",
+     "Wireless"
+    ],
+    [
+     "Keyboard layout",
+     "QWERTY"
+    ],
+    [
+     "Movement resolution",
+     "6000 DPI"
+    ],
+    [
+     "Buttons quantity",
+     "3"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Keyboard",
+     [
+      [
+       "Recommended usage",
+       "Home/Office"
+      ],
+      [
+       "Connectivity technology",
+       "Wireless"
+      ],
+      [
+       "Device interface",
+       "RF Wireless"
+      ],
+      [
+       "Keyboard key switch",
+       "Plunger key switch"
+      ],
+      [
+       "Keyboard layout",
+       "QWERTY"
+      ],
+      [
+       "Keyboard language",
+       "US International"
+      ],
+      [
+       "Pointing device",
+       "No"
+      ],
+      [
+       "Keyboard form factor",
+       "Full-size (100%)"
+      ],
+      [
+       "Numeric keypad",
+       "Yes"
+      ],
+      [
+       "Hot keys",
+       "Yes"
+      ],
+      [
+       "Number of hot keys",
+       "4"
+      ],
+      [
+       "Programmable hot keys",
+       "Yes"
+      ],
+      [
+       "Frequency band",
+       "2.4 GHz"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Backlight",
+       "No"
+      ],
+      [
+       "Keyboard style",
+       "Straight"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Surface coloration",
+       "Monochromatic"
+      ],
+      [
+       "LED indicators",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Features",
+     [
+      [
+       "Wireless range",
+       "10 m"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power source type",
+       "Battery"
+      ],
+      [
+       "Keyboard battery type",
+       "AAA"
+      ],
+      [
+       "Number of batteries (keyboard)",
+       "2"
+      ],
+      [
+       "USB Type-C charging port",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Battery",
+     [
+      [
+       "Battery technology",
+       "Alkaline"
+      ]
+     ]
+    ],
+    [
+     "Mouse",
+     [
+      [
+       "Mouse included",
+       "Yes"
+      ],
+      [
+       "Form factor",
+       "Ambidextrous"
+      ],
+      [
+       "Movement detection technology",
+       "Optical"
+      ],
+      [
+       "Movement resolution",
+       "6000 DPI"
+      ],
+      [
+       "Buttons quantity",
+       "3"
+      ],
+      [
+       "Scroll",
+       "Yes"
+      ],
+      [
+       "Scroll type",
+       "Wheel"
+      ],
+      [
+       "Mouse battery type",
+       "AA"
+      ],
+      [
+       "Mouse battery technology",
+       "Alkaline"
+      ]
+     ]
+    ],
+    [
+     "System requirements",
+     [
+      [
+       "Windows operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mac operating systems supported",
+       "Yes"
+      ],
+      [
+       "Linux operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mobile operating systems supported",
+       "Android, iOS"
+      ],
+      [
+       "Other operating systems supported",
+       "ChromeOS"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 40 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-40 - 65 °C"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "0 - 95%"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Keyboard dimensions (WxDxH)",
+       "122.08 x 432.68 x 26.21 mm"
+      ],
+      [
+       "Keyboard weight",
+       "405.99 g"
+      ],
+      [
+       "Mouse dimensions (WxDxH)",
+       "61.7 x 115 x 39.4 mm"
+      ],
+      [
+       "Mouse weight",
+       "58.15 g"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "580-BDSC",
+   "name": "Dell Pro 7 Rechargeable Compact Keyboard and Mouse - KM746 - US International (QWERTY)",
+   "brand": "Dell",
+   "category": "Keyboards & mice",
+   "price": 1900,
+   "stock": "in",
+   "available": 20,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.513,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338157/580-BDSC_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338157/580-BDSC_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338158/580-BDSC_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338157/580-BDSC_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338158/580-BDSC_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338158/580-BDSC_5.jpg"
+   ],
+   "description": "Enjoy seamless productivity with this compact keyboard and mouse combo. It features quiet operation, adaptive scrolling, and supercapacitor technology, providing a full day's use with just a 5-second charge.",
+   "strap": "Wireless, RF Wireless + Bluetooth, Scissor key switch, QWERTY, Graphite, Mouse included",
+   "warranty": "3 Years NBD Advance Exchange",
+   "highlights": [
+    [
+     "Form factor",
+     "Ambidextrous"
+    ],
+    [
+     "Connectivity technology",
+     "Wireless"
+    ],
+    [
+     "Keyboard layout",
+     "QWERTY"
+    ],
+    [
+     "Movement resolution",
+     "6000 DPI"
+    ],
+    [
+     "Buttons quantity",
+     "5"
+    ],
+    [
+     "Product colour",
+     "Graphite"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Keyboard",
+     [
+      [
+       "Recommended usage",
+       "Universal"
+      ],
+      [
+       "Connectivity technology",
+       "Wireless"
+      ],
+      [
+       "Device interface",
+       "RF Wireless + Bluetooth"
+      ],
+      [
+       "Keyboard key switch",
+       "Scissor key switch"
+      ],
+      [
+       "Keyboard layout",
+       "QWERTY"
+      ],
+      [
+       "Keyboard language",
+       "US International"
+      ],
+      [
+       "Pointing device",
+       "No"
+      ],
+      [
+       "Keyboard form factor",
+       "Full-size (100%)"
+      ],
+      [
+       "Numeric keypad",
+       "Yes"
+      ],
+      [
+       "Keyboard key profile",
+       "Low-profile"
+      ],
+      [
+       "Hot keys",
+       "Yes"
+      ],
+      [
+       "Programmable hot keys",
+       "Yes"
+      ],
+      [
+       "Frequency band",
+       "2.4 GHz"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Backlight",
+       "No"
+      ],
+      [
+       "Wrist rest",
+       "No"
+      ],
+      [
+       "Product colour",
+       "Graphite"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power source type",
+       "Battery"
+      ],
+      [
+       "Keyboard battery type",
+       "Built-in battery"
+      ],
+      [
+       "Service life of battery",
+       "3 month(s)"
+      ],
+      [
+       "Rechargeable",
+       "Yes"
+      ],
+      [
+       "USB Type-C charging port",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Mouse",
+     [
+      [
+       "Mouse included",
+       "Yes"
+      ],
+      [
+       "Form factor",
+       "Ambidextrous"
+      ],
+      [
+       "Movement detection technology",
+       "Optical"
+      ],
+      [
+       "Movement resolution",
+       "6000 DPI"
+      ],
+      [
+       "Buttons quantity",
+       "5"
+      ],
+      [
+       "Scroll",
+       "Yes"
+      ],
+      [
+       "Scroll type",
+       "Wheel"
+      ],
+      [
+       "Scrolling directions",
+       "Vertical"
+      ],
+      [
+       "Mouse battery type",
+       "Built-in battery"
+      ],
+      [
+       "Mouse battery life",
+       "2 month(s)"
+      ]
+     ]
+    ],
+    [
+     "System requirements",
+     [
+      [
+       "Windows operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mac operating systems supported",
+       "Yes"
+      ],
+      [
+       "Linux operating systems supported",
+       "Yes"
+      ],
+      [
+       "Mobile operating systems supported",
+       "Android"
+      ],
+      [
+       "Other operating systems supported",
+       "ChromeOS"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Keyboard dimensions (WxDxH)",
+       "361 x 121.4 x 20.9 mm"
+      ],
+      [
+       "Keyboard weight",
+       "512.5 g"
+      ],
+      [
+       "Mouse dimensions (WxDxH)",
+       "62.8 x 107.1 x 38.8 mm"
+      ],
+      [
+       "Mouse weight",
+       "79.5 g"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "634-BYKY",
    "name": "Windows Server 2022 Standard Edition Add License16CORE NO MEDIA/KEY Cus Kit",
    "brand": "Dell",
@@ -22687,6 +27802,147 @@
    ]
   },
   {
+   "sku": "726537-B21",
+   "name": "HPE 9.5mm SATA DVD-RW Optical Drive",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 2270,
+   "stock": "low",
+   "available": 1,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.66,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338167/726537-B21_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338168/726537-B21_1.jpg"
+   ],
+   "description": "HPE 9.5mm SATA DVD-RW Optical Drive",
+   "strap": "",
+   "warranty": "Limited warranty - parts - 1 year",
+   "highlights": [
+    [
+     "Interface",
+     "Serial ATA"
+    ],
+    [
+     "Weight",
+     "660 g"
+    ],
+    [
+     "Colour",
+     "HP jack black"
+    ],
+    [
+     "Width",
+     "13.21 cm"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "DVD±RW (±R DL) / DVD-RAM drive - internal"
+      ],
+      [
+       "Colour",
+       "HP jack black"
+      ],
+      [
+       "Interface",
+       "Serial ATA"
+      ],
+      [
+       "Width",
+       "13.21 cm"
+      ],
+      [
+       "Depth",
+       "12.95 cm"
+      ],
+      [
+       "Height",
+       "0.95 cm"
+      ],
+      [
+       "Weight",
+       "660 g"
+      ]
+     ]
+    ],
+    [
+     "Optical Storage",
+     [
+      [
+       "Type",
+       "DVD±RW (±R DL) / DVD-RAM"
+      ],
+      [
+       "Supported Media Formats",
+       "CD Text, CD Extra, CD-DA (audio), CD-I, Photo CD, CD-ROM"
+      ],
+      [
+       "Supported Media Types",
+       "CD-ROM, CD-R, CD-RW, DVD-ROM, DVD-R, DVD-RAM, DVD-RW, DVD+RW, DVD+R"
+      ],
+      [
+       "Media Load Type",
+       "Tray"
+      ],
+      [
+       "Access Time",
+       "160 ms (DVD), 140 ms (CD)"
+      ]
+     ]
+    ],
+    [
+     "Expansion / Connectivity",
+     [
+      [
+       "Interfaces",
+       "1 x SATA 1.5Gb/s"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "Cables Included",
+       "1 x Serial ATA cable"
+      ]
+     ]
+    ],
+    [
+     "Manufacturer Warranty",
+     [
+      [
+       "Type",
+       "Limited warranty - parts - 1 year"
+      ]
+     ]
+    ],
+    [
+     "Compatibility Information",
+     [
+      [
+       "Designed For",
+       "HPE Nimble Storage dHCI Large Solution with HPE ProLiant DL380 Gen10, Medium Solution with HPE ProLiant DL325 Gen10 Plus, Medium Solution with HPE ProLiant DL360 Gen10"
+      ],
+      [
+       "Designed For",
+       "HPE ProLiant DL180 Gen10 SMB (2.5\"), DL20 Gen10, DL20 Gen10 Entry, DL20 Gen10 Performance, DL20 Gen10 Plus, DL20 Gen10 Plus Base, DL20 Gen10 Plus Entry, DL20 Gen10 Plus High Performance, DL20 Gen10 Plus Performance, DL20 Gen10 solution, DL325 Gen10 Base, DL325 Gen10 Plus, DL325 Gen10 Plus All-NVMe Flash Node for Qumulo, DL325 Gen10 Plus All-NVMe Flash Node for Software Defined Storage, DL325 Gen10 Plus for Weka BAse Tracking, DL325 Gen10 Plus for Weka Expansion Tracking, DL325 Gen10 Plus V2, DL325 Gen10 Plus V2 Base, DL325 Gen10 Plus V2 for Weka Base Tracking, DL325 Gen10 Plus V2 Performance, DL325 Gen10 Solution, DL360 Gen10 All Flash Server for Weka, DL360 Gen10 Compute Server for Cohesity DataPlatform, DL360 Gen10 Network Choice, DL360 Gen10 Plus, DL360 Gen10 Plus All-NVMe Server for Software Defined Storage, DL360 Gen10 Plus for Weka Base Tracking, DL360 Gen10 Plus Network Choice, DL360 Gen10 Remote Office Branch Office Server for Cohesity DataPlatform, DL360 Gen10 SMB, DL360 Gen10 SMB Network Choice, DL360 Gen9 High Performance, DL380 Gen10 48TB Server for Cohesity DataPlatform, DL380 Gen10 96TB Server for Cohesity DataPlatform, DL380 Gen10 Entry SMB, DL380 Gen10 for Cohesity DataPlatform, DL380 Gen10 for SAP HANA Compute Block, DL380 Gen10 Network Choice, DL380 Gen10 NVMe All Flash Server for Datera, DL380 Gen10 Server for CTERA, DL380 Gen10 SMB, DL380 Gen10 SMB Networking Choice, DL385 Gen10 Plus, DL385 Gen10 Plus Entry, DL385 Gen10 SMB, DL388 Gen10 Network Choice, MicroServer Gen10 Stockage Collaboration, ML30 Gen10, ML30 Gen10 Entry, ML30 Gen10 Performance, ML30 Gen10 Plus, ML30 Gen10 Plus Entry, ML30 Gen10 Plus Performance, ML30 Gen10 Solution, ML350 Gen10 High Performance, ML350 Gen10 SMB, ML350 Gen10 Special Server"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "750-ADRC",
    "name": "Dell Pro Premium Active Pen - PN7522W",
    "brand": "Dell",
@@ -23047,6 +28303,333 @@
       [
        "UNSPSC-code",
        "43201409"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "865414-B21",
+   "name": "HPE 800W FS Plat Ht Plg LH Pwr Sply Kit",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 2810,
+   "stock": "in",
+   "available": 7,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 1.81,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338173/865414-B21_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338174/865414-B21_1.jpg"
+   ],
+   "description": "HPE 800W FS Plat Ht Plg LH Pwr Sply Kit",
+   "strap": "",
+   "warranty": "",
+   "highlights": [
+    [
+     "Weight",
+     "1.81 kg"
+    ],
+    [
+     "Device Type",
+     "Power supply - hot-plug - plug-in module"
+    ],
+    [
+     "Specification Compliance",
+     "Flex Slot"
+    ],
+    [
+     "Input Voltage",
+     "AC 100-240 V"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Power supply - hot-plug - plug-in module"
+      ],
+      [
+       "Specification Compliance",
+       "Flex Slot"
+      ]
+     ]
+    ],
+    [
+     "Power Device",
+     [
+      [
+       "Input Voltage",
+       "AC 100-240 V"
+      ],
+      [
+       "Frequency Required",
+       "50 - 60 Hz"
+      ],
+      [
+       "Input Connectors",
+       "Power IEC 60320 C14"
+      ],
+      [
+       "Power Capacity",
+       "800 Watt / 908 VA"
+      ],
+      [
+       "Efficiency",
+       "94%"
+      ],
+      [
+       "80 PLUS Certification",
+       "80 PLUS Platinum"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "Compliant Standards",
+       "UL, TUV, C-Tick, BSMI, cUL, CCC, KCC, WEEE, low halogen, CISPR Class A"
+      ]
+     ]
+    ],
+    [
+     "Environmental Parameters",
+     [
+      [
+       "Min Operating Temperature",
+       "5 °C"
+      ],
+      [
+       "Max Operating Temperature",
+       "55 °C"
+      ],
+      [
+       "Humidity Range Operating",
+       "5 - 95% (non-condensing)"
+      ]
+     ]
+    ],
+    [
+     "Dimensions & Weight",
+     [
+      [
+       "Width",
+       "20.32 cm"
+      ],
+      [
+       "Depth",
+       "33.02 cm"
+      ],
+      [
+       "Height",
+       "10.16 cm"
+      ],
+      [
+       "Weight",
+       "1.81 kg"
+      ]
+     ]
+    ],
+    [
+     "Compatibility Information",
+     [
+      [
+       "Designed For",
+       "HPE Apollo 4200 Gen10 192TB Qumulo Hybrid Node (800 Watt), 4200 Gen10 336TB Archive Node with 25Gb NIC for Qumulo (800 Watt), 4200 Gen10 384TB 25Gb Capacity Server for Cohesity DataPlatform (800 Watt), 4200 Gen10 384TB Capacity Server for Cohesity DataPlatform (800 Watt), 4200 Gen10 for HPE Ezmeral Container Platform (800 Watt), 4200 Gen10 for HPE Ezmeral Tracking (800 Watt), 4200 Gen10 Qumulo Archive Node (800 Watt)"
+      ],
+      [
+       "Designed For",
+       "HPE Nimble Storage dHCI Large Solution with HPE ProLiant DL380 Gen10 (800 Watt), Medium Solution with HPE ProLiant DL325 Gen10 Plus (800 Watt), Medium Solution with HPE ProLiant DL360 Gen10 (800 Watt), Small Solution with HPE ProLiant DL360 Gen10 (800 Watt)"
+      ],
+      [
+       "Designed For",
+       "HPE ProLiant DL180 Gen10 Entry (800 Watt), DL325 Gen10 Plus All-NVMe Flash Node for Qumulo (800 Watt), DL325 Gen10 Plus All-NVMe Flash Node for Software Defined Storage (800 Watt), DL325 Gen10 Plus for Weka BAse Tracking (800 Watt), DL325 Gen10 Plus for Weka Expansion Tracking (800 Watt), DL360 Gen10 All Flash Server for Weka (800 Watt), DL360 Gen10 Compute Server for Cohesity DataPlatform (800 Watt), DL360 Gen10 Performance for Cohesity DataPlatform (800 Watt), DL360 Gen10 Remote Office Branch Office Server for Cohesity DataPlatform (800 Watt), DL380 Gen10 48TB Server for Cohesity DataPlatform (800 Watt), DL380 Gen10 96TB Server for Cohesity DataPlatform (800 Watt), DL380 Gen10 All Flash Server for Datera (800 Watt), DL380 Gen10 for SAP HANA Compute Block (800 Watt), DL380 Gen10 Hybrid Server for Datera (800 Watt), DL380 Gen10 Network Choice for CTERA (800 Watt), DL380 Gen10 Server for CTERA (800 Watt), DL380 Gen10 SMB Networking Choice (800 Watt), DL385 Gen10 SMB (800 Watt), DL560 Gen10 for SAP HANA Compute Block (800 Watt), DX385 Gen10 Plus (800 Watt), DX385 Gen10 Plus Network Choice (800 Watt), ML350 Gen10 SMB (800 Watt)"
+      ],
+      [
+       "Designed For",
+       "HPE SimpliVity 380 Gen10 Network Choice G Node (800 Watt), 380 Gen10 Network Choice H Node (800 Watt)"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "865438-B21",
+   "name": "HPE 800W FS Ti Ht Plg LH Pwr Sply Kit",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 4270,
+   "stock": "low",
+   "available": 4,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.91,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338174/865438-B21_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338174/865438-B21_1.jpg"
+   ],
+   "description": "HPE 800W FS Ti Ht Plg LH Pwr Sply Kit",
+   "strap": "",
+   "warranty": "",
+   "highlights": [
+    [
+     "Weight",
+     "910 g"
+    ],
+    [
+     "Specification Compliance",
+     "Flex Slot"
+    ],
+    [
+     "Input Voltage",
+     "AC 200-240 V"
+    ],
+    [
+     "Frequency Required",
+     "50 - 60 Hz"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Power supply - hot-plug / redundant - plug-in module"
+      ],
+      [
+       "Specification Compliance",
+       "Flex Slot"
+      ]
+     ]
+    ],
+    [
+     "Power Device",
+     [
+      [
+       "Input Voltage",
+       "AC 200-240 V"
+      ],
+      [
+       "Frequency Required",
+       "50 - 60 Hz"
+      ],
+      [
+       "Input Connectors",
+       "Power IEC 60320 C14"
+      ],
+      [
+       "Power Capacity",
+       "800 Watt / 860 VA"
+      ],
+      [
+       "Efficiency",
+       "96%"
+      ],
+      [
+       "80 PLUS Certification",
+       "80 PLUS Titanium"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "Compliant Standards",
+       "UL, TUV, C-Tick, BSMI, cUL, CCC, KCC, WEEE, low halogen, CISPR Class A"
+      ]
+     ]
+    ],
+    [
+     "Environmental Parameters",
+     [
+      [
+       "Min Operating Temperature",
+       "5 °C"
+      ],
+      [
+       "Max Operating Temperature",
+       "55 °C"
+      ],
+      [
+       "Humidity Range Operating",
+       "5 - 95% (non-condensing)"
+      ]
+     ]
+    ],
+    [
+     "Dimensions & Weight",
+     [
+      [
+       "Width",
+       "6.8 cm"
+      ],
+      [
+       "Depth",
+       "22.53 cm"
+      ],
+      [
+       "Height",
+       "4.04 cm"
+      ],
+      [
+       "Weight",
+       "910 g"
+      ]
+     ]
+    ],
+    [
+     "Dimensions & Weight (Shipping)",
+     [
+      [
+       "Shipping Width",
+       "19.05 cm"
+      ],
+      [
+       "Shipping Depth",
+       "37.47 cm"
+      ],
+      [
+       "Shipping Height",
+       "14.61 cm"
+      ],
+      [
+       "Shipping Weight",
+       "1.59 kg"
+      ]
+     ]
+    ],
+    [
+     "Compatibility Information",
+     [
+      [
+       "Designed For",
+       "HPE Apollo 4200 Gen10 192TB Qumulo Hybrid Node (800 Watt), 4200 Gen10 336TB Archive Node with 25Gb NIC for Qumulo (800 Watt), 4200 Gen10 384TB 25Gb Capacity Server for Cohesity DataPlatform (800 Watt), 4200 Gen10 384TB Capacity Server for Cohesity DataPlatform (800 Watt)"
+      ],
+      [
+       "Designed For",
+       "HPE Nimble Storage dHCI Large Solution with HPE ProLiant DL380 Gen10 (800 Watt), Medium Solution with HPE ProLiant DL325 Gen10 Plus (800 Watt), Medium Solution with HPE ProLiant DL360 Gen10 (800 Watt), Small Solution with HPE ProLiant DL360 Gen10 (800 Watt)"
+      ],
+      [
+       "Designed For",
+       "HPE ProLiant DL325 Gen10 Plus All-NVMe Flash Node for Qumulo (800 Watt), DL325 Gen10 Plus All-NVMe Flash Node for Software Defined Storage (800 Watt), DL325 Gen10 Plus for Weka BAse Tracking (800 Watt), DL325 Gen10 Plus for Weka Expansion Tracking (800 Watt), DL325 Gen10 Plus V2 (800 Watt), DL325 Gen10 Plus V2 Base (800 Watt), DL325 Gen10 Plus V2 for Weka Base Tracking (800 Watt), DL325 Gen10 Plus V2 Performance (800 Watt), DL345 Gen10 Plus (800 Watt), DL345 Gen10 Plus Base (800 Watt), DL345 Gen10 Plus Entry (800 Watt), DL360 Gen10 All Flash Server for Weka (800 Watt), DL360 Gen10 Compute Server for Cohesity DataPlatform (800 Watt), DL360 Gen10 Performance for Cohesity DataPlatform (800 Watt), DL360 Gen10 Plus (800 Watt), DL360 Gen10 Plus All-NVMe Server for Software Defined Storage (800 Watt), DL360 Gen10 Plus for Weka Base Tracking (800 Watt), DL360 Gen10 Plus Network Choice (800 Watt), DL365 Gen10 Plus (800 Watt), DL380 Gen10 for SAP HANA Compute Block (800 Watt), DL380 Gen10 Plus (800 Watt), DL380 Gen10 Plus Network Choice (800 Watt), DL380 Gen10 Server for CTERA (800 Watt), DL385 Gen10 Plus V2 Base (800 Watt), DL560 Gen10 for SAP HANA Compute Block (800 Watt), DX360 Gen10 Plus (800 Watt), DX385 Gen10 Plus (800 Watt), DX385 Gen10 Plus Network Choice (800 Watt)"
+      ],
+      [
+       "Designed For",
+       "HPE SimpliVity 325 Gen10 Plus V2 Node (800 Watt), 380 Gen10 Network Choice G Node (800 Watt)"
       ]
      ]
     ]
@@ -24925,6 +30508,508 @@
    ]
   },
   {
+   "sku": "BTO005_QVT1260_EMEA",
+   "name": "Dell Pro Tower Essential QVT1260|I5-14400|16GB|512GB SSD|Intel Graphics|W11 Pro|WLAN + BT|Kb|Mouse ProSupport and Next Business Day Onsite Service 36 Months",
+   "brand": "Dell",
+   "category": "Keyboards & mice",
+   "price": 32500,
+   "stock": "in",
+   "available": 119,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 6.86,
+   "badges": [
+    "Bargain"
+   ],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338190/BTO005_QVT1260_EMEA_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338189/BTO005_QVT1260_EMEA_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338190/BTO005_QVT1260_EMEA_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338190/BTO005_QVT1260_EMEA_3.jpg"
+   ],
+   "description": "DELL Pro QVT1260. Processor family: Intel® Core™ i5, Processor model: i5-14400. Internal memory: 16 GB, Internal memory type: DDR5-SDRAM. Total storage capacity: 512 GB, Storage media: SSD. On-board graphics card model: Intel UHD Graphics 730. Wi-Fi. Operating system installed: Windows 11 Pro, Operating system architecture: 64-bit. Chassis type: Desktop. Product type: PC. Weight: 6.86 kg. Product colour: Black",
+   "strap": "Intel® Core™ i5, i5-14400, 16 GB, 512 GB, Windows 11 Pro, 64-bit",
+   "warranty": "",
+   "highlights": [
+    [
+     "SSD capacity",
+     "512 GB"
+    ],
+    [
+     "SSD form factor",
+     "M.2"
+    ],
+    [
+     "SSD interface",
+     "PCI Express"
+    ],
+    [
+     "Product colour",
+     "Black"
+    ],
+    [
+     "Weight",
+     "6.86 kg"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Processor",
+     [
+      [
+       "Processor manufacturer",
+       "Intel"
+      ],
+      [
+       "Processor family",
+       "Intel® Core™ i5"
+      ],
+      [
+       "Processor generation",
+       "Intel® Core™ i5 (14th gen)"
+      ],
+      [
+       "Processor model",
+       "i5-14400"
+      ],
+      [
+       "Processor cores",
+       "10"
+      ],
+      [
+       "Processor threads",
+       "16"
+      ],
+      [
+       "Processor boost frequency",
+       "4.7 GHz"
+      ],
+      [
+       "Performance cores",
+       "6"
+      ],
+      [
+       "Efficient cores",
+       "4"
+      ],
+      [
+       "Performance-core Max Turbo Frequency",
+       "4.7 GHz"
+      ],
+      [
+       "Efficient-core Max Turbo Frequency",
+       "3.5 GHz"
+      ],
+      [
+       "Performance-core base frequency",
+       "2.5 GHz"
+      ],
+      [
+       "Efficient-core base frequency",
+       "1.8 GHz"
+      ],
+      [
+       "Processor cache",
+       "20 MB"
+      ],
+      [
+       "Processor cache type",
+       "Smart Cache"
+      ],
+      [
+       "Number of processors installed",
+       "1"
+      ],
+      [
+       "Processor base power",
+       "65 W"
+      ],
+      [
+       "Maximum turbo power",
+       "148 W"
+      ]
+     ]
+    ],
+    [
+     "Neural processor unit (NPU)",
+     [
+      [
+       "Copilot+ PC",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Memory",
+     [
+      [
+       "Internal memory",
+       "16 GB"
+      ],
+      [
+       "Maximum internal memory",
+       "32 GB"
+      ],
+      [
+       "Internal memory type",
+       "DDR5-SDRAM"
+      ],
+      [
+       "Memory layout (slots x size)",
+       "1 x 16 GB"
+      ],
+      [
+       "Memory slots",
+       "2x DIMM"
+      ],
+      [
+       "Memory channels",
+       "Single-channel"
+      ],
+      [
+       "Memory data transfer rate",
+       "4800 MT/s"
+      ]
+     ]
+    ],
+    [
+     "Storage",
+     [
+      [
+       "Total storage capacity",
+       "512 GB"
+      ],
+      [
+       "Storage media",
+       "SSD"
+      ],
+      [
+       "Optical drive type",
+       "No"
+      ],
+      [
+       "Number of storage drives installed",
+       "1"
+      ],
+      [
+       "Total SSDs capacity",
+       "512 GB"
+      ],
+      [
+       "Number of SSDs installed",
+       "1"
+      ],
+      [
+       "SSD capacity",
+       "512 GB"
+      ],
+      [
+       "SSD interface",
+       "PCI Express"
+      ],
+      [
+       "NVMe",
+       "Yes"
+      ],
+      [
+       "SSD form factor",
+       "M.2"
+      ]
+     ]
+    ],
+    [
+     "Graphics",
+     [
+      [
+       "Discrete graphics card",
+       "No"
+      ],
+      [
+       "On-board graphics card",
+       "Yes"
+      ],
+      [
+       "Discrete graphics card model",
+       "Not available"
+      ],
+      [
+       "On-board GPU manufacturer",
+       "Intel"
+      ],
+      [
+       "On-board graphics card family",
+       "Intel® UHD Graphics"
+      ],
+      [
+       "On-board graphics card model",
+       "Intel UHD Graphics 730"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "Motherboard chipset",
+       "Intel Q670"
+      ],
+      [
+       "Trusted Platform Module (TPM)",
+       "Yes"
+      ],
+      [
+       "Product type",
+       "PC"
+      ],
+      [
+       "Trusted Platform Module (TPM) version",
+       "2.0"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Ethernet LAN",
+       "Yes"
+      ],
+      [
+       "Ethernet LAN data rates",
+       "10,100,1000 Mbit/s"
+      ],
+      [
+       "LAN controller",
+       "Realtek RTL8111KD"
+      ],
+      [
+       "Wi-Fi",
+       "Yes"
+      ],
+      [
+       "Top Wi-Fi standard",
+       "Wi-Fi 6 (802.11ax)"
+      ],
+      [
+       "Wi-Fi standards",
+       "802.11a, Wi-Fi 5 (802.11ac), 802.11b, Wi-Fi 6 (802.11ax), 802.11g, Wi-Fi 4 (802.11n)"
+      ],
+      [
+       "WLAN controller manufacturer",
+       "MediaTek"
+      ],
+      [
+       "WLAN controller model",
+       "MediaTek MT7920"
+      ],
+      [
+       "Antenna type",
+       "2x2"
+      ],
+      [
+       "Bluetooth",
+       "Yes"
+      ],
+      [
+       "MU-MIMO",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "USB 2.0 ports quantity",
+       "4"
+      ],
+      [
+       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
+       "3"
+      ],
+      [
+       "USB 3.2 Gen 1 (3.1 Gen 1) Type-C ports quantity",
+       "1"
+      ],
+      [
+       "DisplayPorts quantity",
+       "1"
+      ],
+      [
+       "DisplayPort version",
+       "1.4a"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "2.1"
+      ],
+      [
+       "Ethernet LAN (RJ-45) ports",
+       "1"
+      ],
+      [
+       "Combo headphone/mic port",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power supply input voltage",
+       "90 - 264 V"
+      ],
+      [
+       "Power supply input frequency",
+       "47/63 Hz"
+      ]
+     ]
+    ],
+    [
+     "Design",
+     [
+      [
+       "Chassis type",
+       "Desktop"
+      ],
+      [
+       "Placement supported",
+       "Vertical"
+      ],
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Kensington"
+      ],
+      [
+       "Product colour",
+       "Black"
+      ],
+      [
+       "Certified refurbished",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Software",
+     [
+      [
+       "Operating system architecture",
+       "64-bit"
+      ],
+      [
+       "Operating system installed",
+       "Windows 11 Pro"
+      ],
+      [
+       "Trial software",
+       "McAfee® Business Protection 1-year,Activate Your Microsoft 365 For A 30 Day Trial"
+      ]
+     ]
+    ],
+    [
+     "Display",
+     [
+      [
+       "Display included",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Audio",
+     [
+      [
+       "Audio chip",
+       "Realtek ALC3204"
+      ],
+      [
+       "Audio system",
+       "High Definition Audio"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "10 - 35 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-40 - 65 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 90%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "0 - 95%"
+      ],
+      [
+       "Operating altitude",
+       "-15.2 - 3048 m"
+      ],
+      [
+       "Non-operating altitude",
+       "-15.2 - 10668 m"
+      ],
+      [
+       "Operating vibration",
+       "0.26 G"
+      ],
+      [
+       "Non-operating vibration",
+       "1.37 G"
+      ],
+      [
+       "Operating shock",
+       "40 G"
+      ],
+      [
+       "Non-operating shock",
+       "105 G"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "154 mm"
+      ],
+      [
+       "Depth",
+       "293 mm"
+      ],
+      [
+       "Height",
+       "324.3 mm"
+      ],
+      [
+       "Weight",
+       "6.86 kg"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "BTO109_PC14250_EMEA",
    "name": "Dell Pro 14|U7-265U|16GB|512GB SSD|FgrPr|W11 Pro|IR Cam & Mic|WLAN + BT|14.0” FHD+|Backlit Kb|3 Cell ProSupport and Next Business Day Onsite Service 36 Months",
    "brand": "Dell",
@@ -26321,6 +32406,716 @@
       [
        "Weight",
        "1.84 kg"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "BTO211_PB14250_EMEA",
+   "name": "Dell Pro 14 Plus|U5-236V|16GB|512GB SSD|FgrPr|W11 Pro|IR Cam & Mic|WLAN + BT|14.0\" FHD+|Backlit Kb|3 Cell|vPro ProSupport and Next Business Day Onsite Service 36 Months",
+   "brand": "Dell",
+   "category": "Laptops & desktops",
+   "price": 42355,
+   "stock": "in",
+   "available": 42,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.22,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338198/BTO211_PB14250_EMEA_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338198/BTO211_PB14250_EMEA_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338199/BTO211_PB14250_EMEA_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338199/BTO211_PB14250_EMEA_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338199/BTO211_PB14250_EMEA_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338199/BTO211_PB14250_EMEA_5.jpg"
+   ],
+   "description": "DELL Pro 14 Plus PB14250. Product type: Laptop, Form factor: Clamshell. Processor family: Intel Core Ultra 5, Processor model: 236V. Display diagonal: 35.6 cm (14\"), HD type: Full HD+, Display resolution: 1920 x 1200 pixels. Internal memory: 16 GB, Internal memory type: LPDDR5x-SDRAM. Total storage capacity: 512 GB, Storage media: SSD. On-board graphics card model: Intel Arc Graphics 130V. Operating system installed: Windows 11 Pro. Product colour: Aluminium. Weight: 1.53 kg",
+   "strap": "Intel Core Ultra 5, 35.6 cm (14\"), 1920 x 1200 pixels, 16 GB, 512 GB, Windows 11 Pro",
+   "warranty": "",
+   "highlights": [
+    [
+     "Display diagonal",
+     "35.6 cm (14\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1200 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "60 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "SSD capacity",
+     "512 GB"
+    ],
+    [
+     "Form factor",
+     "Clamshell"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Design",
+     [
+      [
+       "Product type",
+       "Laptop"
+      ],
+      [
+       "Product colour",
+       "Aluminium"
+      ],
+      [
+       "Form factor",
+       "Clamshell"
+      ],
+      [
+       "Housing material",
+       "Aluminium"
+      ],
+      [
+       "Intel® vPro™ Platform Eligibility",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "35.6 cm (14\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1200 pixels"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "HD type",
+       "Full HD+"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Display brightness",
+       "300 cd/m²"
+      ],
+      [
+       "Pixel density",
+       "162 ppi"
+      ],
+      [
+       "RGB colour space",
+       "NTSC"
+      ],
+      [
+       "Colour gamut",
+       "45%"
+      ],
+      [
+       "Maximum refresh rate",
+       "60 Hz"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "600:1"
+      ]
+     ]
+    ],
+    [
+     "Processor",
+     [
+      [
+       "Processor manufacturer",
+       "Intel"
+      ],
+      [
+       "Processor family",
+       "Intel Core Ultra 5"
+      ],
+      [
+       "Processor generation",
+       "Intel Core Ultra (Series 2)"
+      ],
+      [
+       "Processor model",
+       "236V"
+      ],
+      [
+       "Processor cores",
+       "8"
+      ],
+      [
+       "Processor threads",
+       "8"
+      ],
+      [
+       "Processor boost frequency",
+       "4.7 GHz"
+      ],
+      [
+       "Performance cores",
+       "4"
+      ],
+      [
+       "Low Power Efficient-cores",
+       "4"
+      ],
+      [
+       "Performance-core Max Turbo Frequency",
+       "4.7 GHz"
+      ],
+      [
+       "Low Power Efficient-core Max Turbo Frequency",
+       "3.5 GHz"
+      ],
+      [
+       "Performance-core base frequency",
+       "2.1 GHz"
+      ],
+      [
+       "Low Power Efficient-core Base Frequency",
+       "2100 MHz"
+      ],
+      [
+       "Processor cache",
+       "8 MB"
+      ],
+      [
+       "Processor cache type",
+       "Smart Cache"
+      ],
+      [
+       "Processor base power",
+       "17 W"
+      ],
+      [
+       "Maximum turbo power",
+       "37 W"
+      ]
+     ]
+    ],
+    [
+     "Neural processor unit (NPU)",
+     [
+      [
+       "Copilot+ PC",
+       "Yes"
+      ],
+      [
+       "Neural processor unit (NPU)",
+       "Intel AI Boost"
+      ],
+      [
+       "Sparsity support",
+       "Yes"
+      ],
+      [
+       "Windows Studio effects support",
+       "Yes"
+      ],
+      [
+       "AI software frameworks supported by NPU",
+       "DirectML, OpenVINO, Windows ML, ONNX RT, WebNN"
+      ],
+      [
+       "Total processor performance up to",
+       "97 TOPs"
+      ],
+      [
+       "NPU performance up to",
+       "40 TOPs"
+      ],
+      [
+       "GPU performance up to",
+       "53 TOPs"
+      ]
+     ]
+    ],
+    [
+     "Memory",
+     [
+      [
+       "Internal memory",
+       "16 GB"
+      ],
+      [
+       "Internal memory type",
+       "LPDDR5x-SDRAM"
+      ],
+      [
+       "Memory form factor",
+       "On-board"
+      ],
+      [
+       "Maximum internal memory",
+       "16 GB"
+      ],
+      [
+       "Memory data transfer rate",
+       "8533 MT/s"
+      ]
+     ]
+    ],
+    [
+     "Storage",
+     [
+      [
+       "Total storage capacity",
+       "512 GB"
+      ],
+      [
+       "Storage media",
+       "SSD"
+      ],
+      [
+       "Total SSDs capacity",
+       "512 GB"
+      ],
+      [
+       "Number of SSDs installed",
+       "1"
+      ],
+      [
+       "SSD capacity",
+       "512 GB"
+      ],
+      [
+       "SSD interface",
+       "PCI Express 4.0"
+      ],
+      [
+       "NVMe",
+       "Yes"
+      ],
+      [
+       "SSD form factor",
+       "M.2"
+      ],
+      [
+       "Optical drive type",
+       "No"
+      ]
+     ]
+    ],
+    [
+     "Graphics",
+     [
+      [
+       "Discrete graphics card model",
+       "Not available"
+      ],
+      [
+       "On-board graphics card",
+       "Yes"
+      ],
+      [
+       "On-board GPU manufacturer",
+       "Intel"
+      ],
+      [
+       "Discrete graphics card",
+       "No"
+      ],
+      [
+       "On-board graphics card family",
+       "Intel Arc Graphics"
+      ],
+      [
+       "On-board graphics card model",
+       "Intel Arc Graphics 130V"
+      ]
+     ]
+    ],
+    [
+     "Audio",
+     [
+      [
+       "Audio chip",
+       "Cirrus Logic CS42L43"
+      ],
+      [
+       "Number of built-in speakers",
+       "2"
+      ],
+      [
+       "Speaker power",
+       "2.5 W"
+      ],
+      [
+       "Built-in microphone",
+       "Yes"
+      ],
+      [
+       "Number of microphones",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "Camera",
+     [
+      [
+       "Front camera",
+       "Yes"
+      ],
+      [
+       "Front camera resolution (numeric)",
+       "2.07 MP"
+      ],
+      [
+       "Front camera resolution",
+       "1920 x 1080 pixels"
+      ],
+      [
+       "Front camera HD type",
+       "Full HD"
+      ],
+      [
+       "Video capturing speed",
+       "30 fps"
+      ],
+      [
+       "Infrared (IR) camera",
+       "Yes"
+      ],
+      [
+       "Privacy camera",
+       "Yes"
+      ],
+      [
+       "Privacy type",
+       "Privacy shutter"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Top Wi-Fi standard",
+       "Wi-Fi 7 (802.11be)"
+      ],
+      [
+       "Wi-Fi standards",
+       "802.11a, 802.11b, 802.11g, Wi-Fi 4 (802.11n), Wi-Fi 5 (802.11ac), Wi-Fi 6E (802.11ax), Wi-Fi 7 (802.11be)"
+      ],
+      [
+       "Mobile network connection",
+       "No"
+      ],
+      [
+       "Wi-Fi band",
+       "Tri-band (2.4 GHz / 5 GHz / 6 GHz)"
+      ],
+      [
+       "Antenna type",
+       "2x2"
+      ],
+      [
+       "WLAN controller model",
+       "Intel Wi-Fi 7 BE201"
+      ],
+      [
+       "WLAN controller manufacturer",
+       "Intel"
+      ],
+      [
+       "Bluetooth",
+       "Yes"
+      ],
+      [
+       "Near Field Communication (NFC)",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
+       "2"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "2.1"
+      ],
+      [
+       "Thunderbolt 4 ports quantity",
+       "2"
+      ],
+      [
+       "Intel® Thunderbolt 4",
+       "Yes"
+      ],
+      [
+       "Combo headphone/mic port",
+       "Yes"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ],
+      [
+       "PowerShare",
+       "Yes"
+      ],
+      [
+       "Number of USB ports with PowerShare support",
+       "1"
+      ]
+     ]
+    ],
+    [
+     "Keyboard",
+     [
+      [
+       "Pointing device",
+       "Touchpad"
+      ],
+      [
+       "Numeric keypad",
+       "No"
+      ],
+      [
+       "Keyboard backlit",
+       "Yes"
+      ],
+      [
+       "Keyboard language",
+       "UK English"
+      ],
+      [
+       "Copilot key",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Software",
+     [
+      [
+       "Operating system architecture",
+       "64-bit"
+      ],
+      [
+       "Trial software",
+       "McAfee® Business Protection 1-year (Do not use for Dell Direct.Use for distribution only),Activate Your Microsoft 365 For A 30 Day Trial"
+      ],
+      [
+       "Operating system installed",
+       "Windows 11 Pro"
+      ]
+     ]
+    ],
+    [
+     "Brand-specific features",
+     [
+      [
+       "Brand specific technologies",
+       "Control Vault 3+, Express Charge Boost capable, TNR"
+      ]
+     ]
+    ],
+    [
+     "Battery",
+     [
+      [
+       "Number of battery cells",
+       "3"
+      ],
+      [
+       "Battery capacity",
+       "55 Wh"
+      ],
+      [
+       "Battery voltage",
+       "11.7 V"
+      ],
+      [
+       "Battery recharge time",
+       "4 h"
+      ],
+      [
+       "Fast charging",
+       "Yes"
+      ],
+      [
+       "Battery charge indicator",
+       "Yes"
+      ],
+      [
+       "Battery weight",
+       "220 g"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "AC adapter power",
+       "65 W"
+      ],
+      [
+       "AC adapter frequency",
+       "50 - 60 Hz"
+      ],
+      [
+       "AC adapter input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "USB Type-C charging port",
+       "Yes"
+      ],
+      [
+       "USB Type-C required charging power (min)",
+       "27 W"
+      ],
+      [
+       "USB Type-C required charging power (max)",
+       "72 W"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ],
+      [
+       "USB charging voltage",
+       "5,9,15,20 V"
+      ]
+     ]
+    ],
+    [
+     "Security",
+     [
+      [
+       "Cable lock slot",
+       "Yes"
+      ],
+      [
+       "Cable lock slot type",
+       "Wedge"
+      ],
+      [
+       "Fingerprint reader",
+       "Yes"
+      ],
+      [
+       "Smart card reader",
+       "Yes"
+      ],
+      [
+       "Face recognition",
+       "Yes"
+      ],
+      [
+       "Trusted Platform Module (TPM)",
+       "Yes"
+      ],
+      [
+       "Trusted Platform Module (TPM) version",
+       "2.0"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 35 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-40 - 65 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 90%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "0 - 95%"
+      ],
+      [
+       "Operating altitude",
+       "-15.2 - 3048 m"
+      ],
+      [
+       "Non-operating altitude",
+       "-15.2 - 10668 m"
+      ],
+      [
+       "Operating shock",
+       "110 G"
+      ],
+      [
+       "Non-operating shock",
+       "160 G"
+      ],
+      [
+       "Operating vibration",
+       "0.66 G"
+      ],
+      [
+       "Non-operating vibration",
+       "1.3 G"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "313.5 mm"
+      ],
+      [
+       "Depth",
+       "224 mm"
+      ],
+      [
+       "Height",
+       "21.2 mm"
+      ],
+      [
+       "Height (front)",
+       "1.95 cm"
+      ],
+      [
+       "Height (rear)",
+       "2 cm"
+      ],
+      [
+       "Weight",
+       "1.53 kg"
       ]
      ]
     ]
@@ -29771,6 +36566,900 @@
    ]
   },
   {
+   "sku": "JL678A",
+   "name": "Aruba 6100 24G 4SFP+ Swch",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 34060,
+   "stock": "in",
+   "available": 7,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 2.62,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338221/JL678A_0.jpg"
+   ],
+   "description": "Aruba 6100 24G 4SFP+ Swch",
+   "strap": "",
+   "warranty": "Limited warranty - lifetime",
+   "highlights": [
+    [
+     "Capacity",
+     "Switched virtual interfaces (SVIs): 16"
+    ],
+    [
+     "Weight",
+     "2.62 kg"
+    ],
+    [
+     "Device Type",
+     "Switch - 28 ports - Managed"
+    ],
+    [
+     "Enclosure Type",
+     "Side to side airflow rack-mountable 1U"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Switch - 28 ports - Managed"
+      ],
+      [
+       "Enclosure Type",
+       "Side to side airflow rack-mountable 1U"
+      ],
+      [
+       "Subtype",
+       "10 Gigabit Ethernet"
+      ],
+      [
+       "Ports",
+       "24 x 10/100/1000 + 4 x 1 Gigabit / 10 Gigabit SFP+"
+      ],
+      [
+       "Performance",
+       "Switching capacity: 128 Gbps"
+      ],
+      [
+       "Performance",
+       "Throughput: 95.2 Mpps"
+      ],
+      [
+       "Performance",
+       "Latency (1 Gbps): 1.5 µs"
+      ],
+      [
+       "Performance",
+       "Latency (10 Gbps): 1.8 µs"
+      ],
+      [
+       "Capacity",
+       "Switched virtual interfaces (SVIs): 16"
+      ],
+      [
+       "Capacity",
+       "ARP entries: 1024"
+      ],
+      [
+       "Capacity",
+       "IPv4 routes (Unicast): 512"
+      ],
+      [
+       "Capacity",
+       "IPv6 routes (Unicast): 512"
+      ],
+      [
+       "Capacity",
+       "IGMP groups: 512"
+      ],
+      [
+       "Capacity",
+       "MLD groups: 512"
+      ],
+      [
+       "Capacity",
+       "IPv4 ACL entries (ingress): 256"
+      ],
+      [
+       "Capacity",
+       "IPv6 ACL entries (ingress): 128"
+      ],
+      [
+       "Capacity",
+       "MAC ACL entries (ingress): 256"
+      ],
+      [
+       "MAC Address Table Size",
+       "8192 entries"
+      ],
+      [
+       "Routing Protocol",
+       "IGMPv2, IGMPv3"
+      ],
+      [
+       "Encryption Algorithm",
+       "SSL"
+      ],
+      [
+       "Authentication Method",
+       "Secure Shell (SSH), RADIUS, TACACS+, Secure Shell v.2 (SSH2)"
+      ],
+      [
+       "Features",
+       "Flow control, BOOTP support, ARP support, VLAN support, DiffServ support, IPv6 support, SNTP support, sFlow, Multiple Spanning Tree Protocol (MSTP) support, Trivial File Transfer Protocol (TFTP) support, MLD snooping, LACP support, LLDP support, port based access control, DHCP client, Energy Efficient Ethernet, Management Information Base (MIB), Network Access Control (NAC), Neighbor Discovery Protocol (NDP), SNMP support, Internet Control Message Protocol (ICMP), EntityMIB, DNS client, LLDP-MED, User Datagram Protocol (UDP), Rapid Reconfiguration of Spanning Tree (RSTP), IPv6 addressing"
+      ],
+      [
+       "Compliant Standards",
+       "IEEE 802.3, IEEE 802.1D, IEEE 802.1Q, IEEE 802.3ab, IEEE 802.1p, IEEE 802.3x, IEEE 802.3ad (LACP), IEEE 802.1w, IEEE 802.1s, IEEE 802.3az"
+      ],
+      [
+       "Processor",
+       "1 x ARM A9: 1.016 GHz"
+      ],
+      [
+       "RAM",
+       "4 GB DDR3 SDRAM"
+      ],
+      [
+       "Flash Memory",
+       "16 GB"
+      ]
+     ]
+    ],
+    [
+     "Expansion / Connectivity",
+     [
+      [
+       "Interfaces",
+       "24 x 10/100/1000 Base-T RJ-45"
+      ],
+      [
+       "Interfaces",
+       "4 x 1/10Gbit LAN SFP+"
+      ],
+      [
+       "Interfaces",
+       "1 x USB-C console"
+      ],
+      [
+       "Interfaces",
+       "1 x USB Type A"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power Device",
+       "Internal power supply"
+      ],
+      [
+       "Power Provided",
+       "65 Watt"
+      ],
+      [
+       "Voltage Required",
+       "AC 120/230 V (50/60 Hz)"
+      ],
+      [
+       "Power Consumption Operational",
+       "15.4 Watt"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "Compliant Standards",
+       "FCC Class A certified, CISPR 24, EN 61000-3-2, IEC 61000-3-2, IEC 61000-3-3, IEC 61000-4-11, IEC 61000-4-2, IEC 61000-4-3, IEC 61000-4-4, IEC 61000-4-5, IEC 61000-4-6, IEC 61000-4-8, EN 61000-3-3, Laser Class 1, UL 60950-1 Second Edition, EN 60825, VCCI Class A, EN 60825-1:2007, CAN/CSA C22.2 No. 60950 Second Edition, IEC 60825-1:2007 Class 1, EN 55022/CISPR 22 Class A, RFC1213, RFC1493, RFC2674, IEC/EN 60950-1, RFC768, RFC2460, RFC2925, RFC1591, RFC783, RFC792"
+      ]
+     ]
+    ],
+    [
+     "Dimensions & Weight",
+     [
+      [
+       "Width",
+       "44.2 cm"
+      ],
+      [
+       "Depth",
+       "20.12 cm"
+      ],
+      [
+       "Height",
+       "4.39 cm"
+      ],
+      [
+       "Weight",
+       "2.62 kg"
+      ]
+     ]
+    ],
+    [
+     "Manufacturer Warranty",
+     [
+      [
+       "Service & Support",
+       "Limited warranty - lifetime"
+      ]
+     ]
+    ],
+    [
+     "Environmental Parameters",
+     [
+      [
+       "Min Operating Temperature",
+       "0 °C"
+      ],
+      [
+       "Max Operating Temperature",
+       "45 °C"
+      ],
+      [
+       "Humidity Range Operating",
+       "15 - 95% (non-condensing)"
+      ],
+      [
+       "Humidity Range Storage",
+       "15 - 90% (non-condensing)"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "JL725B",
+   "name": "HPE ANW 6200F 24G C4 4SFP+370W Sw",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 57330,
+   "stock": "low",
+   "available": 1,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 4.39,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338221/JL725B_0.jpg"
+   ],
+   "description": "HPE ANW 6200F 24G C4 4SFP+370W Sw",
+   "strap": "",
+   "warranty": "Limited warranty - lifetime",
+   "highlights": [
+    [
+     "Capacity",
+     "Packet buffer size: 8 MB"
+    ],
+    [
+     "Weight",
+     "4.39 kg"
+    ],
+    [
+     "Enclosure Type",
+     "Rack-mountable 1U"
+    ],
+    [
+     "Subtype",
+     "10 Gigabit Ethernet"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Switch - 24 ports - L3 - Managed - stackable"
+      ],
+      [
+       "Enclosure Type",
+       "Rack-mountable 1U"
+      ],
+      [
+       "Subtype",
+       "10 Gigabit Ethernet"
+      ],
+      [
+       "Ports",
+       "24 x 10/100/1000 (PoE+) + 4 x 1 Gigabit / 10 Gigabit SFP+ (uplink)"
+      ],
+      [
+       "Power Over Ethernet (PoE)",
+       "PoE+"
+      ],
+      [
+       "PoE Budget",
+       "370 W"
+      ],
+      [
+       "Performance",
+       "Switching capacity: 128 Gbps"
+      ],
+      [
+       "Performance",
+       "Throughput: 95.2 Mpps"
+      ],
+      [
+       "Performance",
+       "Latency (1 Gbps): 2.28 µs"
+      ],
+      [
+       "Performance",
+       "Latency (10 Gbps): 1.46 µs"
+      ],
+      [
+       "Performance",
+       "Stacking bandwidth: 40 Gbps"
+      ],
+      [
+       "Capacity",
+       "Packet buffer size: 8 MB"
+      ],
+      [
+       "Capacity",
+       "IPv4 ACL entries (ingress): 5120"
+      ],
+      [
+       "Capacity",
+       "IPv6 ACL entries (ingress): 1280"
+      ],
+      [
+       "Capacity",
+       "MAC ACL entries (ingress): 5120"
+      ],
+      [
+       "Capacity",
+       "IPv4 ACL entries (egress): 2048"
+      ],
+      [
+       "Capacity",
+       "IPv6 ACL entries (egress): 512"
+      ],
+      [
+       "Capacity",
+       "MAC ACL entries (egress): 2048"
+      ],
+      [
+       "Jumbo Frame Support",
+       "9220 bytes"
+      ],
+      [
+       "Max Units In A Stack",
+       "8"
+      ],
+      [
+       "Routing Protocol",
+       "RIP-2, IGMPv2, IGMP, OSPFv2, IGMPv3, OSPFv3, MLDv2, MLD"
+      ],
+      [
+       "Remote Management Protocol",
+       "RMON, CLI, MIB"
+      ],
+      [
+       "Encryption Algorithm",
+       "SSL, FIPS 140-2"
+      ],
+      [
+       "Authentication Method",
+       "Secure Shell (SSH), RADIUS, TACACS+, Secure Shell v.2 (SSH2)"
+      ],
+      [
+       "Features",
+       "Virtual Route Redundancy Protocol (VRRP) support, Trusted Platform Module (TPM), Uni-Directional Link Detection (UDLD), Deficit Weighted Round Robin (DWRR), Class of Service (CoS), Type of Service (ToS), Bridge protocol data unit (BPDU), Rapid PVST+ (RPVST+), Link Layer Discovery Protocol, Unsupported Transceiver Mode (UTM), Egress Queue Shaping (EQS), Address Resolution Protocol"
+      ],
+      [
+       "Compliant Standards",
+       "IEEE 802.1D, IEEE 802.1Q, IEEE 802.1p, IEEE 802.3ad (LACP), IEEE 802.1w, IEEE 802.1x, IEEE 802.1ab (LLDP), IEEE 802.3at, IEEE 802.3az"
+      ],
+      [
+       "Processor",
+       "1 x ARM Cortex-A72: 1.8 GHz"
+      ]
+     ]
+    ],
+    [
+     "Expansion / Connectivity",
+     [
+      [
+       "Interfaces",
+       "24 x 10/100/1000 Base-T RJ-45 PoE+ - 30 W"
+      ],
+      [
+       "Interfaces",
+       "4 x 100/1000/10G SFP+ uplink"
+      ],
+      [
+       "Interfaces",
+       "1 x USB-C console"
+      ],
+      [
+       "Interfaces",
+       "1 x console RJ-45"
+      ],
+      [
+       "Interfaces",
+       "1 x management"
+      ],
+      [
+       "Interfaces",
+       "1 x USB Type A host"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power Device",
+       "Internal power supply"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "Compliant Standards",
+       "EN 61000-3-2, IEC 61000-3-2, IEC 61000-3-3, IEC 61000-4-11, IEC 61000-4-2, IEC 61000-4-3, IEC 61000-4-4, IEC 61000-4-5, IEC 61000-4-6, IEC 61000-4-8, EN 61000-3-3, Laser Class 1, EN 61000-3-3:2013, EN 60825-1:2014, IEC 62368-1: 2014 Second Edition, EN 62368-1:2014+A11:2017, EN 61000-3-2:2019, IEC 60825-1:2014 Class 1, CISPR 35: 2016, UL 62368-1 Third Edition, EN 62368-1:2020+A11:2020, KS C 9832, EN 63000:2018, IEC 62368-1:2018 Third Edition, EN 55035:2017+A11:2020, CNS 15598-1:2020, CAN/CSA C22.2 No. 62368-1:19 Third Edition, GB 4943.1-2022, KC 62368-1: 2021-08, EN 55032:2015 /A11:2020, Class A, FCC 47 CFR part 15B:2021 Class A, ICES-003 Issue 7: 2020 Class A, VCCI-CISPR 32 Class A, CISPR 32:2016 Class A, AS/NZS CISPR 32:2015 Class A, IEC 63000:2018"
+      ],
+      [
+       "Pricing Type",
+       "BTO"
+      ]
+     ]
+    ],
+    [
+     "Dimensions & Weight",
+     [
+      [
+       "Width",
+       "44.25 cm"
+      ],
+      [
+       "Depth",
+       "30.43 cm"
+      ],
+      [
+       "Height",
+       "4.37 cm"
+      ],
+      [
+       "Weight",
+       "4.39 kg"
+      ]
+     ]
+    ],
+    [
+     "Manufacturer Warranty",
+     [
+      [
+       "Service & Support",
+       "Limited warranty - lifetime"
+      ]
+     ]
+    ],
+    [
+     "Environmental Parameters",
+     [
+      [
+       "Min Operating Temperature",
+       "0 °C"
+      ],
+      [
+       "Max Operating Temperature",
+       "45 °C"
+      ],
+      [
+       "Humidity Range Operating",
+       "5 - 95% (non-condensing)"
+      ],
+      [
+       "Min Storage Temperature",
+       "-40 °C"
+      ],
+      [
+       "Max Storage Temperature",
+       "70 °C"
+      ],
+      [
+       "Humidity Range Storage",
+       "5 - 95% (non-condensing)"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "P14602-B21",
+   "name": "HPE DL38X Gen10+ AROC-NVMe Kit",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 6540,
+   "stock": "low",
+   "available": 2,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.68,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338228/P14602-B21_0.jpg"
+   ],
+   "description": "HPE DL38X Gen10+ AROC-NVMe Kit",
+   "strap": "",
+   "warranty": "",
+   "highlights": [
+    [
+     "Weight",
+     "680 g"
+    ],
+    [
+     "Product Type",
+     "Server accessories kit"
+    ],
+    [
+     "Width",
+     "10.01 cm"
+    ],
+    [
+     "Depth",
+     "11.18 cm"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Product Type",
+       "Server accessories kit"
+      ],
+      [
+       "Width",
+       "10.01 cm"
+      ],
+      [
+       "Depth",
+       "11.18 cm"
+      ],
+      [
+       "Height",
+       "1.37 cm"
+      ],
+      [
+       "Weight",
+       "680 g"
+      ]
+     ]
+    ],
+    [
+     "Compatibility Information",
+     [
+      [
+       "Designed For",
+       "HPE ProLiant DL385 Gen10 Plus, DL385 Gen10 Plus Entry"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "P36203-B21",
+   "name": "HPE DL300 Gen10+ 2U x2 Tri-Mode Cbl Kit",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 7310,
+   "stock": "low",
+   "available": 5,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.36,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338230/P36203-B21_0.jpg"
+   ],
+   "description": "HPE DL300 Gen10+ 2U x2 Tri-Mode Cbl Kit",
+   "strap": "",
+   "warranty": "",
+   "highlights": [
+    [
+     "Weight",
+     "360 g"
+    ],
+    [
+     "Storage Cable Type",
+     "Storage cable kit"
+    ],
+    [
+     "Width",
+     "24 cm"
+    ],
+    [
+     "Depth",
+     "37.01 cm"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Storage Cable Type",
+       "Storage cable kit"
+      ],
+      [
+       "Width",
+       "24 cm"
+      ],
+      [
+       "Depth",
+       "37.01 cm"
+      ],
+      [
+       "Height",
+       "4.5 cm"
+      ],
+      [
+       "Weight",
+       "360 g"
+      ]
+     ]
+    ],
+    [
+     "Compatibility Information",
+     [
+      [
+       "Designed For",
+       "HPE ProLiant DL380 Gen10 Plus, DL380 Gen10 Plus Network Choice, DL385 Gen10 Plus V2, DL385 Gen10 Plus V2 Base, DL385 Gen10 Plus V2 Entry"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "P37009-B21",
+   "name": "HPE 960GB SAS MU LFF LPC VS MV SSD",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 78050,
+   "stock": "low",
+   "available": 1,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.5,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338230/P37009-B21_0.jpg"
+   ],
+   "description": "HPE 960GB SAS MU LFF LPC VS MV SSD",
+   "strap": "",
+   "warranty": "Limited warranty - 3 years",
+   "highlights": [
+    [
+     "Capacity",
+     "960 GB"
+    ],
+    [
+     "Form Factor",
+     "3.5\" LFF"
+    ],
+    [
+     "Interface",
+     "SAS 12Gb/s"
+    ],
+    [
+     "Weight",
+     "500 g"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Solid state drive - hot-swap"
+      ],
+      [
+       "Capacity",
+       "960 GB"
+      ],
+      [
+       "Form Factor",
+       "3.5\" LFF"
+      ],
+      [
+       "Interface",
+       "SAS 12Gb/s"
+      ],
+      [
+       "Height",
+       "15 mm"
+      ],
+      [
+       "Weight",
+       "500 g"
+      ],
+      [
+       "Bundled with",
+       "HPE Low Profile Converter"
+      ]
+     ]
+    ],
+    [
+     "Performance",
+     [
+      [
+       "Drive Writes Per Day (DWPD)",
+       "3"
+      ],
+      [
+       "SSD Endurance",
+       "5250 TB"
+      ],
+      [
+       "Drive Transfer Rate",
+       "1.2 GBps (external)"
+      ],
+      [
+       "4KB Random Read",
+       "108000 IOPS"
+      ],
+      [
+       "4KB Random Write",
+       "47000 IOPS"
+      ]
+     ]
+    ],
+    [
+     "Expansion & Connectivity",
+     [
+      [
+       "Interfaces",
+       "1 x SAS 12 Gb/s"
+      ],
+      [
+       "Compatible Bay",
+       "3.5\" LFF"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power Consumption",
+       "9.65 Watt (maximum)"
+      ]
+     ]
+    ],
+    [
+     "Manufacturer Warranty",
+     [
+      [
+       "Service & Support",
+       "Limited warranty - 3 years"
+      ]
+     ]
+    ],
+    [
+     "Compatibility Information",
+     [
+      [
+       "Designed For",
+       "HPE Nimble Storage dHCI Medium Solution with HPE ProLiant DL325 Gen10 Plus (3.5\")"
+      ],
+      [
+       "Designed For",
+       "HPE ProLiant DL160 Gen10 (3.5\"), DL160 Gen10 Base (3.5\"), DL160 Gen10 Entry (3.5\"), DL160 Gen10 SMB (3.5\"), DL180 Gen10 (3.5\"), DL180 Gen10 Base (3.5\"), DL180 Gen10 Entry (3.5\"), DL180 Gen10 SMB (3.5\"), DL20 Gen10 (3.5\"), DL20 Gen10 Entry (3.5\"), DL20 Gen10 Performance (3.5\"), DL20 Gen10 Plus (3.5\"), DL20 Gen10 Plus Base (3.5\"), DL20 Gen10 Plus Entry (3.5\"), DL20 Gen10 Plus High Performance (3.5\"), DL20 Gen10 Plus Performance (3.5\"), DL20 Gen10 solution (3.5\"), DL325 Gen10 (3.5\"), DL325 Gen10 Base (3.5\"), DL325 Gen10 Entry (3.5\"), DL325 Gen10 Performance (3.5\"), DL325 Gen10 Plus (3.5\"), DL325 Gen10 Plus All-NVMe Flash Node for Qumulo (3.5\"), DL325 Gen10 Plus All-NVMe Flash Node for Software Defined Storage (3.5\"), DL325 Gen10 Plus for Weka Expansion Tracking (3.5\"), DL325 Gen10 Plus V2 (3.5\"), DL325 Gen10 Plus V2 Base (3.5\"), DL325 Gen10 Plus V2 for Weka Base Tracking (3.5\"), DL325 Gen10 SMB Solution (3.5\"), DL325 Gen10 Solution (3.5\"), DL345 Gen10 Plus (3.5\"), DL345 Gen10 Plus Base (3.5\"), DL345 Gen10 Plus Entry (3.5\"), DL360 Gen10 Plus (3.5\"), DL360 Gen10 Plus All-NVMe Server for Software Defined Storage (3.5\"), DL380 Gen10 Plus (3.5\"), DL380 Gen10 Plus Network Choice (3.5\"), DL385 Gen10 Plus (3.5\"), DL385 Gen10 Plus Entry (3.5\"), ML110 Gen10 (3.5\"), ML110 Gen10 Entry (3.5\"), ML110 Gen10 Performance (3.5\"), ML110 Gen10 Solution (3.5\"), ML350 Gen10 (3.5\"), ML350 Gen10 Base (3.5\"), ML350 Gen10 Entry (3.5\"), ML350 Gen10 High Performance (3.5\"), ML350 Gen10 Performance (3.5\"), ML350 Gen10 SMB (3.5\"), ML350 Gen10 Solution (3.5\"), ML350 Gen10 Special Server (3.5\"), ML350 Gen10 Sub-Entry (3.5\")"
+      ],
+      [
+       "Designed For",
+       "HPE SimpliVity 325 Gen10 Plus V2 Node (3.5\")"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "P52780-B21",
+   "name": "HPE DL320 G11 8SFF OROC Cable Kit",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 2490,
+   "stock": "low",
+   "available": 3,
+   "freeDelivery": false,
+   "digital": false,
+   "shipKg": 0.25,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338234/P52780-B21_0.jpg"
+   ],
+   "description": "HPE DL320 G11 8SFF OROC Cable Kit",
+   "strap": "",
+   "warranty": "",
+   "highlights": [
+    [
+     "Weight",
+     "250 g"
+    ],
+    [
+     "Storage Cable Type",
+     "Storage cable kit"
+    ],
+    [
+     "Width",
+     "23.2 cm"
+    ],
+    [
+     "Depth",
+     "28 cm"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Storage Cable Type",
+       "Storage cable kit"
+      ],
+      [
+       "Width",
+       "23.2 cm"
+      ],
+      [
+       "Depth",
+       "28 cm"
+      ],
+      [
+       "Height",
+       "2 cm"
+      ],
+      [
+       "Weight",
+       "250 g"
+      ]
+     ]
+    ],
+    [
+     "Compatibility Information",
+     [
+      [
+       "Designed For",
+       "HPE ProLiant DL320 Gen11"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
    "sku": "PV15250_RPLU_002_M",
    "name": "Dell Pro 15 Essential PV15250|i7-1355U|16GB|512GB SSD|Intel Graphics|FgrPr|W11 Pro|WLAN + BT|15.6” FHD|Kb|4 Cell|65W ProSupport and Next Business Day Onsite Service 36 Months",
    "brand": "Dell",
@@ -30414,6 +38103,1233 @@
       [
        "Weight",
        "1.94 kg"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "PV15250_RPLU_003_M",
+   "name": "Dell Pro 15 Essential PV15250|I5-1334U|16GB|1TB SSD|Intel Graphics|FgrPr|W11 Pro|WLAN + BT|15.6\" FHD|Kb|3 Cell|65W ProSupport and Next Business Day Onsite Service 36 Months",
+   "brand": "Dell",
+   "category": "Laptops & desktops",
+   "price": 26480,
+   "stock": "in",
+   "available": 212,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.19,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338240/PV15250_RPLU_003_M_0.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338240/PV15250_RPLU_003_M_1.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338240/PV15250_RPLU_003_M_2.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338241/PV15250_RPLU_003_M_3.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338241/PV15250_RPLU_003_M_4.jpg",
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338241/PV15250_RPLU_003_M_5.jpg"
+   ],
+   "description": "DELL Pro 15 Essential PV15250. Product type: Laptop, Form factor: Clamshell. Processor family: Intel® Core™ i5, Processor model: i5-1334U. Display diagonal: 39.6 cm (15.6\"), HD type: Full HD, Display resolution: 1920 x 1080 pixels. Internal memory: 16 GB, Internal memory type: DDR5-SDRAM. Total storage capacity: 1 TB, Storage media: SSD. On-board graphics card model: Intel® UHD Graphics. Operating system installed: Windows 11 Pro. Product colour: Platinum, Silver. Weight: 1.94 kg",
+   "strap": "Intel® Core™ i5, 39.6 cm (15.6\"), 1920 x 1080 pixels, 16 GB, 1 TB, Windows 11 Pro",
+   "warranty": "",
+   "highlights": [
+    [
+     "Display diagonal",
+     "39.6 cm (15.6\")"
+    ],
+    [
+     "Display resolution",
+     "1920 x 1080 pixels"
+    ],
+    [
+     "Maximum refresh rate",
+     "120 Hz"
+    ],
+    [
+     "Panel type",
+     "IPS"
+    ],
+    [
+     "SSD capacity",
+     "1 TB"
+    ],
+    [
+     "Form factor",
+     "Clamshell"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "Design",
+     [
+      [
+       "Product type",
+       "Laptop"
+      ],
+      [
+       "Product colour",
+       "Platinum, Silver"
+      ],
+      [
+       "Form factor",
+       "Clamshell"
+      ],
+      [
+       "Housing material",
+       "Aluminium"
+      ]
+     ]
+    ],
+    [
+     "Display",
+     [
+      [
+       "Display diagonal",
+       "39.6 cm (15.6\")"
+      ],
+      [
+       "Display resolution",
+       "1920 x 1080 pixels"
+      ],
+      [
+       "Touchscreen",
+       "No"
+      ],
+      [
+       "HD type",
+       "Full HD"
+      ],
+      [
+       "Panel type",
+       "IPS"
+      ],
+      [
+       "LED backlight",
+       "Yes"
+      ],
+      [
+       "Native aspect ratio",
+       "16:9"
+      ],
+      [
+       "Anti-glare screen",
+       "Yes"
+      ],
+      [
+       "Display brightness",
+       "250 cd/m²"
+      ],
+      [
+       "Pixel density",
+       "141 ppi"
+      ],
+      [
+       "RGB colour space",
+       "NTSC"
+      ],
+      [
+       "Colour gamut",
+       "45%"
+      ],
+      [
+       "Display response rise/fall",
+       "35 ms"
+      ],
+      [
+       "Maximum refresh rate",
+       "120 Hz"
+      ],
+      [
+       "Contrast ratio (typical)",
+       "600:1"
+      ]
+     ]
+    ],
+    [
+     "Processor",
+     [
+      [
+       "Processor manufacturer",
+       "Intel"
+      ],
+      [
+       "Processor family",
+       "Intel® Core™ i5"
+      ],
+      [
+       "Processor generation",
+       "13th gen Intel® Core™ i5"
+      ],
+      [
+       "Processor model",
+       "i5-1334U"
+      ],
+      [
+       "Processor cores",
+       "10"
+      ],
+      [
+       "Processor threads",
+       "12"
+      ],
+      [
+       "Processor boost frequency",
+       "4.6 GHz"
+      ],
+      [
+       "Performance cores",
+       "2"
+      ],
+      [
+       "Efficient cores",
+       "8"
+      ],
+      [
+       "Performance-core Max Turbo Frequency",
+       "4.6 GHz"
+      ],
+      [
+       "Efficient-core Max Turbo Frequency",
+       "3.4 GHz"
+      ],
+      [
+       "Processor cache",
+       "12 MB"
+      ],
+      [
+       "Processor cache type",
+       "Smart Cache"
+      ],
+      [
+       "Processor base power",
+       "15 W"
+      ],
+      [
+       "Maximum turbo power",
+       "55 W"
+      ]
+     ]
+    ],
+    [
+     "Memory",
+     [
+      [
+       "Internal memory",
+       "16 GB"
+      ],
+      [
+       "Internal memory type",
+       "DDR5-SDRAM"
+      ],
+      [
+       "Memory form factor",
+       "SO-DIMM"
+      ],
+      [
+       "Memory layout (slots x size)",
+       "1 x 16 GB"
+      ],
+      [
+       "Maximum internal memory",
+       "16 GB"
+      ],
+      [
+       "Memory data transfer rate",
+       "5200 MT/s"
+      ]
+     ]
+    ],
+    [
+     "Storage",
+     [
+      [
+       "Total storage capacity",
+       "1 TB"
+      ],
+      [
+       "Storage media",
+       "SSD"
+      ],
+      [
+       "Total SSDs capacity",
+       "1 TB"
+      ],
+      [
+       "Number of SSDs installed",
+       "1"
+      ],
+      [
+       "SSD capacity",
+       "1 TB"
+      ],
+      [
+       "SSD interface",
+       "PCI Express 4.0"
+      ],
+      [
+       "NVMe",
+       "Yes"
+      ],
+      [
+       "SSD form factor",
+       "M.2"
+      ],
+      [
+       "M.2 SSD size",
+       "2230 (22 x 30 mm)"
+      ],
+      [
+       "Optical drive type",
+       "No"
+      ],
+      [
+       "Card reader integrated",
+       "Yes"
+      ],
+      [
+       "Compatible memory cards",
+       "SD, SDHC, SDXC"
+      ]
+     ]
+    ],
+    [
+     "Graphics",
+     [
+      [
+       "Discrete graphics card model",
+       "Not available"
+      ],
+      [
+       "On-board graphics card",
+       "Yes"
+      ],
+      [
+       "On-board GPU manufacturer",
+       "Intel"
+      ],
+      [
+       "Discrete graphics card",
+       "No"
+      ],
+      [
+       "On-board graphics card model",
+       "Intel® UHD Graphics"
+      ]
+     ]
+    ],
+    [
+     "Audio",
+     [
+      [
+       "Audio system",
+       "High Definition Audio"
+      ],
+      [
+       "Number of built-in speakers",
+       "2"
+      ],
+      [
+       "Speaker power",
+       "2.5 W"
+      ],
+      [
+       "Built-in microphone",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Camera",
+     [
+      [
+       "Front camera",
+       "Yes"
+      ],
+      [
+       "Front camera resolution (numeric)",
+       "2 MP"
+      ],
+      [
+       "Front camera resolution",
+       "1920 x 1080 pixels"
+      ],
+      [
+       "Front camera HD type",
+       "Full HD"
+      ],
+      [
+       "Video capturing speed",
+       "30 fps"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "Top Wi-Fi standard",
+       "Wi-Fi 6 (802.11ax)"
+      ],
+      [
+       "Wi-Fi standards",
+       "802.11a, Wi-Fi 5 (802.11ac), 802.11b, Wi-Fi 6 (802.11ax), 802.11g, Wi-Fi 4 (802.11n)"
+      ],
+      [
+       "Mobile network connection",
+       "No"
+      ],
+      [
+       "Wi-Fi band",
+       "Dual-band (2.4 GHz / 5 GHz)"
+      ],
+      [
+       "Antenna type",
+       "2x2"
+      ],
+      [
+       "WLAN controller model",
+       "Realtek RTL8852BE"
+      ],
+      [
+       "WLAN controller manufacturer",
+       "Realtek"
+      ],
+      [
+       "Bluetooth",
+       "Yes"
+      ],
+      [
+       "MIMO",
+       "Yes"
+      ],
+      [
+       "MIMO type",
+       "Multi User MIMO"
+      ]
+     ]
+    ],
+    [
+     "Ports & interfaces",
+     [
+      [
+       "USB 2.0 ports quantity",
+       "1"
+      ],
+      [
+       "USB 3.2 Gen 1 (3.1 Gen 1) Type-A ports quantity",
+       "1"
+      ],
+      [
+       "USB 3.2 Gen 1 (3.1 Gen 1) Type-C ports quantity",
+       "1"
+      ],
+      [
+       "HDMI ports quantity",
+       "1"
+      ],
+      [
+       "HDMI version",
+       "1.4"
+      ],
+      [
+       "Combo headphone/mic port",
+       "Yes"
+      ],
+      [
+       "Power adapter barrel connector",
+       "4.5 mm"
+      ],
+      [
+       "USB Type-C DisplayPort Alternate Mode",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Keyboard",
+     [
+      [
+       "Pointing device",
+       "Touchpad"
+      ],
+      [
+       "Numeric keypad",
+       "Yes"
+      ],
+      [
+       "Keyboard colour name",
+       "Platinum Silver"
+      ]
+     ]
+    ],
+    [
+     "Software",
+     [
+      [
+       "Operating system architecture",
+       "64-bit"
+      ],
+      [
+       "Trial software",
+       "McAfee LiveSafe 1-year (5-device),Activate Your Microsoft 365 For A 30 Day Trial"
+      ],
+      [
+       "Operating system installed",
+       "Windows 11 Pro"
+      ],
+      [
+       "Bundled software",
+       "Windows System Driver"
+      ]
+     ]
+    ],
+    [
+     "Brand-specific features",
+     [
+      [
+       "Brand specific technologies",
+       "Express Charge Boost capable"
+      ]
+     ]
+    ],
+    [
+     "Battery",
+     [
+      [
+       "Battery technology",
+       "Lithium Polymer (LiPo)"
+      ],
+      [
+       "Number of battery cells",
+       "3"
+      ],
+      [
+       "Battery capacity",
+       "41 Wh"
+      ],
+      [
+       "Battery voltage",
+       "11.25 V"
+      ],
+      [
+       "Battery recharge time",
+       "4 h"
+      ],
+      [
+       "Fast charging",
+       "Yes"
+      ],
+      [
+       "Battery charge indicator",
+       "Yes"
+      ],
+      [
+       "Battery weight",
+       "190 g"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "AC adapter power",
+       "65 W"
+      ],
+      [
+       "AC adapter frequency",
+       "50 - 60 Hz"
+      ],
+      [
+       "AC adapter input voltage",
+       "100 - 240 V"
+      ],
+      [
+       "AC adapter output current",
+       "3.34 A"
+      ],
+      [
+       "AC adapter output voltage",
+       "19.5 V"
+      ],
+      [
+       "DC-in jack",
+       "Yes"
+      ],
+      [
+       "USB Type-C charging port",
+       "Yes"
+      ],
+      [
+       "USB Power Delivery (USB PD)",
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     "Security",
+     [
+      [
+       "Fingerprint reader",
+       "Yes"
+      ],
+      [
+       "Trusted Platform Module (TPM)",
+       "Yes"
+      ],
+      [
+       "Trusted Platform Module (TPM) version",
+       "2.0"
+      ]
+     ]
+    ],
+    [
+     "Operational conditions",
+     [
+      [
+       "Operating temperature (T-T)",
+       "0 - 35 °C"
+      ],
+      [
+       "Storage temperature (T-T)",
+       "-40 - 65 °C"
+      ],
+      [
+       "Operating relative humidity (H-H)",
+       "10 - 90%"
+      ],
+      [
+       "Storage relative humidity (H-H)",
+       "0 - 95%"
+      ],
+      [
+       "Operating altitude",
+       "0 - 3048 m"
+      ],
+      [
+       "Non-operating altitude",
+       "0 - 10668 m"
+      ],
+      [
+       "Operating shock",
+       "110 G"
+      ],
+      [
+       "Non-operating shock",
+       "160 G"
+      ],
+      [
+       "Operating vibration",
+       "0.66 G"
+      ],
+      [
+       "Non-operating vibration",
+       "1.3 G"
+      ]
+     ]
+    ],
+    [
+     "Weight & dimensions",
+     [
+      [
+       "Width",
+       "358.5 mm"
+      ],
+      [
+       "Depth",
+       "234.9 mm"
+      ],
+      [
+       "Height (front)",
+       "1.55 cm"
+      ],
+      [
+       "Height (rear)",
+       "1.75 cm"
+      ],
+      [
+       "Weight",
+       "1.94 kg"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "Q1J10A",
+   "name": "HPE D3710 Enclosure",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 44010,
+   "stock": "low",
+   "available": 2,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 17.2,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338240/Q1J10A_0.jpg"
+   ],
+   "description": "HPE D3710 Enclosure",
+   "strap": "",
+   "warranty": "Limited warranty - parts - 3 years",
+   "highlights": [
+    [
+     "Weight",
+     "17.2 kg"
+    ],
+    [
+     "Device Type",
+     "Storage enclosure"
+    ],
+    [
+     "Enclosure Type",
+     "Rack-mountable - 2U"
+    ],
+    [
+     "Supported Devices / Modules Qty",
+     "25"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Storage enclosure"
+      ],
+      [
+       "Enclosure Type",
+       "Rack-mountable - 2U"
+      ]
+     ]
+    ],
+    [
+     "Chassis",
+     [
+      [
+       "Supported Devices / Modules Qty",
+       "25"
+      ],
+      [
+       "Supported Drives",
+       "SATA-600 / SAS-3"
+      ]
+     ]
+    ],
+    [
+     "Storage",
+     [
+      [
+       "Max Supported Capacity",
+       "50 TB"
+      ]
+     ]
+    ],
+    [
+     "Processor",
+     [
+      [
+       "CPU",
+       "No CPU"
+      ]
+     ]
+    ],
+    [
+     "Hard Drive",
+     [
+      [
+       "Type",
+       "No HDD"
+      ]
+     ]
+    ],
+    [
+     "Expansion / Connectivity",
+     [
+      [
+       "Expansion Bays",
+       "25 (total) / 25 (free) x hot-swap - 2.5\" SFF"
+      ],
+      [
+       "Interfaces",
+       "SAS 12Gb/s"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "Features",
+       "Redundant fans, firmware upgradable, 92% efficiency power supply"
+      ],
+      [
+       "Cables Included",
+       "2 x mini SAS HD cable - 50 cm"
+      ],
+      [
+       "Included Accessories",
+       "Rack mounting kit, 2 x PDU interconnect cords"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power Device",
+       "2 x internal power supply - hot-plug"
+      ],
+      [
+       "Max Supported Qty",
+       "2"
+      ],
+      [
+       "Power Redundancy",
+       "Yes"
+      ],
+      [
+       "Power Redundancy Scheme",
+       "1+1"
+      ],
+      [
+       "Voltage Required",
+       "AC 120/230 V - 50/60 Hz"
+      ],
+      [
+       "Power Consumption Operational",
+       "403 Watt"
+      ],
+      [
+       "Power Provided",
+       "460 Watt"
+      ],
+      [
+       "80 PLUS Certification",
+       "80 PLUS Gold"
+      ]
+     ]
+    ],
+    [
+     "Dimensions & Weight",
+     [
+      [
+       "Width",
+       "44.8 cm"
+      ],
+      [
+       "Depth",
+       "54.6 cm"
+      ],
+      [
+       "Height",
+       "8.7 cm"
+      ],
+      [
+       "Weight",
+       "17.2 kg"
+      ]
+     ]
+    ],
+    [
+     "Manufacturer Warranty",
+     [
+      [
+       "Service & Support",
+       "Limited warranty - parts - 3 years"
+      ],
+      [
+       "Service & Support",
+       "Limited warranty - diagnosis - 3 years"
+      ]
+     ]
+    ],
+    [
+     "Environmental Parameters",
+     [
+      [
+       "Min Operating Temperature",
+       "10 °C"
+      ],
+      [
+       "Max Operating Temperature",
+       "40 °C"
+      ],
+      [
+       "Humidity Range Operating",
+       "10 - 90%"
+      ],
+      [
+       "Sound Emission",
+       "53 dBA"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "R2J62A",
+   "name": "HPE SN1610E 32Gb 1p FC HBA",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 10900,
+   "stock": "low",
+   "available": 1,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.145,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338243/R2J62A_0.jpg"
+   ],
+   "description": "HPE SN1610E 32Gb 1p FC HBA",
+   "strap": "",
+   "warranty": "Limited warranty - parts - 3 years",
+   "highlights": [
+    [
+     "Form Factor",
+     "Plug-in card"
+    ],
+    [
+     "Connectivity Technology",
+     "Wired"
+    ],
+    [
+     "Weight",
+     "145 g"
+    ],
+    [
+     "Device Type",
+     "Host bus adapter"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Host bus adapter"
+      ],
+      [
+       "Form Factor",
+       "Plug-in card"
+      ],
+      [
+       "Interface (Bus) Type",
+       "PCI Express 4.0"
+      ]
+     ]
+    ],
+    [
+     "Networking",
+     [
+      [
+       "Ports",
+       "32Gb Fibre Channel SFP+ x 1"
+      ],
+      [
+       "Connectivity Technology",
+       "Wired"
+      ],
+      [
+       "Data Link Protocol",
+       "32Gb Fibre Channel"
+      ]
+     ]
+    ],
+    [
+     "Expansion / Connectivity",
+     [
+      [
+       "Interfaces",
+       "1 x 32Gb Fibre Channel - SFP+"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "Compliant Standards",
+       "OM4, OM3"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power Consumption Operational",
+       "10 Watt"
+      ]
+     ]
+    ],
+    [
+     "Dimensions & Weight",
+     [
+      [
+       "Depth",
+       "16.764 cm"
+      ],
+      [
+       "Height",
+       "6.891 cm"
+      ],
+      [
+       "Weight",
+       "145 g"
+      ]
+     ]
+    ],
+    [
+     "Manufacturer Warranty",
+     [
+      [
+       "Service & Support",
+       "Limited warranty - parts - 3 years"
+      ]
+     ]
+    ],
+    [
+     "Compatibility Information",
+     [
+      [
+       "Designed For",
+       "HPE Apollo 4200 Gen10 for BlueData Software"
+      ],
+      [
+       "Designed For",
+       "HPE Nimble Storage dHCI Large Solution with HPE ProLiant DL380 Gen10, Medium Solution with HPE ProLiant DL360 Gen10, Small Solution with HPE ProLiant DL360 Gen10"
+      ],
+      [
+       "Designed For",
+       "HPE ProLiant DL325 Gen10 Plus V2 Base, DL325 Gen10 Plus V2 Performance, DL345 Gen10 Plus, DL345 Gen10 Plus Base, DL345 Gen10 Plus Entry, DL360 Gen10 All Flash Server for Datera, DL360 Gen10 All Flash Server for Weka, DL360 Gen10 Compute Server for Cohesity DataPlatform, DL360 Gen10 Network Choice, DL360 Gen10 Network Choice for SAP HANA Compute Block, DL360 Gen10 Performance for Cohesity DataPlatform, DL360 Gen10 Premium, DL360 Gen10 Remote Office Branch Office Server for Cohesity DataPlatform, DL360 Gen10 Server for CTERA, DL360 Gen10 SMB, DL360 Gen10 SMB Network Choice, DL360 Gen10 Special Server, DL365 Gen10 Plus, DL380 Gen10 for Cohesity DataPlatform, DL380 Gen10 for SAP HANA Compute Block, DL380 Gen10 Hybrid Server for Datera, DL380 Gen10 Network Choice, DL380 Gen10 Network Choice for CTERA, DL380 Gen10 Network Choice for SAP HANA Compute Block, DL380 Gen10 NVMe All Flash Server for Datera, DL380 Gen10 Server for CTERA, DL380 Gen10 SMB Networking Choice, DL560 Gen10 for SAP HANA Compute Block, DX360 Gen10 Plus, ML350 Gen10 SMB, ML350 Gen10 Special Server, XL170r Gen10 24TB Server Add-on for Cohesity DataPlatform, XL170r Gen10 24TB Server for Cohesity DataPlatform, XL170r Gen10 36TB Add-on Server for Cohesity DataPlatform, XL170r Gen10 36TB Server Add-on for Cohecity DataPlatform, XL170r Gen10 Server for BlueData EPIC, XL170r Gen10 Server for HPE Container Platform, XL190r Gen10 for HPE Ezmeral Container Platform, XL190r Gen10 Server for HPE Container Platform, XL270d Gen10 for HPE Ezmeral Container Platform, XL450 Gen10 200TB Server for Cohesity DataPlatform, XL450 Gen10 400TB Server for Cohesity DataPlatform, XL450 Gen10 700TB Server for Cohesity DataPlatform, XL645d Gen10 Plus"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "sku": "R2X11A",
+   "name": "Aruba Instant On AP17 (RW) Access Point",
+   "brand": "HPE",
+   "category": "Servers & networking",
+   "price": 4800,
+   "stock": "in",
+   "available": 11,
+   "freeDelivery": true,
+   "digital": false,
+   "shipKg": 0.65,
+   "badges": [],
+   "attributes": [],
+   "promo": false,
+   "images": [
+    "https://res.cloudinary.com/imwhaonu/image/upload/w_1200,c_limit,q_auto,f_auto/v1796338243/R2X11A_0.jpg"
+   ],
+   "description": "Aruba Instant On AP17 (RW) Access Point",
+   "strap": "",
+   "warranty": "Limited warranty - 2 years",
+   "highlights": [
+    [
+     "Form Factor",
+     "External"
+    ],
+    [
+     "Connectivity Technology",
+     "Wireless"
+    ],
+    [
+     "Weight",
+     "650 g"
+    ],
+    [
+     "Device Type",
+     "Radio access point"
+    ]
+   ],
+   "specs": [],
+   "specGroups": [
+    [
+     "General",
+     [
+      [
+       "Device Type",
+       "Radio access point"
+      ],
+      [
+       "Ruggedized Design",
+       "Outdoor"
+      ],
+      [
+       "Width",
+       "18.7 cm"
+      ],
+      [
+       "Depth",
+       "15.6 cm"
+      ],
+      [
+       "Height",
+       "6.7 cm"
+      ],
+      [
+       "Weight",
+       "650 g"
+      ]
+     ]
+    ],
+    [
+     "Networking",
+     [
+      [
+       "Form Factor",
+       "External"
+      ],
+      [
+       "Connectivity Technology",
+       "Wireless"
+      ],
+      [
+       "Data Link Protocol",
+       "Bluetooth, IEEE 802.11b, IEEE 802.11a, IEEE 802.11g, IEEE 802.11n, IEEE 802.11ac"
+      ],
+      [
+       "Frequency Band",
+       "2.4 GHz, 5 GHz"
+      ],
+      [
+       "Performance",
+       "Concurrent data rate (5 GHz): 867 Mbps"
+      ],
+      [
+       "Performance",
+       "Concurrent data rate (2.4 GHz): 300 Mbps"
+      ],
+      [
+       "Status Indicators",
+       "Status"
+      ],
+      [
+       "Features",
+       "Manageable, wall mountable, reset button, 2T2R MIMO technology, pole mountable, Bluetooth (BLE) clients support"
+      ],
+      [
+       "Encryption Algorithm",
+       "WPA2, WPA3, Opportunistic Wireless Encryption (OWE)"
+      ],
+      [
+       "Compliant Standards",
+       "IEEE 802.11b, IEEE 802.11a, IEEE 802.3af, IEEE 802.11g, Wi-Fi CERTIFIED, IEEE 802.11n, IEEE 802.11ac"
+      ]
+     ]
+    ],
+    [
+     "Aerial",
+     [
+      [
+       "Antenna",
+       "Internal"
+      ],
+      [
+       "Antenna Qty",
+       "2"
+      ],
+      [
+       "Directivity",
+       "Omni-directional"
+      ],
+      [
+       "Gain Level",
+       "4.7 dBi"
+      ]
+     ]
+    ],
+    [
+     "Expansion / Connectivity",
+     [
+      [
+       "Interfaces",
+       "1 x 1000Base-T (PoE) - RJ-45"
+      ]
+     ]
+    ],
+    [
+     "Miscellaneous",
+     [
+      [
+       "Included Accessories",
+       "Cable gland M20x1.5, self-tapping screw, grounding lug, M4x8 screw, mounting bracket"
+      ],
+      [
+       "MTBF",
+       "34 years"
+      ],
+      [
+       "Compliant Standards",
+       "IEC 60950, UL 2043, EN 60601-1-2, EN 60601-1-1, CB 62368"
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Power Over Ethernet (PoE) Supported",
+       "PoE"
+      ]
+     ]
+    ],
+    [
+     "Software / System Requirements",
+     [
+      [
+       "OS Provided",
+       "InstantOS"
+      ]
+     ]
+    ],
+    [
+     "Manufacturer Warranty",
+     [
+      [
+       "Service & Support",
+       "Limited warranty - 2 years"
+      ],
+      [
+       "Service & Support",
+       "Technical support - phone consulting - 90 days"
+      ],
+      [
+       "Service & Support",
+       "Technical support - web support - 2 years"
+      ]
+     ]
+    ],
+    [
+     "Environmental Parameters",
+     [
+      [
+       "Min Operating Temperature",
+       "-40 °C"
+      ],
+      [
+       "Max Operating Temperature",
+       "50 °C"
+      ],
+      [
+       "Humidity Range Operating",
+       "5 - 93% (non-condensing)"
       ]
      ]
     ]
